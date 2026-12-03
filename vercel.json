@@ -12,7 +12,7 @@
           "value": "www.heritageatstonebridgehomes.com"
         }
       ],
-      "destination": "https://heritagestonebridge.com/:path*",
+      "destination": "https://www.heritagestonebridge.com/:path*",
       "permanent": true
     },
     {
@@ -23,7 +23,7 @@
           "value": "heritageatstonebridgehomes.com"
         }
       ],
-      "destination": "https://heritagestonebridge.com/:path*",
+      "destination": "https://www.heritagestonebridge.com/:path*",
       "permanent": true
     }
   ],
