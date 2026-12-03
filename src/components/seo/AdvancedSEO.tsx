@@ -17,7 +17,7 @@ export const AdvancedSEO = component$(() => {
             image: "https://heritagestonebridge.com/images/dr-jan-duffy.jpg",
             address: {
               "@type": "PostalAddress",
-              streetAddress: "Crossbridge Dr",
+              streetAddress: "930 Silverfir Court, Suite B",
               addressLocality: "Las Vegas",
               addressRegion: "NV",
               postalCode: "89138",
@@ -84,7 +84,7 @@ export const AdvancedSEO = component$(() => {
             image: "https://heritagestonebridge.com/images/stonebridge-entrance.jpg",
             address: {
               "@type": "PostalAddress",
-              streetAddress: "Crossbridge Dr",
+              streetAddress: "930 Silverfir Court, Suite B",
               addressLocality: "Las Vegas",
               addressRegion: "NV",
               postalCode: "89138",
@@ -130,7 +130,7 @@ export const AdvancedSEO = component$(() => {
             },
             propertyType: "Gated Community",
             ageRestriction: "55+",
-            map: "https://maps.google.com/?q=Crossbridge+Dr,+Las+Vegas,+NV+89138",
+            map: "https://maps.google.com/?q=930+Silverfir+Court+Suite+B,+Las+Vegas,+NV+89138",
           },
         ],
       };
