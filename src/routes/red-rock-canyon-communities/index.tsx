@@ -243,19 +243,19 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="text-xl font-bold text-gray-900 mb-3">Mountain's Edge</h3>
               <p class="text-gray-600 mb-4">Master-planned community with mountain views, parks, and resort amenities.</p>
-              <a href="/mountains-edge-homes" class="text-red-600 hover:text-red-800 font-semibold">View Mountain's Edge Homes →</a>
+              <a href="https://www.mountainedgehomes.com/" class="text-red-600 hover:text-red-800 font-semibold">View Mountain's Edge Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="text-xl font-bold text-gray-900 mb-3">Inspirada</h3>
               <p class="text-gray-600 mb-4">Modern community with contemporary homes and outdoor recreation facilities.</p>
-              <a href="/inspirada-homes" class="text-red-600 hover:text-red-800 font-semibold">View Inspirada Homes →</a>
+              <a href="https://www.inspiradahomes.com/" class="text-red-600 hover:text-red-800 font-semibold">View Inspirada Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="text-xl font-bold text-gray-900 mb-3">Rhodes Ranch</h3>
               <p class="text-gray-600 mb-4">Golf course community with luxury homes and resort-style amenities.</p>
-              <a href="/rhodes-ranch-homes" class="text-red-600 hover:text-red-800 font-semibold">View Rhodes Ranch Homes →</a>
+              <a href="https://www.rhodesranchlasvegas.com/" class="text-red-600 hover:text-red-800 font-semibold">View Rhodes Ranch Homes →</a>
             </div>
           </div>
         </div>

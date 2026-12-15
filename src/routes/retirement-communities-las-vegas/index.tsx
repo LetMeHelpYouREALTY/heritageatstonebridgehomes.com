@@ -264,7 +264,7 @@ export default component$(() => {
                 <li>• Strong resale market</li>
               </ul>
               <div class="text-lg font-bold text-orange-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/sun-city-anthem" class="text-orange-600 hover:text-orange-800 font-semibold">View Sun City Anthem →</a>
+              <a href="https://www.anthemhenderson.com/55-plus-communities/sun-city-anthem" class="text-orange-600 hover:text-orange-800 font-semibold">View Sun City Anthem →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">

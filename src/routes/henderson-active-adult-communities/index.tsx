@@ -234,7 +234,7 @@ export default component$(() => {
                 <li>• Strong resale market</li>
               </ul>
               <div class="text-lg font-bold text-blue-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/sun-city-anthem" class="text-blue-600 hover:text-blue-800 font-semibold">View Sun City Anthem →</a>
+              <a href="https://www.anthemhenderson.com/55-plus-communities/sun-city-anthem" class="text-blue-600 hover:text-blue-800 font-semibold">View Sun City Anthem →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -249,7 +249,7 @@ export default component$(() => {
                 <li>• High-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-blue-600 mb-4">$700,000 - $2,500,000+</div>
-              <a href="/macdonald-ranch-henderson" class="text-blue-600 hover:text-blue-800 font-semibold">View MacDonald Ranch →</a>
+              <a href="https://www.macdonaldranchhomes.com/" class="text-blue-600 hover:text-blue-800 font-semibold">View MacDonald Ranch →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -279,7 +279,7 @@ export default component$(() => {
                 <li>• Strong resale market</li>
               </ul>
               <div class="text-lg font-bold text-blue-600 mb-4">$400,000 - $1,200,000</div>
-              <a href="/green-valley-henderson" class="text-blue-600 hover:text-blue-800 font-semibold">View Green Valley →</a>
+              <a href="https://www.greenvalleyranchinsider.com/" class="text-blue-600 hover:text-blue-800 font-semibold">View Green Valley →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -294,7 +294,7 @@ export default component$(() => {
                 <li>• Energy-efficient homes</li>
               </ul>
               <div class="text-lg font-bold text-blue-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/inspirada-henderson" class="text-blue-600 hover:text-blue-800 font-semibold">View Inspirada →</a>
+              <a href="https://www.inspiradahomes.com/" class="text-blue-600 hover:text-blue-800 font-semibold">View Inspirada →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -309,7 +309,7 @@ export default component$(() => {
                 <li>• Resale homes</li>
               </ul>
               <div class="text-lg font-bold text-blue-600 mb-4">$600,000 - $2,000,000</div>
-              <a href="/anthem-henderson" class="text-blue-600 hover:text-blue-800 font-semibold">View Anthem →</a>
+              <a href="https://www.anthemhenderson.com/" class="text-blue-600 hover:text-blue-800 font-semibold">View Anthem →</a>
             </div>
           </div>
         </div>

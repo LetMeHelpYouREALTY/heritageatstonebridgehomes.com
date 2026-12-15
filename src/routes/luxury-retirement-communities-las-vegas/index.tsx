@@ -294,7 +294,7 @@ export default component$(() => {
                 <li>• High-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-gold-600 mb-4">$700,000 - $2,500,000+</div>
-              <a href="/macdonald-ranch-henderson" class="text-gold-600 hover:text-gold-800 font-semibold">View MacDonald Ranch Homes →</a>
+              <a href="https://www.macdonaldranchhomes.com/" class="text-gold-600 hover:text-gold-800 font-semibold">View MacDonald Ranch Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
