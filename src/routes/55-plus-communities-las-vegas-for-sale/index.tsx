@@ -249,7 +249,7 @@ export default component$(() => {
                 <li>• Strong resale market</li>
               </ul>
               <div class="text-lg font-bold text-indigo-600 mb-4">Resale Homes Available</div>
-              <a href="/sun-city-summerlin-homes" class="text-indigo-600 hover:text-indigo-800 font-semibold">View Resale Homes →</a>
+              <a href="https://www.suncitysummerlinhomesforsale.com/" class="text-indigo-600 hover:text-indigo-800 font-semibold">View Resale Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -264,7 +264,7 @@ export default component$(() => {
                 <li>• Highest-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-indigo-600 mb-4">Luxury Estates Available</div>
-              <a href="/the-ridges-summerlin" class="text-indigo-600 hover:text-indigo-800 font-semibold">View Luxury Homes →</a>
+              <a href="https://www.theridgessummerlinhomes.com/" class="text-indigo-600 hover:text-indigo-800 font-semibold">View Luxury Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">

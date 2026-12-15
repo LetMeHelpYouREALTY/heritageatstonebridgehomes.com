@@ -231,13 +231,13 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="text-xl font-bold text-gray-900 mb-3">Sun City Summerlin</h3>
               <p class="text-gray-600 mb-4">Premier 55+ community with golf courses, recreation centers, and vibrant social scene.</p>
-              <a href="/sun-city-summerlin-homes" class="text-green-600 hover:text-green-800 font-semibold">View Sun City Homes →</a>
+              <a href="https://www.suncitysummerlinhomesforsale.com/" class="text-green-600 hover:text-green-800 font-semibold">View Sun City Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="text-xl font-bold text-gray-900 mb-3">The Ridges</h3>
               <p class="text-gray-600 mb-4">Ultra-luxury community with custom estates and exclusive golf course access.</p>
-              <a href="/the-ridges-summerlin" class="text-green-600 hover:text-green-800 font-semibold">View Ridges Homes →</a>
+              <a href="https://www.theridgessummerlinhomes.com/" class="text-green-600 hover:text-green-800 font-semibold">View Ridges Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -255,7 +255,7 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="text-xl font-bold text-gray-900 mb-3">The Arbors</h3>
               <p class="text-gray-600 mb-4">Parks, trails, and a wide range of home sizes.</p>
-              <a href="/the-arbors-summerlin" class="text-green-600 hover:text-green-800 font-semibold">View Arbors Homes →</a>
+              <a href="/summerlin-55-plus-communities" class="text-green-600 hover:text-green-800 font-semibold">View Arbors Homes →</a>
             </div>
           </div>
         </div>
@@ -325,7 +325,7 @@ export default component$(() => {
                   Healthcare facilities on-site
                 </li>
               </ul>
-              <a href="/sun-city-summerlin-homes" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors inline-block">
+              <a href="https://www.suncitysummerlinhomesforsale.com/" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors inline-block">
                 View Sun City Homes
               </a>
             </div>

@@ -231,7 +231,7 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="text-xl font-bold text-gray-900 mb-3">The Ridges</h3>
               <p class="text-gray-600 mb-4">Ultra-luxury community with custom estates and exclusive golf course access.</p>
-              <a href="/the-ridges-summerlin" class="text-red-600 hover:text-red-800 font-semibold">View Ridges Homes →</a>
+              <a href="https://www.theridgessummerlinhomes.com/" class="text-red-600 hover:text-red-800 font-semibold">View Ridges Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">

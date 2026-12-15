@@ -234,7 +234,7 @@ export default component$(() => {
                 <li>• Strong resale market</li>
               </ul>
               <div class="text-lg font-bold text-purple-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/sun-city-summerlin-homes" class="text-purple-600 hover:text-purple-800 font-semibold">View Sun City Summerlin →</a>
+              <a href="https://www.suncitysummerlinhomesforsale.com/" class="text-purple-600 hover:text-purple-800 font-semibold">View Sun City Summerlin →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">

@@ -234,7 +234,7 @@ export default component$(() => {
                 <li>• Highest-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-gold-600 mb-4">$1,000,000 - $5,000,000+</div>
-              <a href="/the-ridges-summerlin" class="text-gold-600 hover:text-gold-800 font-semibold">View The Ridges Homes →</a>
+              <a href="https://www.theridgessummerlinhomes.com/" class="text-gold-600 hover:text-gold-800 font-semibold">View The Ridges Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">

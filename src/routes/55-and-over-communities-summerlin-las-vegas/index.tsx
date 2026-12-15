@@ -249,7 +249,7 @@ export default component$(() => {
                 <li>• Strong resale market</li>
               </ul>
               <div class="text-lg font-bold text-orange-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/sun-city-summerlin-homes" class="text-orange-600 hover:text-orange-800 font-semibold">View Sun City Homes →</a>
+              <a href="https://www.suncitysummerlinhomesforsale.com/" class="text-orange-600 hover:text-orange-800 font-semibold">View Sun City Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -264,7 +264,7 @@ export default component$(() => {
                 <li>• Highest-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-orange-600 mb-4">$1,000,000 - $5,000,000+</div>
-              <a href="/the-ridges-summerlin" class="text-orange-600 hover:text-orange-800 font-semibold">View Ridges Homes →</a>
+              <a href="https://www.theridgessummerlinhomes.com/" class="text-orange-600 hover:text-orange-800 font-semibold">View Ridges Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -309,7 +309,7 @@ export default component$(() => {
                 <li>• Convenient location</li>
               </ul>
               <div class="text-lg font-bold text-orange-600 mb-4">$400,000 - $1,200,000</div>
-              <a href="/the-arbors-summerlin" class="text-orange-600 hover:text-orange-800 font-semibold">View Arbors Homes →</a>
+              <a href="/summerlin-55-plus-communities" class="text-orange-600 hover:text-orange-800 font-semibold">View Arbors Homes →</a>
             </div>
           </div>
         </div>

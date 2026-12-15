@@ -291,7 +291,7 @@ export default component$(() => {
                   </ul>
                 </div>
               </div>
-              <a href="/sun-city-summerlin-homes" class="text-purple-600 hover:text-purple-800 font-semibold">View Sun City Summerlin Homes →</a>
+              <a href="https://www.suncitysummerlinhomesforsale.com/" class="text-purple-600 hover:text-purple-800 font-semibold">View Sun City Summerlin Homes →</a>
             </div>
 
             {/* #3 The Ridges */}
@@ -327,7 +327,7 @@ export default component$(() => {
                   </ul>
                 </div>
               </div>
-              <a href="/the-ridges-summerlin" class="text-purple-600 hover:text-purple-800 font-semibold">View The Ridges Homes →</a>
+              <a href="https://www.theridgessummerlinhomes.com/" class="text-purple-600 hover:text-purple-800 font-semibold">View The Ridges Homes →</a>
             </div>
           </div>
         </div>

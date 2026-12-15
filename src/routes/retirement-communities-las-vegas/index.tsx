@@ -249,7 +249,7 @@ export default component$(() => {
                 <li>• Strong resale market</li>
               </ul>
               <div class="text-lg font-bold text-orange-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/sun-city-summerlin-homes" class="text-orange-600 hover:text-orange-800 font-semibold">View Sun City Summerlin →</a>
+              <a href="https://www.suncitysummerlinhomesforsale.com/" class="text-orange-600 hover:text-orange-800 font-semibold">View Sun City Summerlin →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -279,7 +279,7 @@ export default component$(() => {
                 <li>• Highest-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-orange-600 mb-4">$1,000,000 - $5,000,000+</div>
-              <a href="/the-ridges-summerlin" class="text-orange-600 hover:text-orange-800 font-semibold">View The Ridges →</a>
+              <a href="https://www.theridgessummerlinhomes.com/" class="text-orange-600 hover:text-orange-800 font-semibold">View The Ridges →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
