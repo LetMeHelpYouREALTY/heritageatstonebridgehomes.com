@@ -568,7 +568,7 @@ export default component$(() => {
           </div>
           <div class="mt-8 text-center">
             <p class="text-blue-200 text-sm">
-              <strong>Address:</strong> Crossbridge Dr, Las Vegas, NV 89138
+              <strong>Address:</strong> 930 Silverfir Court, Suite B, Las Vegas, NV 89138
               <br />
               <strong>Neighborhood:</strong> Summerlin West, Stonebridge Community
             </p>

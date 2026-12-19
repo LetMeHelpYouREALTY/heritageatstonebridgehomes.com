@@ -76,7 +76,7 @@ export default component$(() => {
         "description": "Lennar's premier 55+ active adult community in Summerlin West with Everything's Included® features and Red Rock Canyon views.",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Crossbridge Dr",
+          "streetAddress": "930 Silverfir Court, Suite B",
           "addressLocality": "Las Vegas",
           "addressRegion": "NV",
           "postalCode": "89138",
@@ -132,7 +132,7 @@ export default component$(() => {
         "email": "DrDuffySells@HeritageStonebridge.com",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Crossbridge Dr",
+          "streetAddress": "930 Silverfir Court, Suite B",
           "addressLocality": "Las Vegas",
           "addressRegion": "NV",
           "postalCode": "89138",

@@ -83,7 +83,7 @@ export default component$(() => {
         "url": "https://heritagestonebridge.com",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Crossbridge Dr",
+          "streetAddress": "930 Silverfir Court, Suite B",
           "addressLocality": "Las Vegas",
           "addressRegion": "NV",
           "postalCode": "89138",
@@ -236,7 +236,7 @@ export default component$(() => {
             "name": "Where is Dr. Jan Duffy's office located?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Dr. Jan Duffy's office is located at Crossbridge Dr, Las Vegas, NV 89138, in the Heritage at Stonebridge area."
+              "text": "Dr. Jan Duffy's office is located at 930 Silverfir Court, Suite B, Las Vegas, NV 89138, in the Heritage at Stonebridge area."
             }
           }
         ]
@@ -342,7 +342,7 @@ export default component$(() => {
               <h3 class="text-xl font-semibold text-gray-900 mb-2">Office</h3>
               <p class="text-gray-600 mb-4">Visit our location</p>
               <p class="text-purple-600 font-semibold text-sm">
-                Crossbridge Dr<br />
+                930 Silverfir Court, Suite B<br />
                 Las Vegas, NV 89138
               </p>
             </div>
@@ -395,7 +395,7 @@ export default component$(() => {
 
           <div class="mt-10 rounded-lg overflow-hidden shadow-lg">
             <iframe
-              title="Map of Heritage Stonebridge office at Crossbridge Dr, Las Vegas, NV 89138"
+              title="Map of Heritage Stonebridge office at 930 Silverfir Court, Suite B, Las Vegas, NV 89138"
               src={business.mapsEmbedUrl}
               class="w-full h-[360px] border-0"
               loading="lazy"
@@ -521,7 +521,7 @@ export default component$(() => {
           </div>
           <div class="mt-8 text-center">
             <p class="text-blue-200 text-sm">
-              <strong>Office:</strong> Crossbridge Dr, Las Vegas, NV 89138
+              <strong>Office:</strong> 930 Silverfir Court, Suite B, Las Vegas, NV 89138
               <br />
               <strong>Hours:</strong> {business.hoursDisplay}
             </p>

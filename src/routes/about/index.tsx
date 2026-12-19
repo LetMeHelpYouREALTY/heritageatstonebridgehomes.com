@@ -151,7 +151,7 @@ export default component$(() => {
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Crossbridge Dr",
+          "streetAddress": "930 Silverfir Court, Suite B",
           "addressLocality": "Las Vegas",
           "addressRegion": "NV",
           "postalCode": "89138",
@@ -531,7 +531,7 @@ export default component$(() => {
           </div>
           <div class="mt-8 text-center">
             <p class="text-blue-200 text-sm">
-              <strong>Office:</strong> Crossbridge Dr, Las Vegas, NV 89138
+              <strong>Office:</strong> 930 Silverfir Court, Suite B, Las Vegas, NV 89138
               <br />
               <strong>Specialties:</strong> Heritage at Stonebridge, 55+ Communities, Luxury Properties
             </p>
