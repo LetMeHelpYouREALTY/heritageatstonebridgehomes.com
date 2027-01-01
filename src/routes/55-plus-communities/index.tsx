@@ -7,33 +7,33 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is Heritage at Stonebridge a 55+ community?",
-    answer: "Yes. Heritage at Stonebridge is an age-qualified 55+ community. Confirm the current age rule in the HOA documents before you write an offer.",
+    answer: "Yes. Heritage at Stonebridge is age-qualified 55+. Confirm the current age rule, including any under-55 household rules, in the HOA documents before you write an offer. Call (702) 789-6561.",
   },
   {
     question: "Where is the office?",
-    answer: "Heritage Stonebridge | Homes By Dr. Jan Duffy is at Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
+    answer: "Heritage Stonebridge | Homes By Dr. Jan Duffy is at Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
 const sections = [
   {
     heading: "What should a 55+ buyer check first?",
-    answer: "Read the CC&Rs, age rules, HOA dues, and rental limits. Those documents control more than a brochure. Call (702) 789-6561 for the current packet.",
+    answer: "Read the CC&Rs, the age rule, HOA dues, and rental limits in the current packet. Those documents control more than a brochure. Dr. Jan Duffy pulls the Heritage packet and walks the house through the staffed gate before you offer.",
   },
   {
     heading: "What is on site at Heritage at Stonebridge?",
-    answer: "The community site lists a staffed gate, clubhouse, pools, fitness, pickleball, and bocce. Clubhouse: 930 Silverfir Ct, Las Vegas, NV 89138.",
+    answer: "The community site lists a staffed gate, clubhouse, heated pools, fitness, pickleball, bocce, and walking paths. The HOA clubhouse is 930 Silverfir Ct, Las Vegas, NV 89138. That building is not the brokerage office.",
   },
   {
-    heading: "How do I tour?",
-    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate with Dr. Jan Duffy.",
+    heading: "How do I tour a 55+ home here?",
+    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gatehouse. Access is not a shared code. Bring the HOA questions you want answered on the same visit.",
   },
 ] as const;
 
 const links = [
-  { href: "/amenities/", label: "Heritage amenities" },
+  { href: "/amenities/", label: "Heritage at Stonebridge amenities" },
   { href: "/summerlin-55-plus-communities/", label: "Summerlin 55+ communities" },
-  { href: "/buy-heritage-at-stonebridge/", label: "Buy in Heritage" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buy in Heritage at Stonebridge" },
 ] as const;
 
 export default component$(() => {
@@ -41,7 +41,7 @@ export default component$(() => {
     <>
       <InnerGuidePage
         eyebrow="55+ living · Las Vegas"
-        title="55+ communities in Las Vegas"
+        title="55+ living in Las Vegas"
         lede="Heritage at Stonebridge is a guard-gated 55+ Lennar community with 421 single-story homes in Summerlin West. Call (702) 789-6561 to compare current options."
         faqs={faqs}
         sections={sections}

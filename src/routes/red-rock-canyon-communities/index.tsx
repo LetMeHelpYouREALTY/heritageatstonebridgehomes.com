@@ -7,26 +7,26 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is Heritage inside the conservation area?",
-    answer: "No. It is a residential community in Summerlin West, ZIP 89138.",
+    answer: "No. It is a residential community in Summerlin West, ZIP 89138. Red Rock Canyon is nearby outdoor recreation.",
   },
   {
     question: "Are there mountain views?",
-    answer: "Some homes may have views. Confirm on the specific lot. See the mountain view homes page.",
+    answer: "Some homes may have views. Confirm on the specific lot. The clubhouse looks toward the Strip and Red Rock.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What community facts are sourced?",
-    answer: "Guard-gated 55+, 421 single-story homes, clubhouse amenities.",
+    heading: "What community facts are sourced near Red Rock?",
+    answer: "Heritage at Stonebridge is guard-gated and 55+, with 421 single-story homes and clubhouse amenities. The community site lists Red Rock Canyon as nearby recreation.",
   },
   {
     heading: "How do I visit Red Rock and a home the same day?",
-    answer: "Call (702) 789-6561 to schedule the showing first. Gate check-in is required.",
+    answer: "Call (702) 789-6561 to schedule the showing first. Gate check-in is required. Confirm current conservation-area hours before you drive.",
   },
   {
     heading: "Where is the office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 

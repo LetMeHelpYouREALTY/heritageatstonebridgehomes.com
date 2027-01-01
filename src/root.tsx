@@ -25,12 +25,6 @@ export default component$(() => {
         <link rel="describedby" href="/llms.txt" />
         <link rel="manifest" href="/manifest.json" />
         <RouterHead />
-        {/* RealScout Widget Integration */}
-        <script
-          src="https://em.realscout.com/widgets/realscout-web-components.umd.js"
-          type="module"
-          crossOrigin="anonymous"
-        ></script>
       </head>
       <body lang="en">
         <RouterOutlet />

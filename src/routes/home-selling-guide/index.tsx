@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "Who is the listing agent?",
-    answer: "Dr. Jan Duffy, REALTOR®, licensed since 2008. Phone (702) 789-6561.",
+    answer: "Dr. Jan Duffy, REALTOR®, licensed since 2008. Phone (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138.",
   },
 ] as const;
 
@@ -40,15 +40,14 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Seller guide · Heritage at Stonebridge"
-        title="Selling in Heritage at Stonebridge"
-        lede="I price from sold homes inside this community. Showings check in at the staffed gate. Call (702) 789-6561."
+        eyebrow="Seller guide · Heritage"
+        title="Selling a home in Heritage at Stonebridge"
+        lede="List price comes from sold homes inside this community. Call (702) 789-6561. No invented list price."
         faqs={faqs}
         sections={sections}
         links={links}
         showListings={true}
       />
-      
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={JSON.stringify({
@@ -69,17 +68,17 @@ export const head: DocumentHead = {
   meta: [
     {
       name: "description",
-      content: "Sell a Heritage at Stonebridge home with pricing from this community's MLS sales. Call (702) 789-6561.",
+      content: "How to sell a Heritage at Stonebridge home: comps, HOA file, and staffed-gate showings. Call (702) 789-6561.",
     },
     { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
     { property: "og:title", content: "Heritage at Stonebridge Home Selling Guide | Dr. Jan Duffy" },
-    { property: "og:description", content: "Sell a Heritage at Stonebridge home with pricing from this community's MLS sales. Call (702) 789-6561." },
+    { property: "og:description", content: "How to sell a Heritage at Stonebridge home: comps, HOA file, and staffed-gate showings. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
     { property: "og:url", content: `${SITE_ORIGIN}/home-selling-guide/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Heritage at Stonebridge Home Selling Guide | Dr. Jan Duffy" },
-    { name: "twitter:description", content: "Sell a Heritage at Stonebridge home with pricing from this community's MLS sales. Call (702) 789-6561." },
+    { name: "twitter:description", content: "How to sell a Heritage at Stonebridge home: comps, HOA file, and staffed-gate showings. Call (702) 789-6561." },
   ],
   links: [{ rel: "canonical", href: `${SITE_ORIGIN}/home-selling-guide/` }],
 };

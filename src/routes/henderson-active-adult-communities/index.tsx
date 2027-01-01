@@ -6,33 +6,33 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const faqs = [
   {
-    question: "Is the office in Henderson?",
-    answer: "No. The Google Business Profile address is Crossbridge Dr, Las Vegas, NV 89138.",
+    question: "Is Heritage in Henderson?",
+    answer: "No. Heritage at Stonebridge is in Summerlin West, Las Vegas, ZIP 89138.",
   },
   {
-    question: "Can you still help with Henderson?",
-    answer: "Yes. Call (702) 789-6561. This page does not rank Henderson communities.",
+    question: "Do you rank Henderson communities?",
+    answer: "No. Compare age rules, HOA dues, gate type, and current MLS price. Call (702) 789-6561.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What should a comparison include?",
-    answer: "Age rules, HOA dues, home size, gate type, and MLS price on a stated date.",
+    heading: "What should a Henderson comparison include?",
+    answer: "Age rule, HOA dues from current documents, home size, gate type, and the MLS price on a stated date. This page does not invent those numbers.",
   },
   {
     heading: "Where is Heritage?",
-    answer: "Summerlin West, Las Vegas 89138, not Henderson.",
+    answer: "Summerlin West, Las Vegas 89138. 421 single-story Lennar homes, staffed gate, clubhouse at 930 Silverfir Ct. Office: Crossbridge Dr.",
   },
   {
     heading: "How do I start?",
-    answer: "Call (702) 789-6561.",
+    answer: "Call (702) 789-6561 with the Henderson communities you want compared. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
 const links = [
+  { href: "/community-comparison/", label: "Heritage comparison" },
   { href: "/henderson-real-estate/", label: "Henderson real estate" },
-  { href: "/community-comparison/", label: "Community comparison" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
@@ -40,9 +40,9 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Henderson · active adult"
+        eyebrow="Henderson comparison · Heritage"
         title="Henderson active adult communities"
-        lede="Dr. Jan Duffy's office is in Las Vegas 89138. Call (702) 789-6561 to compare Henderson 55+ communities with Heritage at Stonebridge using current HOA documents."
+        lede="Compare Henderson 55+ communities with Heritage at Stonebridge using current HOA documents. Call (702) 789-6561."
         faqs={faqs}
         sections={sections}
         links={links}

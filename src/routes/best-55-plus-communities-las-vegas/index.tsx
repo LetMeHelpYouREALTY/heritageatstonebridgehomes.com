@@ -11,22 +11,22 @@ const faqs = [
   },
   {
     question: "What facts are sourced for Heritage?",
-    answer: "55+, guard-gated, 421 single-story Lennar homes, Summerlin West 89138.",
+    answer: "55+, guard-gated, 421 single-story Lennar homes, Summerlin West 89138. Clubhouse: 930 Silverfir Ct.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "How this office compares communities",
-    answer: "Age rules, HOA dues from current documents, home size, gate type, amenity list, and MLS price on a stated date.",
+    heading: "How this office compares 55+ communities",
+    answer: "Age rules, HOA dues from current documents, home size, gate type, amenity list, and MLS price on a stated date. Last year's averages stay off the comparison.",
   },
   {
     heading: "What this page will not do",
-    answer: "Invent a rank, a star rating, or a starting price.",
+    answer: "It will not invent a rank, a star rating, or a starting price. Read current Google reviews for this office. Live prices come from the MLS.",
   },
   {
     heading: "How do I tour Heritage?",
-    answer: "Call (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Call (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138. Visitors check in at the staffed gate.",
   },
 ] as const;
 

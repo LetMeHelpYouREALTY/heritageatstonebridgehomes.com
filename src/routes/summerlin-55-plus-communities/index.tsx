@@ -7,32 +7,32 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Which Summerlin 55+ communities do buyers ask about?",
-    answer: "Heritage at Stonebridge, Sun City Summerlin, Siena, and Red Rock Country Club. Each has separate rules.",
+    answer: "Heritage at Stonebridge, Sun City Summerlin, Siena, and Red Rock Country Club come up often. Each has separate rules. Confirm the current HOA packet before you tour.",
   },
   {
-    question: "Do you rank them?",
-    answer: "No. Compare sourced facts: home size, HOA dues, gate type, and current MLS price.",
+    question: "Do you rank Summerlin 55+ communities?",
+    answer: "No. Compare sourced facts: home size, HOA dues, gate type, amenity list, and current MLS price. Call (702) 789-6561 for a dated side-by-side.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What is sourced for Heritage?",
-    answer: "55+, guard-gated, 421 single-story homes, Summerlin West 89138.",
+    heading: "What is sourced for Heritage in Summerlin West?",
+    answer: "Heritage at Stonebridge is 55+, guard-gated, and listed with 421 single-story Lennar homes in ZIP 89138. Published plans cover Cromwell, Stirling, and Evander collections.",
   },
   {
-    heading: "Where is the clubhouse?",
-    answer: "930 Silverfir Ct. Brokerage office: Crossbridge Dr, Las Vegas, NV 89138.",
+    heading: "Where is the Heritage clubhouse?",
+    answer: "The HOA clubhouse is 930 Silverfir Ct, Las Vegas, NV 89138. The brokerage office is Crossbridge Dr, Las Vegas, NV 89138. Those are two different buildings.",
   },
   {
-    heading: "How do I tour?",
-    answer: "Call (702) 789-6561.",
+    heading: "How do I tour a Summerlin 55+ home in Heritage?",
+    answer: "Call (702) 789-6561. Visitors check in at the staffed gatehouse. Access is not a shared code.",
   },
 ] as const;
 
 const links = [
   { href: "/sun-city-del-webb-real-estate/", label: "Sun City Summerlin" },
-  { href: "/community-comparison/", label: "Comparison" },
+  { href: "/community-comparison/", label: "Community comparison" },
   { href: "/amenities/", label: "Amenities" },
 ] as const;
 

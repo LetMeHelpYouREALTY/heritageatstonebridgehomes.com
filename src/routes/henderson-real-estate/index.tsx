@@ -6,33 +6,33 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const faqs = [
   {
-    question: "Where is the office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138. Not a Henderson storefront.",
+    question: "Is the office in Henderson?",
+    answer: "No. Heritage Stonebridge | Homes By Dr. Jan Duffy is at Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
   {
-    question: "Do you publish Henderson medians?",
-    answer: "No. Call for the MLS sheet dated today.",
+    question: "Can you pull Henderson listings?",
+    answer: "Yes. Call with the area and the HOA questions. This page does not invent Henderson prices.",
   },
 ] as const;
 
 const sections = [
   {
     heading: "What can this office do in Henderson?",
-    answer: "Search current MLS listings, schedule tours, and review HOA documents.",
+    answer: "Dr. Jan Duffy can pull current Henderson listings and HOA facts for the community you name. The office itself is in Summerlin West, Las Vegas 89138.",
   },
   {
     heading: "Where is Heritage at Stonebridge?",
-    answer: "Summerlin West, Las Vegas 89138.",
+    answer: "Summerlin West, Las Vegas, ZIP 89138. It is a separate 55+ community from Henderson neighborhoods. Clubhouse: 930 Silverfir Ct.",
   },
   {
-    heading: "How do I start?",
-    answer: "Call (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
+    heading: "How do I start a Henderson search?",
+    answer: "Call or text (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
 const links = [
   { href: "/henderson-active-adult-communities/", label: "Henderson active adult" },
-  { href: "/las-vegas-real-estate/", label: "Las Vegas real estate" },
+  { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Heritage homes" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
@@ -40,9 +40,9 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Henderson real estate"
+        eyebrow="Henderson search · 89138 office"
         title="Henderson real estate"
-        lede="Dr. Jan Duffy helps buyers and sellers in Henderson and Las Vegas. The office address is Crossbridge Dr, Las Vegas, NV 89138. Call (702) 789-6561."
+        lede="This office is in Las Vegas 89138. Call (702) 789-6561 if you want Henderson listings or a Heritage comparison."
         faqs={faqs}
         sections={sections}
         links={links}
