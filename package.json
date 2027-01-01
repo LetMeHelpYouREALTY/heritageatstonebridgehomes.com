@@ -44,7 +44,8 @@
   "dependencies": {
     "@builder.io/qwik": "1.16.0",
     "@builder.io/qwik-city": "1.16.0",
-    "@cerebras/cerebras_cloud_sdk": "^1.50.0"
+    "@cerebras/cerebras_cloud_sdk": "^1.50.0",
+    "@vercel/speed-insights": "2.1.1"
   },
   "keywords": [
     "real-estate",
