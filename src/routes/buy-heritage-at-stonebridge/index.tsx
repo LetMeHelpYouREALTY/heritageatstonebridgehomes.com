@@ -3,7 +3,7 @@ import type { DocumentHead } from "@builder.io/qwik-city";
 import { AmenityGrid } from "~/components/community/AmenityGrid";
 import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
-import { RealScoutOfficeListingsWidget } from "~/components/real-estate/RealScoutOfficeListingsWidget";
+import { HeritageListings } from "~/components/real-estate/HeritageListings";
 import { RealScoutSimpleSearch } from "~/components/real-estate/RealScoutSimpleSearch";
 import { business } from "~/config/business";
 import { COMMUNITY_SOURCE, COMMUNITY_VERIFIED, REALSCOUT_AGENT_ID, community, faqJsonLd } from "~/config/community";
@@ -103,7 +103,11 @@ export default component$(() => {
             <RealScoutSimpleSearch agentEncodedId={REALSCOUT_AGENT_ID} />
           </div>
           <div class="mt-10">
-            <RealScoutOfficeListingsWidget agentEncodedId={REALSCOUT_AGENT_ID} />
+            <h2 class="font-display text-3xl text-hsb-dark">Heritage at Stonebridge listings</h2>
+            <p class="mt-3 text-hsb-text">Live MLS homes on Heritage streets. Prices change.</p>
+            <div class="mt-6">
+              <HeritageListings />
+            </div>
           </div>
         </div>
       </section>

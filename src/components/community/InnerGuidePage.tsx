@@ -88,7 +88,7 @@ export const InnerGuidePage = component$<InnerGuidePageProps>(
           <RealScoutHeroWidget
             agentEncodedId={REALSCOUT_AGENT_ID}
             title="Heritage at Stonebridge listings"
-            subtitle="Live MLS homes from RealScout. Prices change."
+            subtitle="Live MLS homes on Heritage streets. Prices change."
           />
         )}
 

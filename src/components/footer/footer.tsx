@@ -58,7 +58,7 @@ export const Footer = component$(() => {
           <iframe
             title="Map of Heritage Stonebridge at Crossbridge Dr, Las Vegas, NV 89138"
             src={business.mapsEmbedUrl}
-            class="mt-4 h-40 w-full border-0"
+            class="mt-4 h-56 w-full border-0"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
           />

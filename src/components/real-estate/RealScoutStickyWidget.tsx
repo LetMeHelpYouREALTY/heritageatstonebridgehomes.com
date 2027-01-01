@@ -1,5 +1,6 @@
 import { component$, useSignal, useVisibleTask$ } from "@builder.io/qwik";
 import { business } from "~/config/business";
+import { HeritageListings } from "./HeritageListings";
 
 interface RealScoutStickyWidgetProps {
   agentEncodedId: string;
@@ -80,15 +81,7 @@ export const RealScoutStickyWidget = component$<RealScoutStickyWidgetProps>(
                 Live MLS listings. Prices change. Call {business.telephoneDisplay}.
               </p>
               <div class="mb-4 min-h-[300px]">
-                <realscout-office-listings
-                  agent-encoded-id={agentEncodedId}
-                  sort-order={sortOrder}
-                  listing-status={listingStatus}
-                  property-types={propertyTypes}
-                  price-min={priceMin}
-                  price-max={priceMax}
-                  class="w-full"
-                />
+                <HeritageListings />
               </div>
               <a href={business.telephoneHref} class="lux-btn w-full">
                 Call {business.telephoneDisplay}

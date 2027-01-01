@@ -4,7 +4,7 @@ import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { RealScoutAdvancedSearch } from "~/components/real-estate/RealScoutAdvancedSearch";
 import { RealScoutHomeValue } from "~/components/real-estate/RealScoutHomeValue";
-import { RealScoutOfficeListingsWidget } from "~/components/real-estate/RealScoutOfficeListingsWidget";
+import { HeritageListings } from "~/components/real-estate/HeritageListings";
 import { RealScoutSimpleSearch } from "~/components/real-estate/RealScoutSimpleSearch";
 import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
 import { business } from "~/config/business";
@@ -17,7 +17,7 @@ export default component$(() => {
       <CampaignHero
         eyebrow="RealScout search · Summerlin West 89138"
         title="Search Heritage at Stonebridge listings"
-        lede="Live MLS search, home-value tools, and office listings. Prices change. Call (702) 789-6561."
+        lede="Live MLS search, home-value tools, and Heritage street listings. Prices change. Call (702) 789-6561."
       >
         <a href={business.telephoneHref}>Call {business.telephoneDisplay}</a>
         <a href="/homes-for-sale-stonebridge-summerlin">Homes for sale</a>
@@ -49,13 +49,11 @@ export default component$(() => {
 
       <section class="bg-white py-16">
         <div class="lux-wrap border border-hsb-border p-6">
-          <h2 class="font-display text-2xl text-hsb-dark">Current listings</h2>
-          <RealScoutOfficeListingsWidget
-            agentEncodedId={REALSCOUT_AGENT_ID}
-            sortOrder="STATUS_AND_SIGNIFICANT_CHANGE"
-            listingStatus="For Sale"
-            propertyTypes="SFR,MF"
-          />
+          <h2 class="font-display text-2xl text-hsb-dark">Heritage at Stonebridge listings</h2>
+          <p class="mt-2 text-hsb-text">Live MLS homes on Heritage streets. Prices change.</p>
+          <div class="mt-6">
+            <HeritageListings />
+          </div>
         </div>
       </section>
 

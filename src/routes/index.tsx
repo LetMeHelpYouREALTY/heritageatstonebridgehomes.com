@@ -230,7 +230,7 @@ export default component$(() => {
       <RealScoutHeroWidget
         agentEncodedId="QWdlbnQtMjI1MDUw"
         title="Heritage at Stonebridge listings"
-        subtitle="Live MLS homes from RealScout. Prices change."
+        subtitle="Live MLS homes on Heritage streets. Prices change."
       />
     </>
   );

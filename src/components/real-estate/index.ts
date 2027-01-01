@@ -31,6 +31,7 @@ export { PropertyPrice } from "./PropertyPrice";
 // RealScout Widget Arsenal - Complete Lead Generation Suite
 export { RealScoutAdvancedSearch } from "./RealScoutAdvancedSearch";
 export { RealScoutAmenitiesWidget } from "./RealScoutAmenitiesWidget";
+export { HeritageListings } from "./HeritageListings";
 export { RealScoutHeroWidget } from "./RealScoutHeroWidget";
 export { RealScoutHomeValue } from "./RealScoutHomeValue";
 export { RealScoutOfficeListings } from "./RealScoutOfficeListings";
