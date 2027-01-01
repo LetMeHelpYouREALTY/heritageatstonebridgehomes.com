@@ -37,9 +37,10 @@ export const business = {
   postalCode: "89138",
   addressCountry: "US",
   addressDisplay: "Crossbridge Dr, Las Vegas, NV 89138",
+  // Pin from the Google Maps CID embed for this GBP, verified 2027-01-01.
   geo: {
-    latitude: "36.1716",
-    longitude: "-115.3384",
+    latitude: "36.1582496",
+    longitude: "-115.3784089",
   },
   hoursDisplay: "Open daily, 8:00 AM–8:00 PM",
   hoursLines: [
