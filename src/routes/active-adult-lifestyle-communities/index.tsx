@@ -7,7 +7,7 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Where do residents gather?",
-    answer: "The grand clubhouse at 930 Silverfir Ct holds a lounge, kitchen, meeting rooms, and fitness. Hours posted on the community site: 7:00 AM–7:00 PM daily.",
+    answer: "The grand clubhouse at 930 Silverfir Court, Suite A holds a lounge, kitchen, meeting rooms, and fitness. Hours posted on the community site: 7:00 AM–7:00 PM daily.",
   },
   {
     question: "Is the gate staffed?",
@@ -18,7 +18,7 @@ const faqs = [
 const sections = [
   {
     heading: "Where do residents gather at Heritage?",
-    answer: "The clubhouse sits at 930 Silverfir Ct with Strip and Red Rock views. The community site lists a lounge, gourmet kitchen, meeting spaces, pools, and courts.",
+    answer: "The clubhouse sits at 930 Silverfir Court, Suite A with Strip and Red Rock views. The community site lists a lounge, gourmet kitchen, meeting spaces, pools, and courts.",
   },
   {
     heading: "Is the gate staffed for visitors?",
@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "How do I visit the clubhouse and a home?",
-    answer: "Call or text (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Call or text (702) 789-6561. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 

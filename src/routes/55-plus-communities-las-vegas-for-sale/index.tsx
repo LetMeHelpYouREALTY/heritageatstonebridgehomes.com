@@ -18,7 +18,7 @@ const faqs = [
 const sections = [
   {
     heading: "What 55+ facts are sourced for Heritage?",
-    answer: "Heritage at Stonebridge is guard-gated and age-qualified, with 421 single-story Lennar homes in Summerlin West 89138. The clubhouse at 930 Silverfir Ct holds pools, fitness, pickleball, and bocce.",
+    answer: "Heritage at Stonebridge is guard-gated and age-qualified, with 421 single-story Lennar homes in Summerlin West 89138. The clubhouse at 930 Silverfir Court, Suite A holds pools, fitness, pickleball, and bocce.",
   },
   {
     heading: "What is not published on this for-sale page?",

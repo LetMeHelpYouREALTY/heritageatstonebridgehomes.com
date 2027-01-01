@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "Where is the brokerage office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138. Hours: open daily, 8:00 AM–8:00 PM. The clubhouse at 930 Silverfir Ct is the HOA building.",
+    answer: "930 Silverfir Court, Suite B, Las Vegas, NV 89138. Hours: open daily, 8:00 AM–8:00 PM. The clubhouse at 930 Silverfir Court, Suite A is the HOA building.",
   },
 ] as const;
 

@@ -18,7 +18,7 @@ const faqs = [
 const sections = [
   {
     heading: "Heritage at Stonebridge amenities",
-    answer: "The clubhouse at 930 Silverfir Ct holds pools, fitness, pickleball, and bocce. Visitors check in at the staffed gate. Clubhouse hours posted: 7:00 AM–7:00 PM daily.",
+    answer: "The clubhouse at 930 Silverfir Court, Suite A holds pools, fitness, pickleball, and bocce. Visitors check in at the staffed gate. Clubhouse hours posted: 7:00 AM–7:00 PM daily.",
   },
   {
     heading: "Buying in Heritage at Stonebridge",
@@ -30,7 +30,7 @@ const sections = [
   },
   {
     heading: "Market numbers",
-    answer: "Median price and days on market stay unpublished until the MLS sheet is pulled for that date. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Median price and days on market stay unpublished until the MLS sheet is pulled for that date. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
 ] as const;
 

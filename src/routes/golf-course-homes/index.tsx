@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "Where is the community?",
-    answer: "Summerlin West, Las Vegas, NV 89138. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Summerlin West, Las Vegas, NV 89138. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
 ] as const;
 

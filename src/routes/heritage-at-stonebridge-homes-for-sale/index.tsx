@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "Where is the office?",
-    answer: "Heritage Stonebridge | Homes By Dr. Jan Duffy is at Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Heritage Stonebridge | Homes By Dr. Jan Duffy is at 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
   {
     heading: "Who is the agent?",

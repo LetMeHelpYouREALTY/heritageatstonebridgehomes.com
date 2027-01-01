@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "Where is the community?",
-    answer: "Summerlin West, Las Vegas, ZIP 89138. The HOA clubhouse is 930 Silverfir Ct. Dr. Jan Duffy's office is Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Summerlin West, Las Vegas, ZIP 89138. The HOA clubhouse is 930 Silverfir Court, Suite A. Dr. Jan Duffy's office is 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
   {
     heading: "How do I tour a home?",

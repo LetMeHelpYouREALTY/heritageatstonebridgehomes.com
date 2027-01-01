@@ -22,11 +22,11 @@ const sections = [
   },
   {
     heading: "What amenities are listed for these 55+ homes?",
-    answer: "Heated pools, a hot tub, fitness, a grand clubhouse, pickleball, bocce, and walking paths. Clubhouse: 930 Silverfir Ct.",
+    answer: "Heated pools, a hot tub, fitness, a grand clubhouse, pickleball, bocce, and walking paths. Clubhouse: 930 Silverfir Court, Suite A.",
   },
   {
     heading: "How do I tour?",
-    answer: "Call (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Call (702) 789-6561. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 

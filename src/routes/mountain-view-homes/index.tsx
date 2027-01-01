@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "How do I see a lot in person?",
-    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
 ] as const;
 

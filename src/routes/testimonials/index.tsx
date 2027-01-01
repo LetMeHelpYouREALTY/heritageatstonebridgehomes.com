@@ -11,14 +11,14 @@ const faqs = [
   },
   {
     question: "How do I contact the office?",
-    answer: "Call or text (702) 789-6561. Open daily, 8:00 AM–8:00 PM. Address: Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Call or text (702) 789-6561. Open daily, 8:00 AM–8:00 PM. Address: 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
 ] as const;
 
 const sections = [
   {
     heading: "Where are the reviews?",
-    answer: "Open the Google reviews for this office. The Google Business Profile name is Heritage Stonebridge | Homes By Dr. Jan Duffy. Phone (702) 789-6561. Address Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Open the Google reviews for this office. The Google Business Profile name is Heritage Stonebridge | Homes By Dr. Jan Duffy. Phone (702) 789-6561. Address 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
   {
     heading: "Why are there no quoted testimonials here?",
@@ -53,7 +53,7 @@ export default component$(() => {
         dangerouslySetInnerHTML={JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
-          name: "Heritage at Stonebridge Reviews | Google Reviews for Dr. Jan Duffy",
+          name: "Dr. Jan Duffy Google Reviews | Heritage Stonebridge",
           url: `${SITE_ORIGIN}/testimonials/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
@@ -64,20 +64,20 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge Reviews | Google Reviews for Dr. Jan Duffy",
+  title: "Dr. Jan Duffy Google Reviews | Heritage Stonebridge",
   meta: [
     {
       name: "description",
       content: "Read current Google reviews for Heritage Stonebridge | Homes By Dr. Jan Duffy. This site does not invent testimonials or star ratings. Call (702) 789-6561.",
     },
     { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
-    { property: "og:title", content: "Heritage at Stonebridge Reviews | Google Reviews for Dr. Jan Duffy" },
+    { property: "og:title", content: "Dr. Jan Duffy Google Reviews | Heritage Stonebridge" },
     { property: "og:description", content: "Read current Google reviews for Heritage Stonebridge | Homes By Dr. Jan Duffy. This site does not invent testimonials or star ratings. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
     { property: "og:url", content: `${SITE_ORIGIN}/testimonials/` },
     { name: "twitter:card", content: "summary_large_image" },
-    { name: "twitter:title", content: "Heritage at Stonebridge Reviews | Google Reviews for Dr. Jan Duffy" },
+    { name: "twitter:title", content: "Dr. Jan Duffy Google Reviews | Heritage Stonebridge" },
     { name: "twitter:description", content: "Read current Google reviews for Heritage Stonebridge | Homes By Dr. Jan Duffy. This site does not invent testimonials or star ratings. Call (702) 789-6561." },
   ],
   links: [{ rel: "canonical", href: `${SITE_ORIGIN}/testimonials/` }],

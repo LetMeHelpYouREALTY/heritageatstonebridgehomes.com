@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "Where is the Heritage clubhouse?",
-    answer: "The HOA clubhouse is 930 Silverfir Ct, Las Vegas, NV 89138. The brokerage office is Crossbridge Dr, Las Vegas, NV 89138. Those are two different buildings.",
+    answer: "The HOA clubhouse is 930 Silverfir Court, Suite A, Las Vegas, NV 89138. The brokerage office is 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Those are two different buildings.",
   },
   {
     heading: "How do I tour a Summerlin 55+ home in Heritage?",

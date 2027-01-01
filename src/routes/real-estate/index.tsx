@@ -91,12 +91,12 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Search Heritage at Stonebridge Listings | RealScout | Dr. Jan Duffy",
+  title: "Heritage at Stonebridge Home Search | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
       content:
-        "Search Heritage at Stonebridge and Las Vegas listings with RealScout. Call (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+        "Search Heritage at Stonebridge and Las Vegas listings with RealScout. Call (702) 789-6561. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
     },
     { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
     { property: "og:title", content: "Search Heritage at Stonebridge Listings | RealScout" },

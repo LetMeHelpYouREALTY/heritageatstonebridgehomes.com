@@ -19,7 +19,7 @@ export const NapBar = component$(() => {
           <span class="mx-2" aria-hidden="true">
             ·
           </span>
-          <a href={business.telephoneHref} class="font-semibold">
+          <a href={business.telephoneHref} class="whitespace-nowrap font-semibold">
             {business.telephoneDisplay}
           </a>
         </p>

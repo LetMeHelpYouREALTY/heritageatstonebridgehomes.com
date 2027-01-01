@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "Where is Heritage at Stonebridge?",
-    answer: "Summerlin West, Las Vegas, NV 89138. Office: Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
+    answer: "Summerlin West, Las Vegas, NV 89138. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
 ] as const;
 
@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "What is unique about Heritage at Stonebridge?",
-    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse with pools, fitness, pickleball, and bocce. The clubhouse is 930 Silverfir Ct.",
+    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse with pools, fitness, pickleball, and bocce. The clubhouse is 930 Silverfir Court, Suite A.",
   },
   {
     heading: "How do I get a side-by-side?",

@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "Where is the office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
+    answer: "930 Silverfir Court, Suite B, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
@@ -22,11 +22,11 @@ const sections = [
   },
   {
     heading: "Where is the clubhouse?",
-    answer: "930 Silverfir Ct, Las Vegas, NV 89138. Pools, fitness, pickleball, and bocce sit at the clubhouse. Hours posted: 7:00 AM–7:00 PM daily.",
+    answer: "930 Silverfir Court, Suite A, Las Vegas, NV 89138. Pools, fitness, pickleball, and bocce sit at the clubhouse. Hours posted: 7:00 AM–7:00 PM daily.",
   },
   {
     heading: "Where is the brokerage office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138. That is not the clubhouse. Phone (702) 789-6561.",
+    answer: "930 Silverfir Court, Suite B, Las Vegas, NV 89138. The HOA clubhouse is Suite A. Phone (702) 789-6561.",
   },
 ] as const;
 

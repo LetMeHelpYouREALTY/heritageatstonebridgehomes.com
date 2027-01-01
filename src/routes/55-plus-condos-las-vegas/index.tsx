@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "Can you help find a 55+ condo?",
-    answer: "Yes. Call (702) 789-6561 with the area and the HOA budget from current documents. This office is at Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Yes. Call (702) 789-6561 with the area and the HOA budget from current documents. This office is at 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
 ] as const;
 

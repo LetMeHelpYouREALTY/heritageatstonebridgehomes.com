@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "Where is the community?",
-    answer: "Summerlin West, Las Vegas, ZIP 89138. Clubhouse: 930 Silverfir Ct. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Summerlin West, Las Vegas, ZIP 89138. Clubhouse: 930 Silverfir Court, Suite A. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
   {
     heading: "How do I tour a new or resale home?",

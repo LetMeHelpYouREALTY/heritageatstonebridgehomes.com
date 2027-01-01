@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "How do I see a home near Red Rock?",
-    answer: "Call (702) 789-6561 to schedule the showing first. Gate check-in is required. The office is Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Call (702) 789-6561 to schedule the showing first. Gate check-in is required. The office is 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
 ] as const;
 

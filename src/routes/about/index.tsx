@@ -42,7 +42,7 @@ export const head: DocumentHead = {
   meta: [
     {
       name: "description",
-      content: `Meet Dr. Jan Duffy, REALTOR® with ${business.broker}, license ${business.license}. Heritage at Stonebridge, Summerlin West. Call ${business.telephoneDisplay}.`,
+      content: `Dr. Jan Duffy, REALTOR® with ${business.broker}, license ${business.license}, serves Heritage at Stonebridge. Call ${business.telephoneDisplay}.`,
     },
     { property: "og:title", content: "About Dr. Jan Duffy | Heritage at Stonebridge Realtor" },
     {

@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "Where do I meet for a gated-community tour?",
-    answer: "Call (702) 789-6561 for showing instructions. Office: Crossbridge Dr, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Call (702) 789-6561 for showing instructions. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
@@ -53,7 +53,7 @@ export default component$(() => {
         dangerouslySetInnerHTML={JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
-          name: "Gated Heritage at Stonebridge | Staffed Gate in Summerlin West",
+          name: "Gated Heritage at Stonebridge Homes | Summerlin West",
           url: `${SITE_ORIGIN}/gated-communities/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
@@ -64,20 +64,20 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Gated Heritage at Stonebridge | Staffed Gate in Summerlin West",
+  title: "Gated Heritage at Stonebridge Homes | Summerlin West",
   meta: [
     {
       name: "description",
       content: "Heritage at Stonebridge uses a staffed gatehouse, not a shared code. Call (702) 789-6561 to tour homes in this Summerlin West 55+ community.",
     },
     { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
-    { property: "og:title", content: "Gated Heritage at Stonebridge | Staffed Gate in Summerlin West" },
+    { property: "og:title", content: "Gated Heritage at Stonebridge Homes | Summerlin West" },
     { property: "og:description", content: "Heritage at Stonebridge uses a staffed gatehouse, not a shared code. Call (702) 789-6561 to tour homes in this Summerlin West 55+ community." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
     { property: "og:url", content: `${SITE_ORIGIN}/gated-communities/` },
     { name: "twitter:card", content: "summary_large_image" },
-    { name: "twitter:title", content: "Gated Heritage at Stonebridge | Staffed Gate in Summerlin West" },
+    { name: "twitter:title", content: "Gated Heritage at Stonebridge Homes | Summerlin West" },
     { name: "twitter:description", content: "Heritage at Stonebridge uses a staffed gatehouse, not a shared code. Call (702) 789-6561 to tour homes in this Summerlin West 55+ community." },
   ],
   links: [{ rel: "canonical", href: `${SITE_ORIGIN}/gated-communities/` }],
