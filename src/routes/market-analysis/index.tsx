@@ -7,7 +7,7 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "What is the median home price in Summerlin?",
-    answer: "UNKNOWN on this page until the MLS sheet is pulled. Call (702) 789-6561.",
+    answer: "Call (702) 789-6561 for the current median from a dated MLS sheet.",
   },
   {
     question: "Do you publish a list-to-sale ratio?",

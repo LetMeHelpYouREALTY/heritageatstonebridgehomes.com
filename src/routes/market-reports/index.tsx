@@ -7,7 +7,7 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "What is the median price in Heritage at Stonebridge?",
-    answer: "UNKNOWN until the MLS sheet is pulled. Call (702) 789-6561 for the current number.",
+    answer: "Call (702) 789-6561 for the current median from a dated MLS sheet.",
   },
   {
     question: "Do you invent star ratings or market stats?",
@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "Why no median price on this page?",
-    answer: "A published median goes stale. UNKNOWN figures stay off the page until the MLS sheet is pulled for that date.",
+    answer: "A published median goes stale. Unverified figures stay off the page until the MLS sheet is pulled for that date.",
   },
 ] as const;
 

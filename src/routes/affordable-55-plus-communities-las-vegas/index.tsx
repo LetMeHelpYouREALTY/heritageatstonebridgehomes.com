@@ -7,7 +7,7 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "What is the starting price in Heritage?",
-    answer: "UNKNOWN until the MLS sheet is pulled. Call (702) 789-6561. This page does not invent a starting price.",
+    answer: "Call (702) 789-6561 for the current starting price from the MLS sheet. This page does not invent a starting price.",
   },
   {
     question: "How should a budget search work?",

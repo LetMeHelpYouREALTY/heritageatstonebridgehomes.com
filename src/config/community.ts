@@ -9,6 +9,54 @@ export const COMMUNITY_SOURCE = "https://www.heritageatstonebridge.org/";
 export const COMMUNITY_VERIFIED = "2026-09-27";
 
 export const REALSCOUT_AGENT_ID = "QWdlbnQtMjI1MDUw";
+export const REALSCOUT_SUBDOMAIN = "drjanduffy";
+
+/**
+ * Street names inside the Heritage at Stonebridge gates.
+ * ZIP 89138 and the Stonebridge neighborhood also cover Scots Pine, Montecito,
+ * and other Summerlin West streets, so listings are matched by street name.
+ */
+export const REALSCOUT_GRAPHQL_URL =
+  "https://drjanduffy.realscout.com/graphql-homebuyer";
+
+/** Map bounds that cover the gated Heritage streets, used to query RealScout. */
+export const HERITAGE_SEARCH_BOUNDS = {
+  ne_lat: 36.172,
+  ne_lon: -115.368,
+  sw_lat: 36.15,
+  sw_lon: -115.388,
+} as const;
+
+export const HERITAGE_STREET_PATTERNS = [
+  /\bheritage bend\b/i,
+  /\bwoodburn\b/i,
+  /\bbelle?forte\b/i,
+  /\ballister fields?\b/i,
+  /\bmayfield manor\b/i,
+  /\bprimrose grove\b/i,
+  /\badair grove\b/i,
+  /\bcalluna hills\b/i,
+  /\bmarket grove\b/i,
+  /\bedinburgh fields\b/i,
+  /\btwinflower peak\b/i,
+  /\bkings cliff\b/i,
+  /\bregent terrace\b/i,
+  /\bnorwood heights\b/i,
+  /\bcarlton terrace\b/i,
+  /\btony willis\b/i,
+  /\bheritage heights\b/i,
+  /\belmwood forest\b/i,
+  /\bsilverfir\b/i,
+  /\bnorfolk pine\b/i,
+] as const;
+
+export function isHeritageListingAddress(address: string): boolean {
+  return HERITAGE_STREET_PATTERNS.some((pattern) => pattern.test(address));
+}
+
+export function realScoutListingUrl(slug: string): string {
+  return `https://${REALSCOUT_SUBDOMAIN}.realscout.com/homesearch/listings/${slug}`;
+}
 
 export const community = {
   homes: 421,

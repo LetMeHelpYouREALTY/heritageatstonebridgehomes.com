@@ -4,9 +4,9 @@ import { AmenityGrid } from "~/components/community/AmenityGrid";
 import { BreadcrumbNav } from "~/components/community/BreadcrumbNav";
 import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
-import { RealScoutOfficeListingsWidget } from "~/components/real-estate/RealScoutOfficeListingsWidget";
+import { HeritageListings } from "~/components/real-estate/HeritageListings";
 import { business } from "~/config/business";
-import { REALSCOUT_AGENT_ID, breadcrumbJsonLd, community, faqJsonLd } from "~/config/community";
+import { breadcrumbJsonLd, community, faqJsonLd } from "~/config/community";
 import { CONTENT_LASTMOD, SITE_ORIGIN, pageUrl } from "~/config/schema";
 
 const faqs = [
@@ -102,9 +102,7 @@ export default component$(() => {
             <h2 class="font-display text-3xl text-hsb-dark">Other Heritage at Stonebridge homes</h2>
             <p class="mt-3 text-hsb-text">Live MLS inventory. Not a substitute for this listing's sheet.</p>
             <div class="mt-6">
-              <RealScoutOfficeListingsWidget
-                agentEncodedId={REALSCOUT_AGENT_ID}
-              />
+              <HeritageListings />
             </div>
           </div>
         </div>
