@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "Who can help with a budget search?",
-    answer: "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC. Office: Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
+    answer: "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
 ] as const;
 

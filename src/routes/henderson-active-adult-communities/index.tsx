@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "Where is Heritage?",
-    answer: "Summerlin West, Las Vegas 89138. 421 single-story Lennar homes, staffed gate, clubhouse at 930 Silverfir Ct. Office: Crossbridge Dr.",
+    answer: "Summerlin West, Las Vegas 89138. 421 single-story Lennar homes, staffed gate, clubhouse at 930 Silverfir Court, Suite A. Office: 930 Silverfir Court, Suite B.",
   },
   {
     heading: "How do I start?",

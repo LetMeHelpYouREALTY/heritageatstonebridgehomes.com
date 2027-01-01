@@ -5,7 +5,7 @@ import { business } from "~/config/business";
 import { SITE_ORIGIN } from "~/config/schema";
 
 export const head: DocumentHead = {
-  title: `Terms of Service | ${business.name}`,
+  title: `Terms of Service | Heritage Stonebridge`,
   meta: [
     {
       name: "description",

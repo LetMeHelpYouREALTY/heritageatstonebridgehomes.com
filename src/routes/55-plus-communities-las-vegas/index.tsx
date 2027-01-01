@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "How do I visit Heritage from this office?",
-    answer: "Call (702) 789-6561. The office is Crossbridge Dr, Las Vegas, NV 89138, open daily 8:00 AM–8:00 PM. Visitors check in at the staffed gate with Dr. Jan Duffy.",
+    answer: "Call (702) 789-6561. The office is 930 Silverfir Court, Suite B, Las Vegas, NV 89138, open daily 8:00 AM–8:00 PM. Visitors check in at the staffed gate with Dr. Jan Duffy.",
   },
 ] as const;
 

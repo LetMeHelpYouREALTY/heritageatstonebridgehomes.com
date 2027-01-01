@@ -7,7 +7,7 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is the office in Boulder City?",
-    answer: "No. The office is Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
+    answer: "No. The office is 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
   {
     question: "Can you pull Boulder City listings?",
@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "Where is Heritage at Stonebridge?",
-    answer: "Summerlin West, ZIP 89138. It is a guard-gated 55+ Lennar community, separate from Boulder City. Clubhouse: 930 Silverfir Ct.",
+    answer: "Summerlin West, ZIP 89138. It is a guard-gated 55+ Lennar community, separate from Boulder City. Clubhouse: 930 Silverfir Court, Suite A.",
   },
   {
     heading: "How do I start?",

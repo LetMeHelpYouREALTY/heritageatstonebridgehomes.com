@@ -20,7 +20,7 @@ const sections = [
   {
     heading: "What do I confirm before a Heritage at Stonebridge tour?",
     answer:
-      "Confirm the 55+ rule and monthly dues in the current HOA documents, then check that the home is on the live MLS. The clubhouse is at 930 Silverfir Ct. The brokerage office is Crossbridge Dr, Las Vegas, NV 89138. Call (702) 789-6561 to set the staffed-gate tour.",
+      "Confirm the 55+ rule and monthly dues in the current HOA documents, then check that the home is on the live MLS. The clubhouse is at 930 Silverfir Court, Suite A. The brokerage office is 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Call (702) 789-6561 to set the staffed-gate tour.",
   },
   {
     heading: "Which floor plans are in Heritage at Stonebridge?",

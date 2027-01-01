@@ -7,7 +7,7 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is the office in Henderson?",
-    answer: "No. Heritage Stonebridge | Homes By Dr. Jan Duffy is at Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
+    answer: "No. Heritage Stonebridge | Homes By Dr. Jan Duffy is at 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
   {
     question: "Can you pull Henderson listings?",
@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "Where is Heritage at Stonebridge?",
-    answer: "Summerlin West, Las Vegas, ZIP 89138. It is a separate 55+ community from Henderson neighborhoods. Clubhouse: 930 Silverfir Ct.",
+    answer: "Summerlin West, Las Vegas, ZIP 89138. It is a separate 55+ community from Henderson neighborhoods. Clubhouse: 930 Silverfir Court, Suite A.",
   },
   {
     heading: "How do I start a Henderson search?",

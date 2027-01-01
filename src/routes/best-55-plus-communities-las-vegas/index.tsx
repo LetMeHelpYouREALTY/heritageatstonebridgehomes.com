@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "What facts are sourced for Heritage?",
-    answer: "55+, guard-gated, 421 single-story Lennar homes, Summerlin West 89138. Clubhouse: 930 Silverfir Ct.",
+    answer: "55+, guard-gated, 421 single-story Lennar homes, Summerlin West 89138. Clubhouse: 930 Silverfir Court, Suite A.",
   },
 ] as const;
 
@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "How do I tour Heritage?",
-    answer: "Call (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138. Visitors check in at the staffed gate.",
+    answer: "Call (702) 789-6561. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Visitors check in at the staffed gate.",
   },
 ] as const;
 

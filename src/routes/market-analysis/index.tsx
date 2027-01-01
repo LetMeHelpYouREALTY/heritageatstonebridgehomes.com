@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "What facts stay on the page?",
-    answer: "421 single-story homes, staffed gate, clubhouse at 930 Silverfir Ct, office at Crossbridge Dr, Las Vegas, NV 89138, phone (702) 789-6561.",
+    answer: "421 single-story homes, staffed gate, clubhouse at 930 Silverfir Court, Suite A, office at 930 Silverfir Court, Suite B, Las Vegas, NV 89138, phone (702) 789-6561.",
   },
   {
     heading: "How do I get a personal report?",

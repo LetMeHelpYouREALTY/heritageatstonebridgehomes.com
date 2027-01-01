@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "What can I get on a call?",
-    answer: "Current homes for sale, recent closed sales in this community, and HOA questions. Office: Crossbridge Dr, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Current homes for sale, recent closed sales in this community, and HOA questions. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
   },
   {
     heading: "Why no median price on this page?",

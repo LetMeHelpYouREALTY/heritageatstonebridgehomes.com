@@ -56,7 +56,7 @@ export const Footer = component$(() => {
         <div>
           <h2 class="font-display text-xl">Office map</h2>
           <iframe
-            title="Map of Heritage Stonebridge at Crossbridge Dr, Las Vegas, NV 89138"
+            title="Map of Heritage Stonebridge at 930 Silverfir Court, Suite B, Las Vegas, NV 89138"
             src={business.mapsEmbedUrl}
             class="mt-4 h-40 w-full border-0"
             loading="lazy"

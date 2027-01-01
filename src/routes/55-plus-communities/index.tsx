@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "Where is the office?",
-    answer: "Heritage Stonebridge | Homes By Dr. Jan Duffy is at Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Heritage Stonebridge | Homes By Dr. Jan Duffy is at 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "What is on site at Heritage at Stonebridge?",
-    answer: "The community site lists a staffed gate, clubhouse, heated pools, fitness, pickleball, bocce, and walking paths. The HOA clubhouse is 930 Silverfir Ct, Las Vegas, NV 89138. That building is not the brokerage office.",
+    answer: "The community site lists a staffed gate, clubhouse, heated pools, fitness, pickleball, bocce, and walking paths. The HOA clubhouse is 930 Silverfir Court, Suite A, Las Vegas, NV 89138. That building is not the brokerage office.",
   },
   {
     heading: "How do I tour a 55+ home here?",

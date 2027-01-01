@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "How do I start?",
-    answer: "Call or text (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Call or text (702) 789-6561. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
@@ -42,7 +42,7 @@ export default component$(() => {
       <InnerGuidePage
         eyebrow="Las Vegas · 89138 office"
         title="Las Vegas real estate help"
-        lede="This office works from Crossbridge Dr in Summerlin West, with a focus on Heritage at Stonebridge. Call (702) 789-6561."
+        lede="This office works from 930 Silverfir Court, Suite B, in Summerlin West, with a focus on Heritage at Stonebridge. Call (702) 789-6561."
         faqs={faqs}
         sections={sections}
         links={links}

@@ -22,11 +22,11 @@ const sections = [
   },
   {
     heading: "What is listed for Heritage at Stonebridge?",
-    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse at 930 Silverfir Ct. List prices change with the MLS.",
+    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse at 930 Silverfir Court, Suite A. List prices change with the MLS.",
   },
   {
     heading: "How do I tour a Summerlin home in Heritage?",
-    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
 ] as const;
 

@@ -22,7 +22,7 @@ const sections = [
   },
   {
     heading: "What is sourced for Heritage in that comparison?",
-    answer: "The community site lists 421 single-story Lennar homes, a staffed gatehouse, and a clubhouse at 930 Silverfir Ct. Published plans list Cromwell, Stirling, and Evander.",
+    answer: "The community site lists 421 single-story Lennar homes, a staffed gatehouse, and a clubhouse at 930 Silverfir Court, Suite A. Published plans list Cromwell, Stirling, and Evander.",
   },
   {
     heading: "How do I tour both communities?",

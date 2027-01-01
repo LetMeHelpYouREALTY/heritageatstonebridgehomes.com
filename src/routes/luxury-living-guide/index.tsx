@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "What is at the clubhouse?",
-    answer: "Pools, fitness, lounge, kitchen, pickleball, and bocce. Address: 930 Silverfir Ct, Las Vegas, NV 89138.",
+    answer: "Pools, fitness, lounge, kitchen, pickleball, and bocce. Address: 930 Silverfir Court, Suite A, Las Vegas, NV 89138.",
   },
 ] as const;
 
@@ -21,12 +21,12 @@ const sections = [
     answer: "The community site describes a staffed gatehouse. Guests can be pre-registered. Temporary codes cover showings, contractors, and deliveries.",
   },
   {
-    heading: "What is at the clubhouse?",
+    heading: "Clubhouse amenities and hours",
     answer: "Heated pools, a hot tub, fitness, a lounge, kitchen, pickleball, and bocce. Hours posted on the community site: 7:00 AM–7:00 PM daily.",
   },
   {
     heading: "Who helps with a purchase or sale?",
-    answer: "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC. Office: Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
+    answer: "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
 ] as const;
 

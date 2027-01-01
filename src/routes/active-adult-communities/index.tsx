@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "What amenities are on site?",
-    answer: "Heated pools, fitness, clubhouse, pickleball, bocce, trails, and a staffed gate. Clubhouse: 930 Silverfir Ct, Las Vegas, NV 89138.",
+    answer: "Heated pools, fitness, clubhouse, pickleball, bocce, trails, and a staffed gate. Clubhouse: 930 Silverfir Court, Suite A, Las Vegas, NV 89138.",
   },
 ] as const;
 

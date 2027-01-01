@@ -31,15 +31,15 @@ export const business = {
   placeId: "ChIJOdHQ97m_yIARlY1CLNq9RSY",
   license: "S.0197614.LLC",
   broker: "Berkshire Hathaway HomeServices Nevada Properties",
-  streetAddress: "Crossbridge Dr",
+  streetAddress: "930 Silverfir Court, Suite B",
   addressLocality: "Las Vegas",
   addressRegion: "NV",
   postalCode: "89138",
   addressCountry: "US",
-  addressDisplay: "Crossbridge Dr, Las Vegas, NV 89138",
+  addressDisplay: "930 Silverfir Court, Suite B, Las Vegas, NV 89138",
   geo: {
-    latitude: "36.1716",
-    longitude: "-115.3384",
+    latitude: "36.1582366",
+    longitude: "-115.3783524",
   },
   hoursDisplay: "Open daily, 8:00 AM–8:00 PM",
   hoursLines: [
@@ -53,7 +53,7 @@ export const business = {
   ],
   mapsUrl: "https://maps.google.com/maps?cid=2757819091577376149",
   mapsEmbedUrl:
-    "https://maps.google.com/maps?q=place_id:ChIJOdHQ97m_yIARlY1CLNq9RSY&output=embed",
+    "https://maps.google.com/maps?cid=2757819091577376149&z=16&output=embed",
   reviewsUrl: "https://search.google.com/local/reviews?placeid=ChIJOdHQ97m_yIARlY1CLNq9RSY",
 } as const;
 

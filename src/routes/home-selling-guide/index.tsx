@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     question: "Who is the listing agent?",
-    answer: "Dr. Jan Duffy, REALTOR®, licensed since 2008. Phone (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Dr. Jan Duffy, REALTOR®, licensed since 2008. Phone (702) 789-6561. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
 ] as const;
 
@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "Where are the HOA documents?",
-    answer: "Owners use Connect for community updates, meeting minutes, financials, and governing documents. The clubhouse is at 930 Silverfir Ct.",
+    answer: "Owners use Connect for community updates, meeting minutes, financials, and governing documents. The clubhouse is at 930 Silverfir Court, Suite A.",
   },
 ] as const;
 

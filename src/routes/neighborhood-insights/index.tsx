@@ -18,11 +18,11 @@ const faqs = [
 const sections = [
   {
     heading: "Where is Heritage at Stonebridge?",
-    answer: "The community is in Summerlin West, Las Vegas, ZIP 89138. Dr. Jan Duffy's office is Crossbridge Dr, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
+    answer: "The community is in Summerlin West, Las Vegas, ZIP 89138. Dr. Jan Duffy's office is 930 Silverfir Court, Suite B, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
   },
   {
     heading: "What is the clubhouse address?",
-    answer: "The HOA clubhouse is at 930 Silverfir Ct, Las Vegas, NV 89138. That is the association building, not the brokerage office. Clubhouse phone (725) 204-7908.",
+    answer: "The HOA clubhouse is at 930 Silverfir Court, Suite A, Las Vegas, NV 89138. That is the association building, not the brokerage office. Clubhouse phone (725) 204-7908.",
   },
   {
     heading: "How many homes are in the community?",
@@ -68,17 +68,17 @@ export const head: DocumentHead = {
   meta: [
     {
       name: "description",
-      content: "Facts about Heritage at Stonebridge in Summerlin West 89138: 421 homes, staffed gate, clubhouse at 930 Silverfir Ct. Call (702) 789-6561.",
+      content: "Facts about Heritage at Stonebridge in Summerlin West 89138: 421 homes, staffed gate, clubhouse at 930 Silverfir Court, Suite A. Call (702) 789-6561.",
     },
     { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
     { property: "og:title", content: "Heritage at Stonebridge Neighborhood Facts | 89138" },
-    { property: "og:description", content: "Facts about Heritage at Stonebridge in Summerlin West 89138: 421 homes, staffed gate, clubhouse at 930 Silverfir Ct. Call (702) 789-6561." },
+    { property: "og:description", content: "Facts about Heritage at Stonebridge in Summerlin West 89138: 421 homes, staffed gate, clubhouse at 930 Silverfir Court, Suite A. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
     { property: "og:url", content: `${SITE_ORIGIN}/neighborhood-insights/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Heritage at Stonebridge Neighborhood Facts | 89138" },
-    { name: "twitter:description", content: "Facts about Heritage at Stonebridge in Summerlin West 89138: 421 homes, staffed gate, clubhouse at 930 Silverfir Ct. Call (702) 789-6561." },
+    { name: "twitter:description", content: "Facts about Heritage at Stonebridge in Summerlin West 89138: 421 homes, staffed gate, clubhouse at 930 Silverfir Court, Suite A. Call (702) 789-6561." },
   ],
   links: [{ rel: "canonical", href: `${SITE_ORIGIN}/neighborhood-insights/` }],
 };

@@ -35,14 +35,14 @@ const crumbScript = breadcrumbJsonLd([
 const pageScript = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "WebPage",
-  name: "Heritage at Stonebridge Amenities | Clubhouse, Pools, Pickleball",
+  name: "Heritage at Stonebridge Amenities | Pools and Clubhouse",
   url: pageUrl("/amenities"),
   dateModified: CONTENT_LASTMOD,
   about: { "@id": `${SITE_ORIGIN}/#community` },
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge Amenities | Clubhouse, Pools, Pickleball",
+  title: "Heritage at Stonebridge Amenities | Pools and Clubhouse",
   meta: [
     {
       name: "description",

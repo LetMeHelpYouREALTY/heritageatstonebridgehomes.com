@@ -7,7 +7,7 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is Heritage in Summerlin?",
-    answer: "Yes. Heritage at Stonebridge is in Summerlin West, Las Vegas, ZIP 89138. The brokerage office is Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Yes. Heritage at Stonebridge is in Summerlin West, Las Vegas, ZIP 89138. The brokerage office is 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
   {
     question: "Do Summerlin 55+ communities share one HOA?",
@@ -18,7 +18,7 @@ const faqs = [
 const sections = [
   {
     heading: "What is sourced for Heritage in Summerlin?",
-    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse at 930 Silverfir Ct. Age qualification is 55+. Confirm the current rule in the HOA packet.",
+    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse at 930 Silverfir Court, Suite A. Age qualification is 55+. Confirm the current rule in the HOA packet.",
   },
   {
     heading: "What other Summerlin names come up?",

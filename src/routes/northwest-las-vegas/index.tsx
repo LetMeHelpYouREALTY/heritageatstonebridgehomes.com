@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "How do I search northwest Las Vegas homes?",
-    answer: "Call (702) 789-6561 or use the RealScout listings on this page. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Call (702) 789-6561 or use the RealScout listings on this page. Office: 930 Silverfir Court, Suite B, Las Vegas, NV 89138.",
   },
 ] as const;
 
