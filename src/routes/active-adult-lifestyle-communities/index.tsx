@@ -6,33 +6,33 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const faqs = [
   {
-    question: "What amenities are on site?",
-    answer: "The community site lists pools, fitness, pickleball, bocce, and a staffed gate. See the amenities page for photos.",
+    question: "Where do residents gather?",
+    answer: "The grand clubhouse at 930 Silverfir Ct holds a lounge, kitchen, meeting rooms, and fitness. Hours posted on the community site: 7:00 AM–7:00 PM daily.",
   },
   {
-    question: "Who runs the clubhouse?",
-    answer: "The HOA. Clubhouse phone (725) 204-7908. Brokerage questions go to (702) 789-6561.",
+    question: "Is the gate staffed?",
+    answer: "Yes. Visitors check in at the gatehouse. Access is not a shared code.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "Where do residents gather?",
-    answer: "Clubhouse at 930 Silverfir Ct, with lounge, fitness, and pool areas.",
+    heading: "Where do residents gather at Heritage?",
+    answer: "The clubhouse sits at 930 Silverfir Ct with Strip and Red Rock views. The community site lists a lounge, gourmet kitchen, meeting spaces, pools, and courts.",
   },
   {
-    heading: "Is the gate staffed?",
-    answer: "Yes. Visitors check in. It is not a shared gate code.",
+    heading: "Is the gate staffed for visitors?",
+    answer: "Yes. A staffed gatehouse checks visitors. Showings can use QuickPass pre-registration. Call (702) 789-6561 to set a tour.",
   },
   {
-    heading: "How do I visit?",
-    answer: "Call (702) 789-6561 to schedule with Dr. Jan Duffy.",
+    heading: "How do I visit the clubhouse and a home?",
+    answer: "Call or text (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
 const links = [
   { href: "/amenities/", label: "Amenities" },
-  { href: "/active-adult-communities/", label: "Active adult communities" },
+  { href: "/gated-communities/", label: "Staffed gate" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
@@ -40,13 +40,13 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Active adult · Summerlin West"
-        title="Active adult lifestyle communities"
-        lede="Heritage at Stonebridge lists clubhouse amenities including pools, fitness, pickleball, and bocce. Call (702) 789-6561 to tour."
+        eyebrow="Clubhouse life · 55+"
+        title="Active adult living at Heritage at Stonebridge"
+        lede="Clubhouse, pools, pickleball, bocce, and a staffed gate. Call (702) 789-6561 to tour."
         faqs={faqs}
         sections={sections}
         links={links}
-        showListings={false}
+        showListings={true}
       />
       <script
         type="application/ld+json"

@@ -1,7 +1,6 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
 import { InnerGuidePage } from "~/components/community/InnerGuidePage";
-import { business } from "~/config/business";
 import { DEFAULT_OG_IMAGE } from "~/config/community";
 import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
@@ -12,7 +11,7 @@ const faqs = [
   },
   {
     question: "How do I contact the office?",
-    answer: "Call or text (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Call or text (702) 789-6561. Open daily, 8:00 AM–8:00 PM. Address: Crossbridge Dr, Las Vegas, NV 89138.",
   },
 ] as const;
 
@@ -34,30 +33,21 @@ const sections = [
 const links = [
   { href: "/about/", label: "About Dr. Jan Duffy" },
   { href: "/contact/", label: "Contact" },
-  { href: "/", label: "Heritage at Stonebridge homes" },
+  { href: "https://search.google.com/local/reviews?placeid=ChIJOdHQ97m_yIARlY1CLNq9RSY", label: "View Google Reviews" },
 ] as const;
 
 export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Google reviews · Heritage Stonebridge"
-        title="Google reviews for Dr. Jan Duffy"
-        lede="Read current Google reviews for Heritage Stonebridge | Homes By Dr. Jan Duffy. This site does not invent testimonials or star ratings."
+        eyebrow="Google reviews · this office"
+        title="Google reviews for this office"
+        lede="Read current Google reviews for Heritage Stonebridge | Homes By Dr. Jan Duffy. This site does not invent testimonials or star ratings. Call (702) 789-6561."
         faqs={faqs}
         sections={sections}
         links={links}
         showListings={false}
       />
-      
-        <section class="bg-hsb-cream py-12">
-          <div class="lux-wrap">
-            <a href={business.reviewsUrl} target="_blank" rel="noopener noreferrer" class="lux-btn">
-              View Google Reviews
-            </a>
-          </div>
-        </section>
-
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={JSON.stringify({

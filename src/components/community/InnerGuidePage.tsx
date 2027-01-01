@@ -5,7 +5,14 @@ import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { RealScoutHeroWidget } from "~/components/real-estate/RealScoutHeroWidget";
 import { business } from "~/config/business";
-import { REALSCOUT_AGENT_ID, breadcrumbJsonLd, faqJsonLd } from "~/config/community";
+import {
+  COMMUNITY_SOURCE,
+  COMMUNITY_VERIFIED,
+  REALSCOUT_AGENT_ID,
+  breadcrumbJsonLd,
+  community,
+  faqJsonLd,
+} from "~/config/community";
 import { pageUrl, SITE_ORIGIN } from "~/config/schema";
 
 export type GuideFaq = {
@@ -51,6 +58,40 @@ export const InnerGuidePage = component$<InnerGuidePageProps>(
           <a href={business.telephoneHref}>Call {business.telephoneDisplay}</a>
           <a href="/contact/">Contact the office</a>
         </CampaignHero>
+
+        <section class="border-b border-hsb-border bg-hsb-cream py-8">
+          <div class="lux-wrap grid gap-6 text-sm text-hsb-text md:grid-cols-3">
+            <p>
+              <span class="block font-semibold text-hsb-dark">{business.name}</span>
+              {business.addressDisplay}
+              <br />
+              <a href={business.telephoneHref} class="font-semibold text-hsb-primary">
+                {business.telephoneDisplay}
+              </a>
+              <br />
+              {business.hoursDisplay}
+            </p>
+            <p>
+              <span class="block font-semibold text-hsb-dark">Heritage at Stonebridge</span>
+              Summerlin West, Las Vegas, NV 89138
+              <br />
+              {community.homes} single-story Lennar homes
+              <br />
+              Age-qualified 55+ · staffed gate
+            </p>
+            <p>
+              <span class="block font-semibold text-hsb-dark">HOA clubhouse</span>
+              {community.clubhouseDisplay}
+              <br />
+              Association building, not the brokerage office
+              <br />
+              Facts as of {COMMUNITY_VERIFIED}:{" "}
+              <a class="underline" href={COMMUNITY_SOURCE}>
+                heritageatstonebridge.org
+              </a>
+            </p>
+          </div>
+        </section>
 
         <section class="bg-white py-16">
           <div class="lux-wrap max-w-4xl space-y-10">

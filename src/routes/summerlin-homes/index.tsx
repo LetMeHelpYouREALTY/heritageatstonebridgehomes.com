@@ -7,26 +7,26 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is Heritage in Summerlin?",
-    answer: "Yes. Summerlin West, ZIP 89138.",
+    answer: "Yes. Heritage at Stonebridge is in Summerlin West, ZIP 89138. It is age-qualified 55+. Confirm the current HOA rule before you offer.",
   },
   {
     question: "Do you publish a Summerlin median?",
-    answer: "No. Call (702) 789-6561 for the MLS sheet dated today.",
+    answer: "No. A median goes stale. Call (702) 789-6561 for the MLS sheet dated today.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What villages do buyers ask about?",
-    answer: "Summerlin West, The Ridges, and other Summerlin villages each have separate HOAs.",
+    heading: "What Summerlin villages do buyers ask about?",
+    answer: "Summerlin West, The Ridges, and other Summerlin villages each have separate HOAs. This office focuses on Heritage at Stonebridge and can pull current listings for the villages you name.",
   },
   {
-    heading: "What is listed for Heritage?",
-    answer: "421 single-story Lennar homes, staffed gate, clubhouse at 930 Silverfir Ct.",
+    heading: "What is listed for Heritage at Stonebridge?",
+    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse at 930 Silverfir Ct. List prices change with the MLS.",
   },
   {
-    heading: "How do I tour?",
-    answer: "Call (702) 789-6561.",
+    heading: "How do I tour a Summerlin home in Heritage?",
+    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate. Office: Crossbridge Dr, Las Vegas, NV 89138.",
   },
 ] as const;
 

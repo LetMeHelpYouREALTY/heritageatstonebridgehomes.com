@@ -7,7 +7,7 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is Heritage the same as Sun City?",
-    answer: "No. They are separate communities with separate HOAs, gates, and amenities.",
+    answer: "No. They are separate communities with separate HOAs, gates, and amenities. Heritage at Stonebridge is in Summerlin West, ZIP 89138.",
   },
   {
     question: "Which one should I buy?",
@@ -17,16 +17,16 @@ const faqs = [
 
 const sections = [
   {
-    heading: "What can be compared fairly?",
-    answer: "Home size, HOA dues from current documents, gate type, amenity list, and MLS price on a stated date.",
+    heading: "What can be compared fairly between Sun City and Heritage?",
+    answer: "Compare home size, HOA dues from current documents, gate type, amenity list, and the MLS price on a stated date. Last year's averages are not a substitute.",
   },
   {
-    heading: "Where is Dr. Jan Duffy's office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
+    heading: "What is sourced for Heritage in that comparison?",
+    answer: "The community site lists 421 single-story Lennar homes, a staffed gatehouse, and a clubhouse at 930 Silverfir Ct. Published plans list Cromwell, Stirling, and Evander.",
   },
   {
-    heading: "How do I tour both?",
-    answer: "Schedule with Dr. Jan Duffy. Bring the HOA packets for each community.",
+    heading: "How do I tour both communities?",
+    answer: "Schedule with Dr. Jan Duffy at (702) 789-6561. Bring the HOA packets for each community. Heritage visitors check in at the staffed gate.",
   },
 ] as const;
 

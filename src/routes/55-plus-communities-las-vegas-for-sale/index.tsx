@@ -7,26 +7,26 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "How do I find 55+ homes for sale?",
-    answer: "Call (702) 789-6561 or use the RealScout listings on this page. Prices change with the MLS.",
+    answer: "Call (702) 789-6561 or use the RealScout listings on this page. Prices change with the MLS. This site does not publish an invented starting price.",
   },
   {
     question: "Do you list star ratings?",
-    answer: "No. Read current Google reviews for the office.",
+    answer: "No. Read the current Google reviews for Heritage Stonebridge | Homes By Dr. Jan Duffy. This site does not invent AggregateRating markup.",
   },
 ] as const;
 
 const sections = [
   {
     heading: "What 55+ facts are sourced for Heritage?",
-    answer: "Guard-gated, 421 single-story homes, clubhouse amenities, Summerlin West 89138.",
+    answer: "Heritage at Stonebridge is guard-gated and age-qualified, with 421 single-story Lennar homes in Summerlin West 89138. The clubhouse at 930 Silverfir Ct holds pools, fitness, pickleball, and bocce.",
   },
   {
-    heading: "What is not published here?",
-    answer: "Invented list prices, sold prices, and star ratings.",
+    heading: "What is not published on this for-sale page?",
+    answer: "Invented list prices, sold prices, and star ratings stay off the page. A published number goes stale. Call for the MLS sheet dated today.",
   },
   {
-    heading: "How do I tour?",
-    answer: "Call (702) 789-6561.",
+    heading: "How do I tour a 55+ listing?",
+    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate. Dr. Jan Duffy tours the house and reviews the HOA file before you write an offer.",
   },
 ] as const;
 
@@ -41,7 +41,7 @@ export default component$(() => {
     <>
       <InnerGuidePage
         eyebrow="55+ for sale · Las Vegas"
-        title="55+ communities in Las Vegas for sale"
+        title="55+ homes for sale in Las Vegas"
         lede="Search current 55+ listings with Dr. Jan Duffy. Heritage at Stonebridge is in Summerlin West 89138. Call (702) 789-6561."
         faqs={faqs}
         sections={sections}

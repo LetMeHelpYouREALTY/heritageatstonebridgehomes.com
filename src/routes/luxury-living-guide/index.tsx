@@ -6,33 +6,33 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const faqs = [
   {
-    question: "Is Heritage at Stonebridge a 55+ community?",
-    answer: "Yes. Heritage at Stonebridge is an age-qualified 55+ Lennar community in Summerlin West, Las Vegas 89138.",
+    question: "How does the gate work?",
+    answer: "Visitors check in at the staffed gatehouse. Residents can pre-register guests. Access is not a shared code.",
   },
   {
-    question: "Where do I call?",
-    answer: "Call or text (702) 789-6561. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    question: "What is at the clubhouse?",
+    answer: "Pools, fitness, lounge, kitchen, pickleball, and bocce. Address: 930 Silverfir Ct, Las Vegas, NV 89138.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "How does the gate work?",
-    answer: "A staffed gatehouse checks visitors. Access is not a shared code. Showings can use QuickPass or a temporary gate code.",
+    heading: "How does the gate work day to day?",
+    answer: "The community site describes a staffed gatehouse. Guests can be pre-registered. Temporary codes cover showings, contractors, and deliveries.",
   },
   {
     heading: "What is at the clubhouse?",
-    answer: "The clubhouse at 930 Silverfir Ct holds pools, a hot tub, fitness rooms, pickleball, bocce, and a fire-pit lawn. Confirm current hours with the HOA.",
+    answer: "Heated pools, a hot tub, fitness, a lounge, kitchen, pickleball, and bocce. Hours posted on the community site: 7:00 AM–7:00 PM daily.",
   },
   {
     heading: "Who helps with a purchase or sale?",
-    answer: "Dr. Jan Duffy, REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, works with buyers and sellers inside Heritage at Stonebridge. Office hours: Open daily, 8:00 AM–8:00 PM.",
+    answer: "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC. Office: Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
 ] as const;
 
 const links = [
-  { href: "/amenities/", label: "Clubhouse amenities" },
-  { href: "/about/", label: "About Dr. Jan Duffy" },
+  { href: "/amenities/", label: "Amenities" },
+  { href: "/community-guides/", label: "Community guide" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
@@ -40,21 +40,20 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Living guide · Summerlin West"
-        title="Living in Heritage at Stonebridge"
-        lede="Residents use a staffed gate, a clubhouse with pools and fitness, and courts inside the community. Call (702) 789-6561 to tour."
+        eyebrow="Living guide · Heritage"
+        title="Living at Heritage at Stonebridge"
+        lede="Staffed gate, clubhouse, and single-story homes in Summerlin West. Call (702) 789-6561."
         faqs={faqs}
         sections={sections}
         links={links}
         showListings={true}
       />
-      
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
-          name: "Heritage at Stonebridge Living Guide | Summerlin West 55+",
+          name: "Living at Heritage at Stonebridge | Summerlin West Guide",
           url: `${SITE_ORIGIN}/luxury-living-guide/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
@@ -65,21 +64,21 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge Living Guide | Summerlin West 55+",
+  title: "Living at Heritage at Stonebridge | Summerlin West Guide",
   meta: [
     {
       name: "description",
-      content: "How daily life works inside Heritage at Stonebridge: staffed gate, clubhouse, pools, fitness, pickleball, and bocce. Call (702) 789-6561.",
+      content: "How daily life works at Heritage at Stonebridge: staffed gate, clubhouse, and HOA tools. Call (702) 789-6561.",
     },
     { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
-    { property: "og:title", content: "Heritage at Stonebridge Living Guide | Summerlin West 55+" },
-    { property: "og:description", content: "How daily life works inside Heritage at Stonebridge: staffed gate, clubhouse, pools, fitness, pickleball, and bocce. Call (702) 789-6561." },
+    { property: "og:title", content: "Living at Heritage at Stonebridge | Summerlin West Guide" },
+    { property: "og:description", content: "How daily life works at Heritage at Stonebridge: staffed gate, clubhouse, and HOA tools. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
     { property: "og:url", content: `${SITE_ORIGIN}/luxury-living-guide/` },
     { name: "twitter:card", content: "summary_large_image" },
-    { name: "twitter:title", content: "Heritage at Stonebridge Living Guide | Summerlin West 55+" },
-    { name: "twitter:description", content: "How daily life works inside Heritage at Stonebridge: staffed gate, clubhouse, pools, fitness, pickleball, and bocce. Call (702) 789-6561." },
+    { name: "twitter:title", content: "Living at Heritage at Stonebridge | Summerlin West Guide" },
+    { name: "twitter:description", content: "How daily life works at Heritage at Stonebridge: staffed gate, clubhouse, and HOA tools. Call (702) 789-6561." },
   ],
   links: [{ rel: "canonical", href: `${SITE_ORIGIN}/luxury-living-guide/` }],
 };

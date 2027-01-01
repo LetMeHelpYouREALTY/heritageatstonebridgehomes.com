@@ -7,33 +7,33 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "What 55+ communities are often compared?",
-    answer: "Heritage at Stonebridge, Sun City Summerlin, Siena, and Del Webb communities. Confirm current names and HOA rules.",
+    answer: "Buyers often name Heritage at Stonebridge, Sun City Summerlin, Siena, and Del Webb communities. Each has a separate HOA, gate, and amenity list. Confirm current names and rules before you tour.",
   },
   {
-    question: "How do I choose?",
-    answer: "Match age rules, monthly costs from current documents, floor plan, and commute. Call (702) 789-6561.",
+    question: "How do I choose a Las Vegas 55+ community?",
+    answer: "Match the age rule, monthly costs from current documents, floor plan, gate type, and the homes on the MLS that week. Call (702) 789-6561 for a side-by-side that uses dated sources.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What should stay off a ranking page?",
-    answer: "Unsourced #1 claims, star ratings, and invented prices.",
+    heading: "What stays off this Las Vegas 55+ page?",
+    answer: "This page does not publish a #1 ranking, a star rating, or an invented starting price. Those claims go stale and can mislead a buyer. Live MLS numbers come from a call or the RealScout listings.",
   },
   {
-    heading: "What can be stated for Heritage?",
-    answer: "421 single-story homes, staffed gate, clubhouse amenities, ZIP 89138.",
+    heading: "What can be stated for Heritage at Stonebridge?",
+    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse in Summerlin West, ZIP 89138. Published plans list Cromwell, Stirling, and Evander collections. List prices change with the MLS.",
   },
   {
-    heading: "How do I visit?",
-    answer: "Call (702) 789-6561.",
+    heading: "How do I visit Heritage from this office?",
+    answer: "Call (702) 789-6561. The office is Crossbridge Dr, Las Vegas, NV 89138, open daily 8:00 AM–8:00 PM. Visitors check in at the staffed gate with Dr. Jan Duffy.",
   },
 ] as const;
 
 const links = [
   { href: "/best-55-plus-communities-las-vegas/", label: "Compare 55+ communities" },
   { href: "/55-plus-communities/", label: "55+ overview" },
-  { href: "/contact/", label: "Contact" },
+  { href: "/contact/", label: "Contact Dr. Jan Duffy" },
 ] as const;
 
 export default component$(() => {
@@ -42,7 +42,7 @@ export default component$(() => {
       <InnerGuidePage
         eyebrow="Las Vegas 55+ guide"
         title="55+ communities in Las Vegas"
-        lede="Use sourced facts, not rankings. Heritage at Stonebridge is a guard-gated 55+ community in Summerlin West. Call (702) 789-6561."
+        lede="Compare sourced facts, not rankings. Heritage at Stonebridge is a guard-gated 55+ community in Summerlin West. Call (702) 789-6561."
         faqs={faqs}
         sections={sections}
         links={links}

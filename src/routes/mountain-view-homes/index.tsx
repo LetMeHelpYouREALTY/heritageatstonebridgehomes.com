@@ -7,11 +7,11 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is Heritage at Stonebridge near Red Rock Canyon?",
-    answer: "The community is in Summerlin West, Las Vegas 89138, with Red Rock Canyon as the mountain backdrop.",
+    answer: "The community is in Summerlin West, Las Vegas 89138, with Red Rock Canyon as the mountain backdrop. It is not inside the conservation area.",
   },
   {
     question: "Can I get a current listing with a mountain view?",
-    answer: "Call (702) 789-6561. View and price depend on the live MLS listing.",
+    answer: "Call (702) 789-6561. View and price depend on the live MLS listing and the specific lot.",
   },
 ] as const;
 
@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "How do I see a lot in person?",
-    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate.",
+    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate. Office: Crossbridge Dr, Las Vegas, NV 89138.",
   },
 ] as const;
 
@@ -48,7 +48,6 @@ export default component$(() => {
         links={links}
         showListings={true}
       />
-      
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={JSON.stringify({

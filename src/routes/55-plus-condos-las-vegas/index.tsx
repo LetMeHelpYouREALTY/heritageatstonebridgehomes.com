@@ -7,31 +7,31 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Are Heritage homes condos?",
-    answer: "The community site lists single-story Lennar homes. Confirm the legal description on the MLS sheet for a specific listing.",
+    answer: "The community site lists 421 single-story Lennar homes. Confirm the legal description on the MLS sheet for a specific listing. Call (702) 789-6561.",
   },
   {
     question: "Can you help find a 55+ condo?",
-    answer: "Yes. Call (702) 789-6561 with the area and HOA budget.",
+    answer: "Yes. Call (702) 789-6561 with the area and the HOA budget from current documents. This office is at Crossbridge Dr, Las Vegas, NV 89138.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What does Heritage offer instead?",
-    answer: "Single-story homes from 1,232 sq ft on published plans, with a staffed gate and clubhouse.",
+    heading: "What does Heritage offer instead of a condo tower?",
+    answer: "Published plans start at 1,232 sq ft in the Cromwell collection and run through Evander homes listed at 2,515–2,873 sq ft. The community has a staffed gate and a clubhouse, not a high-rise lobby.",
   },
   {
-    heading: "What HOA costs apply?",
-    answer: "Use the current association documents. This page does not invent dues.",
+    heading: "What HOA costs apply to a 55+ condo or home?",
+    answer: "Use the current association documents for the property you are considering. This page does not invent dues for Heritage or for any condo community.",
   },
   {
-    heading: "How do I tour?",
-    answer: "Call (702) 789-6561.",
+    heading: "How do I tour a single-story Heritage home?",
+    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gatehouse. Ask for the floor plan and the HOA packet on the same visit.",
   },
 ] as const;
 
 const links = [
-  { href: "/luxury-homes/", label: "Luxury homes" },
+  { href: "/luxury-homes/", label: "Heritage homes" },
   { href: "/55-plus-communities-las-vegas-for-sale/", label: "55+ homes for sale" },
   { href: "/contact/", label: "Contact" },
 ] as const;

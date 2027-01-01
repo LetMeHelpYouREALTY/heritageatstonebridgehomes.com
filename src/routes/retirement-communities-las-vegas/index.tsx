@@ -7,26 +7,26 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is Heritage a retirement community?",
-    answer: "It is an age-qualified 55+ community. Confirm the current occupancy rules in the HOA documents.",
+    answer: "Heritage at Stonebridge is an age-qualified 55+ community. Confirm the current rule in the HOA documents. Call (702) 789-6561.",
   },
   {
-    question: "Are there single-story homes?",
-    answer: "Yes. The community site lists 421 single-story Lennar homes.",
+    question: "Where is the office?",
+    answer: "Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What should a buyer read first?",
-    answer: "Age rules, HOA dues, rental limits, and amenity access. Call (702) 789-6561 for the current packet.",
+    heading: "What should a 55+ buyer read first?",
+    answer: "The CC&Rs, age rule, HOA dues, and rental limits. Those documents control more than a brochure. Dr. Jan Duffy pulls the Heritage packet before you offer.",
   },
   {
     heading: "Where is the clubhouse?",
-    answer: "930 Silverfir Ct, Las Vegas, NV 89138. That is the HOA building, not the brokerage office.",
+    answer: "930 Silverfir Ct, Las Vegas, NV 89138. Pools, fitness, pickleball, and bocce sit at the clubhouse. Hours posted: 7:00 AM–7:00 PM daily.",
   },
   {
     heading: "Where is the brokerage office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Crossbridge Dr, Las Vegas, NV 89138. That is not the clubhouse. Phone (702) 789-6561.",
   },
 ] as const;
 
@@ -40,9 +40,9 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Las Vegas · 55+"
+        eyebrow="55+ · Las Vegas"
         title="Retirement communities in Las Vegas"
-        lede="Heritage at Stonebridge is a guard-gated 55+ community in Summerlin West. Call (702) 789-6561 to review current listings and HOA documents."
+        lede="Heritage at Stonebridge is a guard-gated 55+ community in Summerlin West. Call (702) 789-6561 for current listings and HOA rules."
         faqs={faqs}
         sections={sections}
         links={links}

@@ -6,33 +6,33 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const faqs = [
   {
-    question: "What is the cheapest 55+ home in Las Vegas?",
-    answer: "That figure changes with the MLS. Call (702) 789-6561 for the current list. This site does not invent a starting price.",
+    question: "What is the starting price in Heritage?",
+    answer: "UNKNOWN until the MLS sheet is pulled. Call (702) 789-6561. This page does not invent a starting price.",
   },
   {
-    question: "Does Heritage publish HOA dues here?",
-    answer: "No. HOA dues belong on the current association documents. Ask for the packet dated today.",
+    question: "How should a budget search work?",
+    answer: "Use the live list price, HOA dues from current documents, and the floor plan. A Las Vegas average is not a Heritage price.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "How should a budget search work?",
-    answer: "Start with cash to close, monthly HOA, taxes, and insurance. Then match floor plans. Cromwell starts at 1,232 sq ft on the published plan sheet.",
+    heading: "How should a 55+ budget search work?",
+    answer: "Start with the live MLS price, the current HOA dues, and the floor plan. Cromwell plans list 1,232–1,422 sq ft. Larger Stirling and Evander plans cost differently. Call for today's sheet.",
   },
   {
     heading: "What does Heritage include?",
-    answer: "Guard-gated 55+ community, 421 single-story homes, clubhouse amenities in Summerlin West 89138.",
+    answer: "421 single-story Lennar homes, a staffed gate, and a clubhouse with pools, fitness, pickleball, and bocce. Confirm dues in the HOA packet. This page does not invent them.",
   },
   {
-    heading: "Who can help?",
-    answer: "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC. Call (702) 789-6561.",
+    heading: "Who can help with a budget search?",
+    answer: "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC. Office: Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
 ] as const;
 
 const links = [
-  { href: "/luxury-homes/", label: "Luxury homes" },
   { href: "/55-plus-communities-las-vegas-for-sale/", label: "55+ homes for sale" },
+  { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Heritage homes" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
@@ -40,9 +40,9 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="55+ homes · Las Vegas"
+        eyebrow="55+ budget search · Las Vegas"
         title="55+ homes in Las Vegas by budget"
-        lede="Price, HOA dues, and inventory change. Call (702) 789-6561 for homes that fit a stated budget. This page does not publish an invented starting price."
+        lede="Compare 55+ homes by current MLS price, HOA dues, and floor plan. Call (702) 789-6561. No invented starting prices."
         faqs={faqs}
         sections={sections}
         links={links}

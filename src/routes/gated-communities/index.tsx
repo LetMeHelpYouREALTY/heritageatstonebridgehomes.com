@@ -7,26 +7,26 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is Heritage at Stonebridge guard-gated?",
-    answer: "Yes. Visitors check in at a staffed gatehouse. It is not a shared gate code.",
+    answer: "Yes. The community site describes round-the-clock access control with a staffed gatehouse. Visitors check in. It is not a shared gate code.",
   },
   {
     question: "How do I schedule a showing?",
-    answer: "Call or text (702) 789-6561.",
+    answer: "Call or text (702) 789-6561. Guests can be pre-registered. Temporary gate codes can be issued for showings.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "How does entry work?",
-    answer: "The community site describes a staffed gatehouse. Visitors check in. Showings can use QuickPass or a temporary gate code.",
+    heading: "How does entry work at Heritage?",
+    answer: "The community site describes a staffed gatehouse. Visitors check in. Showings can use QuickPass or a temporary gate code for buyers, photographers, and inspectors.",
   },
   {
-    heading: "Is the community 55+?",
-    answer: "Yes. Heritage at Stonebridge is an age-qualified 55+ Lennar community with 421 single-story homes.",
+    heading: "Is the gated community 55+?",
+    answer: "Yes. Heritage at Stonebridge is an age-qualified 55+ Lennar community with 421 single-story homes in Summerlin West, ZIP 89138.",
   },
   {
-    heading: "Where do I park for a tour?",
-    answer: "Call (702) 789-6561 for showing instructions. Office: Crossbridge Dr, Las Vegas, NV 89138.",
+    heading: "Where do I meet for a gated-community tour?",
+    answer: "Call (702) 789-6561 for showing instructions. Office: Crossbridge Dr, Las Vegas, NV 89138. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
@@ -48,7 +48,6 @@ export default component$(() => {
         links={links}
         showListings={true}
       />
-      
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={JSON.stringify({

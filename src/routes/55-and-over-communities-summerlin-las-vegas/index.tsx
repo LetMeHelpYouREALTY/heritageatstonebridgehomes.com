@@ -6,32 +6,32 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const faqs = [
   {
-    question: "Where is Heritage in Summerlin?",
-    answer: "Summerlin West, Las Vegas, ZIP 89138.",
+    question: "Is Heritage in Summerlin?",
+    answer: "Yes. Heritage at Stonebridge is in Summerlin West, Las Vegas, ZIP 89138. The brokerage office is Crossbridge Dr, Las Vegas, NV 89138.",
   },
   {
-    question: "How do I compare Summerlin 55+ communities?",
-    answer: "Compare age rules, HOA dues, home size, and gate type using current documents. Call (702) 789-6561.",
+    question: "Do Summerlin 55+ communities share one HOA?",
+    answer: "No. Heritage, Sun City Summerlin, and other Summerlin communities each have separate HOAs, gates, and amenity lists.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What is unique about Heritage?",
-    answer: "Staffed gate, 421 single-story Lennar homes, clubhouse at 930 Silverfir Ct.",
+    heading: "What is sourced for Heritage in Summerlin?",
+    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse at 930 Silverfir Ct. Age qualification is 55+. Confirm the current rule in the HOA packet.",
   },
   {
     heading: "What other Summerlin names come up?",
-    answer: "Buyers often also ask about Sun City Summerlin, Siena, and Red Rock Country Club. Each has its own HOA rules.",
+    answer: "Buyers often ask about Sun City Summerlin and other Summerlin villages. Compare HOA dues from current documents, home size, and the MLS price on a stated date. This page does not rank them.",
   },
   {
-    heading: "How do I tour Heritage?",
-    answer: "Call (702) 789-6561. Visitors check in at the staffed gate.",
+    heading: "How do I tour Heritage in Summerlin West?",
+    answer: "Call or text (702) 789-6561. Visitors check in at the staffed gate. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
 const links = [
-  { href: "/summerlin-55-plus-communities/", label: "Summerlin 55+ guide" },
+  { href: "/summerlin-55-plus-communities/", label: "Summerlin 55+ communities" },
   { href: "/sun-city-del-webb-real-estate/", label: "Sun City Summerlin" },
   { href: "/amenities/", label: "Amenities" },
 ] as const;
@@ -40,9 +40,9 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Summerlin · 55+"
+        eyebrow="Summerlin 55+"
         title="55+ communities in Summerlin, Las Vegas"
-        lede="Heritage at Stonebridge is a guard-gated 55+ Lennar community in Summerlin West. Call (702) 789-6561 to compare Summerlin 55+ options with current HOA documents."
+        lede="Heritage at Stonebridge is a guard-gated 55+ Lennar community in Summerlin West. Call (702) 789-6561 to compare Summerlin options."
         faqs={faqs}
         sections={sections}
         links={links}

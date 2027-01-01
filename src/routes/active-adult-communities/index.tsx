@@ -6,49 +6,48 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const faqs = [
   {
-    question: "Is Heritage at Stonebridge 55+?",
-    answer: "Yes. It is a 55+ Lennar community in Summerlin West, Las Vegas 89138.",
+    question: "What does 55+ mean here?",
+    answer: "Heritage at Stonebridge is age-qualified. Confirm the current household rule in the HOA documents before you write an offer.",
   },
   {
-    question: "Who can confirm the age rule?",
-    answer: "Dr. Jan Duffy will check the current HOA documents. Call (702) 789-6561.",
+    question: "What amenities are on site?",
+    answer: "Heated pools, fitness, clubhouse, pickleball, bocce, trails, and a staffed gate. Clubhouse: 930 Silverfir Ct, Las Vegas, NV 89138.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What does 55+ mean here?",
-    answer: "Heritage at Stonebridge is age-qualified. Ask Dr. Jan Duffy to confirm the age rule in the current HOA documents before you write an offer.",
+    heading: "What does 55+ mean at Heritage?",
+    answer: "The community is age-qualified 55+. The current rule, including any under-55 household limits, lives in the HOA documents. Confirm it before you offer.",
   },
   {
-    heading: "What amenities are on site?",
-    answer: "Pools, fitness, pickleball, bocce, a fire-pit lawn, and a staffed gate. Confirm current hours with the HOA.",
+    heading: "What amenities support an active adult day?",
+    answer: "The community site lists heated pools, a hot tub, fitness classes, pickleball, bocce, and walking paths through desert landscaping. Hours for the clubhouse: 7:00 AM–7:00 PM daily.",
   },
   {
-    heading: "How do I compare communities?",
-    answer: "Call (702) 789-6561. Compare HOA dues, age rules, and current MLS listings. This site does not invent prices for other communities.",
+    heading: "How do I compare active adult communities?",
+    answer: "Use current HOA dues, gate type, floor plan, and MLS price. Call (702) 789-6561. This page does not rank communities.",
   },
 ] as const;
 
 const links = [
-  { href: "/55-plus-communities/", label: "55+ communities" },
-  { href: "/summerlin-55-plus-communities/", label: "Summerlin 55+ communities" },
   { href: "/amenities/", label: "Amenities" },
+  { href: "/active-adult-lifestyle-communities/", label: "Active adult lifestyle" },
+  { href: "/community-comparison/", label: "Comparison" },
 ] as const;
 
 export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="55+ · Summerlin West"
-        title="Active adult living at Heritage at Stonebridge"
-        lede="Heritage at Stonebridge is an age-qualified 55+ community with a staffed gate and a clubhouse. Call (702) 789-6561 to compare it with other Summerlin 55+ options."
+        eyebrow="Active adult · 55+"
+        title="Active adult communities"
+        lede="Heritage at Stonebridge is a guard-gated 55+ Lennar community in Summerlin West. Compare amenities and HOA rules with Dr. Jan Duffy. Call (702) 789-6561."
         faqs={faqs}
         sections={sections}
         links={links}
         showListings={true}
       />
-      
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={JSON.stringify({

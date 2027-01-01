@@ -8,7 +8,7 @@ const faqs = [
   {
     question: "Can I buy in Heritage at Stonebridge if I am under 55?",
     answer:
-      "Heritage at Stonebridge is age-qualified. Confirm the current HOA rule in the governing documents before you write an offer. Call (702) 789-6561.",
+      "Heritage at Stonebridge is age-qualified 55+. Confirm the current household rule in the governing documents before you write an offer. Call (702) 789-6561.",
   },
   {
     question: "What is the starting price in Heritage at Stonebridge?",
@@ -20,12 +20,12 @@ const sections = [
   {
     heading: "What do I confirm before a Heritage at Stonebridge tour?",
     answer:
-      "Confirm the 55+ rule and monthly dues in the current HOA documents, then check that the home is on the live MLS. The clubhouse is at 930 Silverfir Ct. The brokerage office is Crossbridge Dr, Las Vegas, NV 89138.",
+      "Confirm the 55+ rule and monthly dues in the current HOA documents, then check that the home is on the live MLS. The clubhouse is at 930 Silverfir Ct. The brokerage office is Crossbridge Dr, Las Vegas, NV 89138. Call (702) 789-6561 to set the staffed-gate tour.",
   },
   {
     heading: "Which floor plans are in Heritage at Stonebridge?",
     answer:
-      "Published plans list Cromwell at 1,232–1,422 sq ft, Stirling at 1,747–2,236 sq ft, and Evander at 2,515–2,873 sq ft. All 421 homes are single-story Lennar houses.",
+      "Published plans list Cromwell at 1,232–1,422 sq ft, Stirling at 1,747–2,236 sq ft, and Evander at 2,515–2,873 sq ft. All 421 homes are single-story Lennar houses. Confirm the plan on the live MLS sheet before you tour.",
   },
   {
     heading: "How does a showing work at the staffed gate?",

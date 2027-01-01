@@ -26,7 +26,7 @@ const sections = [
   },
   {
     heading: "How do I get a personal report?",
-    answer: "Call or text (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Call or text (702) 789-6561. Open daily, 8:00 AM–8:00 PM. Dr. Jan Duffy pulls sold comps from this community.",
   },
 ] as const;
 
@@ -40,21 +40,20 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Market analysis · Heritage at Stonebridge"
+        eyebrow="Market analysis · Heritage"
         title="Heritage at Stonebridge market analysis"
-        lede="Days on market, median price, and list-to-sale ratio change with the MLS. Call (702) 789-6561 for the sheet dated today."
+        lede="Unverified market stats stay off this page. Call (702) 789-6561 for a dated MLS sheet."
         faqs={faqs}
         sections={sections}
         links={links}
         showListings={true}
       />
-      
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
-          name: "Heritage at Stonebridge Market Analysis | MLS Numbers on Request",
+          name: "Heritage at Stonebridge Market Analysis | MLS Numbers",
           url: `${SITE_ORIGIN}/market-analysis/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
@@ -65,21 +64,21 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge Market Analysis | MLS Numbers on Request",
+  title: "Heritage at Stonebridge Market Analysis | MLS Numbers",
   meta: [
     {
       name: "description",
-      content: "Market analysis for Heritage at Stonebridge uses current MLS sales. This page does not publish unverified medians. Call (702) 789-6561.",
+      content: "Heritage at Stonebridge market analysis uses a dated MLS sheet. Call (702) 789-6561. No invented medians.",
     },
     { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" },
-    { property: "og:title", content: "Heritage at Stonebridge Market Analysis | MLS Numbers on Request" },
-    { property: "og:description", content: "Market analysis for Heritage at Stonebridge uses current MLS sales. This page does not publish unverified medians. Call (702) 789-6561." },
+    { property: "og:title", content: "Heritage at Stonebridge Market Analysis | MLS Numbers" },
+    { property: "og:description", content: "Heritage at Stonebridge market analysis uses a dated MLS sheet. Call (702) 789-6561. No invented medians." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
     { property: "og:url", content: `${SITE_ORIGIN}/market-analysis/` },
     { name: "twitter:card", content: "summary_large_image" },
-    { name: "twitter:title", content: "Heritage at Stonebridge Market Analysis | MLS Numbers on Request" },
-    { name: "twitter:description", content: "Market analysis for Heritage at Stonebridge uses current MLS sales. This page does not publish unverified medians. Call (702) 789-6561." },
+    { name: "twitter:title", content: "Heritage at Stonebridge Market Analysis | MLS Numbers" },
+    { name: "twitter:description", content: "Heritage at Stonebridge market analysis uses a dated MLS sheet. Call (702) 789-6561. No invented medians." },
   ],
   links: [{ rel: "canonical", href: `${SITE_ORIGIN}/market-analysis/` }],
 };

@@ -7,26 +7,26 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is the clubhouse the real estate office?",
-    answer: "No. The clubhouse is the HOA building. The brokerage office is Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "No. The clubhouse is the HOA building at 930 Silverfir Ct. The brokerage office is Crossbridge Dr, Las Vegas, NV 89138.",
   },
   {
-    question: "How do I start?",
-    answer: "Call or text (702) 789-6561.",
+    question: "How do I start a tour?",
+    answer: "Call or text (702) 789-6561. Open daily, 8:00 AM–8:00 PM. Visitors check in at the staffed gate.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "How do visitors enter?",
-    answer: "A staffed gatehouse checks visitors. Access is not a shared code.",
+    heading: "How do visitors enter Heritage at Stonebridge?",
+    answer: "A staffed gatehouse checks visitors. Access is not a shared code. Showings can use QuickPass pre-registration or a temporary gate code.",
   },
   {
-    heading: "Where is the clubhouse?",
+    heading: "Where is the clubhouse and what are the hours?",
     answer: "930 Silverfir Ct, Las Vegas, NV 89138. Clubhouse phone (725) 204-7908. Hours posted on the community site: Monday–Sunday, 7:00 AM–7:00 PM.",
   },
   {
     heading: "Where is Dr. Jan Duffy's office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
+    answer: "Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM. License S.0197614.LLC.",
   },
 ] as const;
 
@@ -48,7 +48,6 @@ export default component$(() => {
         links={links}
         showListings={true}
       />
-      
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={JSON.stringify({

@@ -11,22 +11,22 @@ const faqs = [
   },
   {
     question: "Are the homes single-story?",
-    answer: "The community site lists 421 single-story Lennar homes.",
+    answer: "The community site lists 421 single-story Lennar homes in this 55+ community.",
   },
 ] as const;
 
 const sections = [
   {
     heading: "Which collections are in the community?",
-    answer: "Published plans: Cromwell 1,232–1,422 sq ft, Stirling 1,747–2,236 sq ft, Evander 2,515–2,873 sq ft.",
+    answer: "Published plans list Cromwell at 1,232–1,422 sq ft, Stirling at 1,747–2,236 sq ft, and Evander at 2,515–2,873 sq ft. Confirm the plan on the live MLS sheet.",
   },
   {
-    heading: "How do showings work?",
-    answer: "Visitors check in at the staffed gate. Call (702) 789-6561 to schedule with Dr. Jan Duffy.",
+    heading: "How do showings work in Stonebridge?",
+    answer: "Visitors check in at the staffed gate. Guests can be pre-registered. Call (702) 789-6561 to schedule with Dr. Jan Duffy.",
   },
   {
     heading: "Where is the brokerage office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138. Hours: open daily, 8:00 AM–8:00 PM.",
+    answer: "Crossbridge Dr, Las Vegas, NV 89138. Hours: open daily, 8:00 AM–8:00 PM. The clubhouse at 930 Silverfir Ct is the HOA building.",
   },
 ] as const;
 

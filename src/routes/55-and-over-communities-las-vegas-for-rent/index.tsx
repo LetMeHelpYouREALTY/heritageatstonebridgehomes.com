@@ -7,7 +7,7 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Can I rent in Heritage at Stonebridge?",
-    answer: "Rental rules live in the HOA documents. Ask Dr. Jan Duffy to confirm the current lease rules before you apply.",
+    answer: "Rental rules live in the HOA documents. Ask Dr. Jan Duffy to confirm the current lease rules, including any minimum term, before you apply.",
   },
   {
     question: "What rent should I expect?",
@@ -17,16 +17,16 @@ const faqs = [
 
 const sections = [
   {
-    heading: "How do I search 55+ rentals?",
-    answer: "Call (702) 789-6561 with the move-in month, household size, and pet details. Dr. Jan Duffy checks current MLS rentals.",
+    heading: "How do I search 55+ rentals in Las Vegas?",
+    answer: "Call (702) 789-6561 with the move-in month, household size, and pet details. Dr. Jan Duffy checks current MLS rentals and the HOA lease rules for the community you name.",
   },
   {
     heading: "Is Heritage a rental community?",
-    answer: "Heritage at Stonebridge is primarily a for-sale 55+ community. Confirm any lease listing against HOA rules.",
+    answer: "Heritage at Stonebridge is primarily a for-sale 55+ community with 421 single-story homes. Confirm any lease listing against the current HOA rules before you apply.",
   },
   {
-    heading: "Where is the office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
+    heading: "Where is the office for a rental search?",
+    answer: "Heritage Stonebridge | Homes By Dr. Jan Duffy is at Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 

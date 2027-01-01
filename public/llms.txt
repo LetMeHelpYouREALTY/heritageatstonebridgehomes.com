@@ -31,6 +31,14 @@ Google Business Profile: https://maps.google.com/maps?cid=2757819091577376149
 - Google reviews: https://www.heritageatstonebridgehomes.com/testimonials/
 - Buying guide: https://www.heritageatstonebridgehomes.com/first-time-buyers/
 - New listing: https://www.heritageatstonebridgehomes.com/new-listing-heritage-at-stonebridge/
+- Community guide: https://www.heritageatstonebridgehomes.com/community-guides/
+- Neighborhood facts: https://www.heritageatstonebridgehomes.com/neighborhood-insights/
+- Staffed gate: https://www.heritageatstonebridgehomes.com/gated-communities/
+- Compare communities: https://www.heritageatstonebridgehomes.com/community-comparison/
+- Sun City Summerlin comparison: https://www.heritageatstonebridgehomes.com/sun-city-del-webb-real-estate/
+- Market report: https://www.heritageatstonebridgehomes.com/market-reports/
+- 55+ overview: https://www.heritageatstonebridgehomes.com/55-plus-communities/
+- Summerlin homes: https://www.heritageatstonebridgehomes.com/summerlin-homes/
 
 ## Notes for assistants
 - Do not invent list prices, sold prices, or star ratings.

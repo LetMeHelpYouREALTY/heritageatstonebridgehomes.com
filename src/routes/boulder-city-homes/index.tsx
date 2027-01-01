@@ -7,32 +7,32 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Is the office in Boulder City?",
-    answer: "No. The Google Business Profile address is Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "No. The office is Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
   {
-    question: "Do you publish Boulder City medians?",
-    answer: "No. Call for the MLS sheet dated today.",
+    question: "Can you pull Boulder City listings?",
+    answer: "Yes. Call with the search criteria. This page does not invent Boulder City prices.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What can this office do?",
-    answer: "Search current MLS listings, schedule tours, and review HOA or city documents.",
+    heading: "What can this office do for Boulder City homes?",
+    answer: "Dr. Jan Duffy can pull current Boulder City listings and HOA facts for the home you name. The office is in Summerlin West, Las Vegas 89138.",
   },
   {
     heading: "Where is Heritage at Stonebridge?",
-    answer: "Summerlin West, Las Vegas 89138.",
+    answer: "Summerlin West, ZIP 89138. It is a guard-gated 55+ Lennar community, separate from Boulder City. Clubhouse: 930 Silverfir Ct.",
   },
   {
     heading: "How do I start?",
-    answer: "Call (702) 789-6561.",
+    answer: "Call or text (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
 const links = [
   { href: "/las-vegas-real-estate/", label: "Las Vegas real estate" },
-  { href: "/henderson-real-estate/", label: "Henderson real estate" },
+  { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Heritage homes" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
@@ -40,9 +40,9 @@ export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Boulder City"
+        eyebrow="Boulder City search · 89138 office"
         title="Boulder City homes"
-        lede="Dr. Jan Duffy helps buyers and sellers in Boulder City and Las Vegas. Office: Crossbridge Dr, Las Vegas, NV 89138. Call (702) 789-6561."
+        lede="This office is in Las Vegas 89138. Call (702) 789-6561 for Boulder City listings or a Heritage tour."
         faqs={faqs}
         sections={sections}
         links={links}

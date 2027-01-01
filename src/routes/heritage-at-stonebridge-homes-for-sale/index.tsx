@@ -6,43 +6,43 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const faqs = [
   {
-    question: "How many homes are in the community?",
-    answer: "421 single-story Lennar homes.",
+    question: "Where do listing photos come from?",
+    answer: "Live listing photos come from the MLS through RealScout. The home photo on this site is a Lennar elevation rendering, not a listing photo.",
   },
   {
-    question: "Can I see a home this week?",
-    answer: "Call (702) 789-6561. Showings go through the staffed gate.",
+    question: "What should I bring to a showing?",
+    answer: "Photo ID for the staffed gate, the floor-plan questions you have, and the HOA items you want confirmed. Call (702) 789-6561 to set the time.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What should I bring to a showing?",
-    answer: "Photo ID for the gate, a list of must-haves, and questions about HOA dues and age rules.",
+    heading: "What should I bring to a Heritage showing?",
+    answer: "Photo ID for gate check-in, a list of floor-plan questions, and the HOA items you want confirmed. Visitors check in at the staffed gatehouse.",
   },
   {
     heading: "Where is the office?",
-    answer: "Crossbridge Dr, Las Vegas, NV 89138.",
+    answer: "Heritage Stonebridge | Homes By Dr. Jan Duffy is at Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561. Open daily, 8:00 AM–8:00 PM.",
   },
   {
     heading: "Who is the agent?",
-    answer: "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC, Berkshire Hathaway HomeServices Nevada Properties.",
+    answer: "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC, with Berkshire Hathaway HomeServices Nevada Properties. She tours Heritage homes and reviews the HOA file with you.",
   },
 ] as const;
 
 const links = [
-  { href: "/homes-for-sale-stonebridge-summerlin/", label: "Stonebridge homes for sale" },
+  { href: "/homes-for-sale-stonebridge-summerlin/", label: "Stonebridge homes" },
+  { href: "/real-estate/", label: "Listing search" },
   { href: "/buy-heritage-at-stonebridge/", label: "Buyer guide" },
-  { href: "/amenities/", label: "Amenities" },
 ] as const;
 
 export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Heritage at Stonebridge · for sale"
+        eyebrow="Homes for sale · Heritage"
         title="Heritage at Stonebridge homes for sale"
-        lede="See live MLS homes in Heritage at Stonebridge. Prices change. Call (702) 789-6561. This page does not publish an invented list price."
+        lede="Live MLS homes in this Summerlin West 55+ community. Call (702) 789-6561. List prices change."
         faqs={faqs}
         sections={sections}
         links={links}

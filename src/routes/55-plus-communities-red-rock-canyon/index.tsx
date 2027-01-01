@@ -6,43 +6,43 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const faqs = [
   {
-    question: "How many homes are in Heritage at Stonebridge?",
-    answer: "The community site lists 421 single-story Lennar homes.",
+    question: "Is Heritage inside Red Rock Canyon?",
+    answer: "No. Heritage at Stonebridge is a residential 55+ community in Summerlin West, ZIP 89138. Red Rock Canyon National Conservation Area is the nearby mountain backdrop, not the HOA.",
   },
   {
-    question: "Is the community finished?",
-    answer: "Ask for the current construction and resale status. This page does not publish an unverified completion year.",
+    question: "Do all homes have a canyon view?",
+    answer: "No. The clubhouse looks toward the Strip and Red Rock. Individual home views vary by lot. Tour the specific house before you write an offer.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "Where is the community relative to Red Rock?",
-    answer: "Heritage at Stonebridge is in Summerlin West, ZIP 89138. Red Rock Canyon National Conservation Area is west of the community.",
+    heading: "Where is Heritage relative to Red Rock Canyon?",
+    answer: "The community is in Summerlin West, west of the Strip, with Red Rock Canyon as the mountain backdrop. The community site lists Red Rock as nearby outdoor recreation. Confirm drive time on the day you tour.",
   },
   {
-    heading: "What plans are published?",
-    answer: "Cromwell 1,232–1,422 sq ft, Stirling 1,747–2,236 sq ft, and Evander 2,515–2,873 sq ft. List prices change with the MLS.",
+    heading: "What plans are published for these 55+ homes?",
+    answer: "Published plans list Cromwell at 1,232–1,422 sq ft, Stirling at 1,747–2,236 sq ft, and Evander at 2,515–2,873 sq ft. All 421 homes are single-story Lennar houses.",
   },
   {
-    heading: "How do I see a home?",
-    answer: "Call (702) 789-6561. Dr. Jan Duffy tours with buyers and reviews HOA documents.",
+    heading: "How do I see a home near Red Rock?",
+    answer: "Call (702) 789-6561 to schedule the showing first. Gate check-in is required. The office is Crossbridge Dr, Las Vegas, NV 89138.",
   },
 ] as const;
 
 const links = [
-  { href: "/mountain-view-homes/", label: "Mountain view homes" },
   { href: "/red-rock-canyon-communities/", label: "Red Rock Canyon communities" },
-  { href: "/contact/", label: "Contact" },
+  { href: "/mountain-view-homes/", label: "Mountain view homes" },
+  { href: "/amenities/", label: "Amenities" },
 ] as const;
 
 export default component$(() => {
   return (
     <>
       <InnerGuidePage
-        eyebrow="Red Rock Canyon · Summerlin West 89138"
+        eyebrow="Red Rock · 55+"
         title="55+ homes near Red Rock Canyon"
-        lede="Heritage at Stonebridge is a guard-gated 55+ community in Summerlin West, Las Vegas 89138, with Red Rock Canyon to the west. Call (702) 789-6561."
+        lede="Heritage at Stonebridge sits in Summerlin West near Red Rock Canyon. 421 single-story 55+ homes. Call (702) 789-6561."
         faqs={faqs}
         sections={sections}
         links={links}

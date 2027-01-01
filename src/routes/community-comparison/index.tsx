@@ -7,26 +7,26 @@ import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 const faqs = [
   {
     question: "Do you publish prices for Sun City or other communities?",
-    answer: "No. Call for current MLS numbers. This site does not invent list prices.",
+    answer: "No. Call for current MLS numbers. This site does not invent list prices for Heritage or for any other community.",
   },
   {
     question: "Where is Heritage at Stonebridge?",
-    answer: "Summerlin West, Las Vegas, NV 89138.",
+    answer: "Summerlin West, Las Vegas, NV 89138. Office: Crossbridge Dr, Las Vegas, NV 89138. Phone (702) 789-6561.",
   },
 ] as const;
 
 const sections = [
   {
-    heading: "What should a comparison include?",
-    answer: "Age rule, HOA dues from current documents, amenities, gate access, and homes on the MLS that week. Averages from last year are not a substitute.",
+    heading: "What should a Heritage comparison include?",
+    answer: "Age rule, HOA dues from current documents, amenities, gate access, and homes on the MLS that week. Averages from last year are not a substitute for a dated sheet.",
   },
   {
     heading: "What is unique about Heritage at Stonebridge?",
-    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse with pools, fitness, pickleball, and bocce.",
+    answer: "The community site lists 421 single-story Lennar homes, a staffed gate, and a clubhouse with pools, fitness, pickleball, and bocce. The clubhouse is 930 Silverfir Ct.",
   },
   {
     heading: "How do I get a side-by-side?",
-    answer: "Call (702) 789-6561. Dr. Jan Duffy will pull current listings and HOA facts for the communities you name.",
+    answer: "Call (702) 789-6561. Dr. Jan Duffy will pull current listings and HOA facts for the communities you name. Open daily, 8:00 AM–8:00 PM.",
   },
 ] as const;
 
@@ -48,7 +48,6 @@ export default component$(() => {
         links={links}
         showListings={true}
       />
-      
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={JSON.stringify({

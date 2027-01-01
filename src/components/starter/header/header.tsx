@@ -22,7 +22,7 @@ export default component$(() => {
         <a href="/" class="flex items-center gap-3" title={business.name}>
           <img
             src={media.agent.src}
-            alt=""
+            alt={media.agent.alt}
             width={44}
             height={44}
             class="h-11 w-11 rounded-full object-cover"
