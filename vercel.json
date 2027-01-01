@@ -3,6 +3,7 @@
   "buildCommand": "pnpm run build",
   "outputDirectory": "dist/client",
   "installCommand": "pnpm install --frozen-lockfile",
+  "trailingSlash": true,
   "rewrites": [
     {
       "source": "/(.*)",

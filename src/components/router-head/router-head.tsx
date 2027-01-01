@@ -1,5 +1,7 @@
 import { component$ } from "@builder.io/qwik";
 import { useDocumentHead, useLocation } from "@builder.io/qwik-city";
+import { business } from "~/config/business";
+import { pageUrl } from "~/config/schema";
 
 /**
  * The RouterHead component is placed inside of the document `<head>` element.
@@ -7,13 +9,18 @@ import { useDocumentHead, useLocation } from "@builder.io/qwik-city";
 export const RouterHead = component$(() => {
   const head = useDocumentHead();
   const loc = useLocation();
+  const canonical = pageUrl(loc.url.pathname);
 
   return (
     <>
       <title>{head.title}</title>
 
-      <link rel="canonical" href={loc.url.href} />
+      <link rel="canonical" href={canonical} />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta name="geo.region" content="US-NV" />
+      <meta name="geo.placename" content="Las Vegas, Nevada" />
+      <meta name="geo.position" content={`${business.geo.latitude};${business.geo.longitude}`} />
+      <meta name="ICBM" content={`${business.geo.latitude}, ${business.geo.longitude}`} />
       <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
       {/* RealScout Script - Load globally for all pages */}
@@ -39,9 +46,11 @@ export const RouterHead = component$(() => {
         <meta key={m.key} {...m} />
       ))}
 
-      {head.links.map((l) => (
-        <link key={l.key} {...l} />
-      ))}
+      {head.links
+        .filter((l) => l.rel !== "canonical")
+        .map((l) => (
+          <link key={l.key} {...l} />
+        ))}
 
       {head.styles.map((s) => {
         const { dangerouslySetInnerHTML, ...otherProps } = s.props || {};

@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/best-55-plus-communities-las-vegas", label: "Compare 55+ communities" },
-  { href: "/55-plus-communities", label: "55+ overview" },
-  { href: "/contact", label: "Contact" },
+  { href: "/best-55-plus-communities-las-vegas/", label: "Compare 55+ communities" },
+  { href: "/55-plus-communities/", label: "55+ overview" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "55+ Communities in Las Vegas | Active Adult Guide",
-          url: `${SITE_ORIGIN}/55-plus-communities-las-vegas`,
+          url: `${SITE_ORIGIN}/55-plus-communities-las-vegas/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Guide to 55+ communities in Las Vegas, including Heritage at Stonebridge. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-communities-las-vegas` },
+    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-communities-las-vegas/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "55+ Communities in Las Vegas | Active Adult Guide" },
     { name: "twitter:description", content: "Guide to 55+ communities in Las Vegas, including Heritage at Stonebridge. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-communities-las-vegas` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-communities-las-vegas/` }],
 };

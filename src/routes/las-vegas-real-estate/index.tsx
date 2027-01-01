@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/summerlin-homes", label: "Summerlin homes" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buy" },
-  { href: "/sell-heritage-at-stonebridge", label: "Sell" },
+  { href: "/summerlin-homes/", label: "Summerlin homes" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buy" },
+  { href: "/sell-heritage-at-stonebridge/", label: "Sell" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Las Vegas Real Estate | Heritage at Stonebridge Realtor",
-          url: `${SITE_ORIGIN}/las-vegas-real-estate`,
+          url: `${SITE_ORIGIN}/las-vegas-real-estate/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Las Vegas real estate help from Dr. Jan Duffy, focused on Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/las-vegas-real-estate` },
+    { property: "og:url", content: `${SITE_ORIGIN}/las-vegas-real-estate/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Las Vegas Real Estate | Heritage at Stonebridge Realtor" },
     { name: "twitter:description", content: "Las Vegas real estate help from Dr. Jan Duffy, focused on Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/las-vegas-real-estate` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/las-vegas-real-estate/` }],
 };

@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/homes-for-sale-stonebridge-summerlin", label: "Stonebridge homes for sale" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buyer guide" },
-  { href: "/amenities", label: "Amenities" },
+  { href: "/homes-for-sale-stonebridge-summerlin/", label: "Stonebridge homes for sale" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buyer guide" },
+  { href: "/amenities/", label: "Amenities" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Heritage at Stonebridge Homes for Sale | Dr. Jan Duffy",
-          url: `${SITE_ORIGIN}/heritage-at-stonebridge-homes-for-sale`,
+          url: `${SITE_ORIGIN}/heritage-at-stonebridge-homes-for-sale/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Heritage at Stonebridge homes for sale in Summerlin West 89138. Live MLS listings. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/heritage-at-stonebridge-homes-for-sale` },
+    { property: "og:url", content: `${SITE_ORIGIN}/heritage-at-stonebridge-homes-for-sale/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Heritage at Stonebridge Homes for Sale | Dr. Jan Duffy" },
     { name: "twitter:description", content: "Heritage at Stonebridge homes for sale in Summerlin West 89138. Live MLS listings. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/heritage-at-stonebridge-homes-for-sale` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/heritage-at-stonebridge-homes-for-sale/` }],
 };

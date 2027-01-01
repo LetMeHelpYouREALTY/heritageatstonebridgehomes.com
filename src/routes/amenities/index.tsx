@@ -1,13 +1,14 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
 import { AmenityGrid } from "~/components/community/AmenityGrid";
+import { BreadcrumbNav } from "~/components/community/BreadcrumbNav";
 import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { SitePhoto } from "~/components/media/SitePhoto";
 import { business } from "~/config/business";
-import { COMMUNITY_SOURCE, COMMUNITY_VERIFIED, community, faqJsonLd } from "~/config/community";
+import { COMMUNITY_SOURCE, COMMUNITY_VERIFIED, breadcrumbJsonLd, community, faqJsonLd } from "~/config/community";
 import { gallery, media } from "~/config/media";
-import { SITE_ORIGIN } from "~/config/schema";
+import { CONTENT_LASTMOD, SITE_ORIGIN, pageUrl } from "~/config/schema";
 
 const faqs = [
   {
@@ -27,6 +28,18 @@ const faqs = [
 ] as const;
 
 const faqScript = faqJsonLd(faqs);
+const crumbScript = breadcrumbJsonLd([
+  { name: "Heritage at Stonebridge homes", item: `${SITE_ORIGIN}/` },
+  { name: "Heritage at Stonebridge amenities", item: pageUrl("/amenities") },
+]);
+const pageScript = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "Heritage at Stonebridge Amenities | Clubhouse, Pools, Pickleball",
+  url: pageUrl("/amenities"),
+  dateModified: CONTENT_LASTMOD,
+  about: { "@id": `${SITE_ORIGIN}/#community` },
+});
 
 export const head: DocumentHead = {
   title: "Heritage at Stonebridge Amenities | Clubhouse, Pools, Pickleball",
@@ -37,16 +50,19 @@ export const head: DocumentHead = {
     },
     { property: "og:title", content: "Heritage at Stonebridge Amenities" },
     { property: "og:image", content: `${SITE_ORIGIN}${media.poolCabanas.fallback}` },
-    { property: "og:url", content: `${SITE_ORIGIN}/amenities` },
+    { property: "og:url", content: `${SITE_ORIGIN}/amenities/` },
     { name: "robots", content: "index, follow" },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/amenities` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/amenities/` }],
 };
 
 export default component$(() => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={faqScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={crumbScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={pageScript} />
+      <BreadcrumbNav current="Heritage at Stonebridge amenities" />
       <CampaignHero
         eyebrow="Amenities · Summerlin West 89138"
         title="Heritage at Stonebridge amenities"
@@ -63,7 +79,10 @@ export default component$(() => {
         <div class="lux-wrap">
           <h2 class="font-display text-4xl text-hsb-dark">Clubhouse amenities in Heritage at Stonebridge</h2>
           <p class="mt-4 max-w-3xl text-hsb-text">
-            Facts below follow the community site as of {COMMUNITY_VERIFIED}.{" "}
+            The HOA clubhouse at {community.clubhouseDisplay} holds the pools, fitness rooms,
+            pickleball, and bocce. Clubhouse hours posted on the community site: {community.clubhouseHours}.
+            That building is not the brokerage office at {business.addressDisplay}. Facts below follow
+            the community site as of {COMMUNITY_VERIFIED}.{" "}
             <a class="underline" href={COMMUNITY_SOURCE}>
               heritageatstonebridge.org
             </a>

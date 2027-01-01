@@ -43,7 +43,7 @@ export const onGet: RequestHandler = async (requestEvent) => {
     </url>
 
     <url>
-        <loc>https://www.heritageatstonebridgehomes.com/amenities</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/amenities/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
@@ -64,21 +64,21 @@ export const onGet: RequestHandler = async (requestEvent) => {
     </url>
 
     <url>
-        <loc>https://www.heritageatstonebridgehomes.com/buy-heritage-at-stonebridge</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/buy-heritage-at-stonebridge/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://www.heritageatstonebridgehomes.com/sell-heritage-at-stonebridge</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/sell-heritage-at-stonebridge/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://www.heritageatstonebridgehomes.com/new-listing-heritage-at-stonebridge</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/new-listing-heritage-at-stonebridge/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>

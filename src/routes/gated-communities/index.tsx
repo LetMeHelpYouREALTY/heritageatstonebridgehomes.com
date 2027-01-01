@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/amenities", label: "Amenities" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buy" },
-  { href: "/contact", label: "Contact" },
+  { href: "/amenities/", label: "Amenities" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buy" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Gated Heritage at Stonebridge | Staffed Gate in Summerlin West",
-          url: `${SITE_ORIGIN}/gated-communities`,
+          url: `${SITE_ORIGIN}/gated-communities/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Heritage at Stonebridge uses a staffed gatehouse, not a shared code. Call (702) 789-6561 to tour homes in this Summerlin West 55+ community." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/gated-communities` },
+    { property: "og:url", content: `${SITE_ORIGIN}/gated-communities/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Gated Heritage at Stonebridge | Staffed Gate in Summerlin West" },
     { name: "twitter:description", content: "Heritage at Stonebridge uses a staffed gatehouse, not a shared code. Call (702) 789-6561 to tour homes in this Summerlin West 55+ community." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/gated-communities` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/gated-communities/` }],
 };

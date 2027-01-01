@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/henderson-real-estate", label: "Henderson real estate" },
-  { href: "/community-comparison", label: "Community comparison" },
-  { href: "/contact", label: "Contact" },
+  { href: "/henderson-real-estate/", label: "Henderson real estate" },
+  { href: "/community-comparison/", label: "Community comparison" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Henderson Active Adult Communities | Compare with Heritage",
-          url: `${SITE_ORIGIN}/henderson-active-adult-communities`,
+          url: `${SITE_ORIGIN}/henderson-active-adult-communities/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Henderson active adult communities compared with Heritage at Stonebridge in Las Vegas 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/henderson-active-adult-communities` },
+    { property: "og:url", content: `${SITE_ORIGIN}/henderson-active-adult-communities/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Henderson Active Adult Communities | Compare with Heritage" },
     { name: "twitter:description", content: "Henderson active adult communities compared with Heritage at Stonebridge in Las Vegas 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/henderson-active-adult-communities` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/henderson-active-adult-communities/` }],
 };

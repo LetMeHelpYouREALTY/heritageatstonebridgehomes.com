@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/amenities", label: "Heritage amenities" },
-  { href: "/summerlin-55-plus-communities", label: "Summerlin 55+ communities" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buy in Heritage" },
+  { href: "/amenities/", label: "Heritage amenities" },
+  { href: "/summerlin-55-plus-communities/", label: "Summerlin 55+ communities" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buy in Heritage" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "55+ Communities in Las Vegas | Heritage at Stonebridge",
-          url: `${SITE_ORIGIN}/55-plus-communities`,
+          url: `${SITE_ORIGIN}/55-plus-communities/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "55+ living in Las Vegas with a focus on Heritage at Stonebridge, a guard-gated Lennar community in Summerlin West 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-communities` },
+    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-communities/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "55+ Communities in Las Vegas | Heritage at Stonebridge" },
     { name: "twitter:description", content: "55+ living in Las Vegas with a focus on Heritage at Stonebridge, a guard-gated Lennar community in Summerlin West 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-communities` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-communities/` }],
 };

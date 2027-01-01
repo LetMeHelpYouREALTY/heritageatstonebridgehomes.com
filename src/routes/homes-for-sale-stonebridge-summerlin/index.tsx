@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/heritage-at-stonebridge-homes-for-sale", label: "Heritage homes for sale" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buyer guide" },
-  { href: "/real-estate", label: "Search tools" },
+  { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Heritage homes for sale" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buyer guide" },
+  { href: "/real-estate/", label: "Search tools" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Homes for Sale in Stonebridge, Summerlin | Dr. Jan Duffy",
-          url: `${SITE_ORIGIN}/homes-for-sale-stonebridge-summerlin`,
+          url: `${SITE_ORIGIN}/homes-for-sale-stonebridge-summerlin/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Homes for sale in Heritage at Stonebridge, Summerlin West 89138. Live MLS listings. Call (702) 789-6561. No invented list prices." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/homes-for-sale-stonebridge-summerlin` },
+    { property: "og:url", content: `${SITE_ORIGIN}/homes-for-sale-stonebridge-summerlin/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Homes for Sale in Stonebridge, Summerlin | Dr. Jan Duffy" },
     { name: "twitter:description", content: "Homes for sale in Heritage at Stonebridge, Summerlin West 89138. Live MLS listings. Call (702) 789-6561. No invented list prices." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/homes-for-sale-stonebridge-summerlin` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/homes-for-sale-stonebridge-summerlin/` }],
 };

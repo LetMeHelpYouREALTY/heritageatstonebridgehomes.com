@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/community-comparison", label: "Community comparison" },
-  { href: "/summerlin-homes", label: "Summerlin homes" },
-  { href: "/contact", label: "Contact" },
+  { href: "/community-comparison/", label: "Community comparison" },
+  { href: "/summerlin-homes/", label: "Summerlin homes" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Sun City Summerlin Real Estate | Compare with Heritage",
-          url: `${SITE_ORIGIN}/sun-city-del-webb-real-estate`,
+          url: `${SITE_ORIGIN}/sun-city-del-webb-real-estate/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Compare Sun City Summerlin with Heritage at Stonebridge using current HOA documents and MLS listings. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/sun-city-del-webb-real-estate` },
+    { property: "og:url", content: `${SITE_ORIGIN}/sun-city-del-webb-real-estate/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Sun City Summerlin Real Estate | Compare with Heritage" },
     { name: "twitter:description", content: "Compare Sun City Summerlin with Heritage at Stonebridge using current HOA documents and MLS listings. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/sun-city-del-webb-real-estate` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/sun-city-del-webb-real-estate/` }],
 };

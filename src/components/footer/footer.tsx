@@ -36,21 +36,21 @@ export const Footer = component$(() => {
         <div>
           <h2 class="font-display text-xl">Heritage at Stonebridge</h2>
           <ul class="mt-4 space-y-2 text-sm text-hsb-sand">
-            <li><a href="/amenities" class="hover:text-white">Amenities in Summerlin West</a></li>
-            <li><a href="/buy-heritage-at-stonebridge" class="hover:text-white">Buy in Heritage at Stonebridge</a></li>
-            <li><a href="/sell-heritage-at-stonebridge" class="hover:text-white">Sell in Heritage at Stonebridge</a></li>
-            <li><a href="/heritage-at-stonebridge-homes-for-sale" class="hover:text-white">Homes for sale in Heritage</a></li>
-            <li><a href="/new-listing-heritage-at-stonebridge" class="hover:text-white">New listing</a></li>
+            <li><a href="/amenities/" class="hover:text-white">Amenities in Summerlin West</a></li>
+            <li><a href="/buy-heritage-at-stonebridge/" class="hover:text-white">Buy in Heritage at Stonebridge</a></li>
+            <li><a href="/sell-heritage-at-stonebridge/" class="hover:text-white">Sell in Heritage at Stonebridge</a></li>
+            <li><a href="/heritage-at-stonebridge-homes-for-sale/" class="hover:text-white">Homes for sale in Heritage</a></li>
+            <li><a href="/new-listing-heritage-at-stonebridge/" class="hover:text-white">New listing</a></li>
           </ul>
         </div>
         <div>
           <h2 class="font-display text-xl">Las Vegas 55+ communities</h2>
           <ul class="mt-4 space-y-2 text-sm text-hsb-sand">
-            <li><a href="/summerlin-homes" class="hover:text-white">Summerlin homes</a></li>
-            <li><a href="/55-plus-communities" class="hover:text-white">55+ communities</a></li>
-            <li><a href="/red-rock-canyon-communities" class="hover:text-white">Red Rock Canyon communities</a></li>
-            <li><a href="/about" class="hover:text-white">About Dr. Jan Duffy</a></li>
-            <li><a href="/contact" class="hover:text-white">Contact</a></li>
+            <li><a href="/summerlin-homes/" class="hover:text-white">Summerlin homes</a></li>
+            <li><a href="/55-plus-communities/" class="hover:text-white">55+ communities</a></li>
+            <li><a href="/red-rock-canyon-communities/" class="hover:text-white">Red Rock Canyon communities</a></li>
+            <li><a href="/about/" class="hover:text-white">About Dr. Jan Duffy</a></li>
+            <li><a href="/contact/" class="hover:text-white">Contact</a></li>
           </ul>
         </div>
         <div>
@@ -74,9 +74,9 @@ export const Footer = component$(() => {
             change without notice. Information is deemed reliable but not guaranteed.
           </p>
           <p class="flex flex-wrap gap-4">
-            <a href="/privacy-policy" class="hover:text-white">Privacy Policy</a>
-            <a href="/terms-of-service" class="hover:text-white">Terms of Service</a>
-            <a href="/sitemap" class="hover:text-white">Sitemap</a>
+            <a href="/privacy-policy/" class="hover:text-white">Privacy Policy</a>
+            <a href="/terms-of-service/" class="hover:text-white">Terms of Service</a>
+            <a href="/sitemap/" class="hover:text-white">Sitemap</a>
             <a href="/llms.txt" class="hover:text-white">llms.txt</a>
           </p>
         </div>

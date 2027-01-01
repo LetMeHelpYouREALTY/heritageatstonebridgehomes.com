@@ -1,5 +1,6 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { BreadcrumbNav } from "~/components/community/BreadcrumbNav";
 import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { RealScoutAdvancedSearch } from "~/components/real-estate/RealScoutAdvancedSearch";
@@ -8,19 +9,26 @@ import { RealScoutOfficeListingsWidget } from "~/components/real-estate/RealScou
 import { RealScoutSimpleSearch } from "~/components/real-estate/RealScoutSimpleSearch";
 import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
 import { business } from "~/config/business";
-import { DEFAULT_OG_IMAGE, REALSCOUT_AGENT_ID } from "~/config/community";
-import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
+import { DEFAULT_OG_IMAGE, REALSCOUT_AGENT_ID, breadcrumbJsonLd } from "~/config/community";
+import { CONTENT_LASTMOD, SITE_ORIGIN, pageUrl } from "~/config/schema";
+
+const crumbScript = breadcrumbJsonLd([
+  { name: "Heritage at Stonebridge homes", item: `${SITE_ORIGIN}/` },
+  { name: "Search Heritage at Stonebridge listings", item: pageUrl("/real-estate") },
+]);
 
 export default component$(() => {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={crumbScript} />
+      <BreadcrumbNav current="Search Heritage at Stonebridge listings" />
       <CampaignHero
         eyebrow="RealScout search · Summerlin West 89138"
         title="Search Heritage at Stonebridge listings"
         lede="Live MLS search, home-value tools, and office listings. Prices change. Call (702) 789-6561."
       >
         <a href={business.telephoneHref}>Call {business.telephoneDisplay}</a>
-        <a href="/homes-for-sale-stonebridge-summerlin">Homes for sale</a>
+        <a href="/homes-for-sale-stonebridge-summerlin/">Homes for sale</a>
       </CampaignHero>
 
       <section class="bg-white py-16">
@@ -73,7 +81,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Search Heritage at Stonebridge listings",
-          url: `${SITE_ORIGIN}/real-estate`,
+          url: pageUrl("/real-estate"),
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -98,10 +106,10 @@ export const head: DocumentHead = {
     },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/real-estate` },
+    { property: "og:url", content: `${SITE_ORIGIN}/real-estate/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Search Heritage at Stonebridge Listings | RealScout" },
     { name: "twitter:description", content: "Search Heritage at Stonebridge listings with RealScout. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/real-estate` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/real-estate/` }],
 };

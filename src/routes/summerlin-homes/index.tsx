@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/summerlin-55-plus-communities", label: "Summerlin 55+" },
-  { href: "/homes-for-sale-stonebridge-summerlin", label: "Stonebridge homes" },
-  { href: "/contact", label: "Contact" },
+  { href: "/summerlin-55-plus-communities/", label: "Summerlin 55+" },
+  { href: "/homes-for-sale-stonebridge-summerlin/", label: "Stonebridge homes" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Summerlin Homes for Sale | Heritage at Stonebridge",
-          url: `${SITE_ORIGIN}/summerlin-homes`,
+          url: `${SITE_ORIGIN}/summerlin-homes/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Summerlin homes for sale with a focus on Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/summerlin-homes` },
+    { property: "og:url", content: `${SITE_ORIGIN}/summerlin-homes/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Summerlin Homes for Sale | Heritage at Stonebridge" },
     { name: "twitter:description", content: "Summerlin homes for sale with a focus on Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/summerlin-homes` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/summerlin-homes/` }],
 };

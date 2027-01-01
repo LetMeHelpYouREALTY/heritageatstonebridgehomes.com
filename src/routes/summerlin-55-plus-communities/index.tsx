@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/sun-city-del-webb-real-estate", label: "Sun City Summerlin" },
-  { href: "/community-comparison", label: "Comparison" },
-  { href: "/amenities", label: "Amenities" },
+  { href: "/sun-city-del-webb-real-estate/", label: "Sun City Summerlin" },
+  { href: "/community-comparison/", label: "Comparison" },
+  { href: "/amenities/", label: "Amenities" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Summerlin 55+ Communities | Heritage at Stonebridge",
-          url: `${SITE_ORIGIN}/summerlin-55-plus-communities`,
+          url: `${SITE_ORIGIN}/summerlin-55-plus-communities/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Summerlin 55+ communities including Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/summerlin-55-plus-communities` },
+    { property: "og:url", content: `${SITE_ORIGIN}/summerlin-55-plus-communities/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Summerlin 55+ Communities | Heritage at Stonebridge" },
     { name: "twitter:description", content: "Summerlin 55+ communities including Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/summerlin-55-plus-communities` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/summerlin-55-plus-communities/` }],
 };

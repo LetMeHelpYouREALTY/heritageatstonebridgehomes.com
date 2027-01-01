@@ -5,11 +5,11 @@ import { media } from "~/config/media";
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/amenities", label: "Amenities" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buy" },
-  { href: "/sell-heritage-at-stonebridge", label: "Sell" },
-  { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
+  { href: "/amenities/", label: "Amenities" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buy" },
+  { href: "/sell-heritage-at-stonebridge/", label: "Sell" },
+  { href: "/about/", label: "About" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {

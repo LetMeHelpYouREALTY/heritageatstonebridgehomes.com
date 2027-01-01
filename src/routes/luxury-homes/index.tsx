@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/amenities", label: "Heritage at Stonebridge amenities" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buy in Heritage at Stonebridge" },
-  { href: "/heritage-at-stonebridge-homes-for-sale", label: "Homes for sale in Heritage" },
+  { href: "/amenities/", label: "Heritage at Stonebridge amenities" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buy in Heritage at Stonebridge" },
+  { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Homes for sale in Heritage" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Luxury Homes at Heritage at Stonebridge | Summerlin West",
-          url: `${SITE_ORIGIN}/luxury-homes`,
+          url: `${SITE_ORIGIN}/luxury-homes/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Single-story Lennar homes in Heritage at Stonebridge, Summerlin West 89138. Cromwell, Stirling, and Evander collections. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/luxury-homes` },
+    { property: "og:url", content: `${SITE_ORIGIN}/luxury-homes/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Luxury Homes at Heritage at Stonebridge | Summerlin West" },
     { name: "twitter:description", content: "Single-story Lennar homes in Heritage at Stonebridge, Summerlin West 89138. Cromwell, Stirling, and Evander collections. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/luxury-homes` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/luxury-homes/` }],
 };

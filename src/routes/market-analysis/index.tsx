@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/market-reports", label: "Market reports" },
-  { href: "/heritage-at-stonebridge-homes-for-sale", label: "Homes for sale" },
-  { href: "/sell-heritage-at-stonebridge", label: "Sell" },
+  { href: "/market-reports/", label: "Market reports" },
+  { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Homes for sale" },
+  { href: "/sell-heritage-at-stonebridge/", label: "Sell" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Heritage at Stonebridge Market Analysis | MLS Numbers on Request",
-          url: `${SITE_ORIGIN}/market-analysis`,
+          url: `${SITE_ORIGIN}/market-analysis/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Market analysis for Heritage at Stonebridge uses current MLS sales. This page does not publish unverified medians. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/market-analysis` },
+    { property: "og:url", content: `${SITE_ORIGIN}/market-analysis/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Heritage at Stonebridge Market Analysis | MLS Numbers on Request" },
     { name: "twitter:description", content: "Market analysis for Heritage at Stonebridge uses current MLS sales. This page does not publish unverified medians. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/market-analysis` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/market-analysis/` }],
 };

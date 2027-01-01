@@ -32,8 +32,8 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/about", label: "About Dr. Jan Duffy" },
-  { href: "/contact", label: "Contact" },
+  { href: "/about/", label: "About Dr. Jan Duffy" },
+  { href: "/contact/", label: "Contact" },
   { href: "/", label: "Heritage at Stonebridge homes" },
 ] as const;
 
@@ -64,7 +64,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Heritage at Stonebridge Reviews | Google Reviews for Dr. Jan Duffy",
-          url: `${SITE_ORIGIN}/testimonials`,
+          url: `${SITE_ORIGIN}/testimonials/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -85,10 +85,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Read current Google reviews for Heritage Stonebridge | Homes By Dr. Jan Duffy. This site does not invent testimonials or star ratings. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/testimonials` },
+    { property: "og:url", content: `${SITE_ORIGIN}/testimonials/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Heritage at Stonebridge Reviews | Google Reviews for Dr. Jan Duffy" },
     { name: "twitter:description", content: "Read current Google reviews for Heritage Stonebridge | Homes By Dr. Jan Duffy. This site does not invent testimonials or star ratings. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/testimonials` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/testimonials/` }],
 };

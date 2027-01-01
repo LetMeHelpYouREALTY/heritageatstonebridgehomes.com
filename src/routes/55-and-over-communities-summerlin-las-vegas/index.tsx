@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/summerlin-55-plus-communities", label: "Summerlin 55+ guide" },
-  { href: "/sun-city-del-webb-real-estate", label: "Sun City Summerlin" },
-  { href: "/amenities", label: "Amenities" },
+  { href: "/summerlin-55-plus-communities/", label: "Summerlin 55+ guide" },
+  { href: "/sun-city-del-webb-real-estate/", label: "Sun City Summerlin" },
+  { href: "/amenities/", label: "Amenities" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "55+ Communities in Summerlin | Heritage at Stonebridge",
-          url: `${SITE_ORIGIN}/55-and-over-communities-summerlin-las-vegas`,
+          url: `${SITE_ORIGIN}/55-and-over-communities-summerlin-las-vegas/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "55+ communities in Summerlin, Las Vegas, including Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/55-and-over-communities-summerlin-las-vegas` },
+    { property: "og:url", content: `${SITE_ORIGIN}/55-and-over-communities-summerlin-las-vegas/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "55+ Communities in Summerlin | Heritage at Stonebridge" },
     { name: "twitter:description", content: "55+ communities in Summerlin, Las Vegas, including Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-and-over-communities-summerlin-las-vegas` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-and-over-communities-summerlin-las-vegas/` }],
 };

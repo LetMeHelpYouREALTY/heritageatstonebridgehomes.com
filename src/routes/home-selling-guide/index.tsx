@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/sell-heritage-at-stonebridge", label: "Sell in Heritage" },
-  { href: "/market-reports", label: "Market report" },
-  { href: "/contact", label: "Contact" },
+  { href: "/sell-heritage-at-stonebridge/", label: "Sell in Heritage" },
+  { href: "/market-reports/", label: "Market report" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Sell a Home in Heritage at Stonebridge | Dr. Jan Duffy",
-          url: `${SITE_ORIGIN}/home-selling-guide`,
+          url: `${SITE_ORIGIN}/home-selling-guide/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Sell a Heritage at Stonebridge home with pricing from this community's MLS sales. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/home-selling-guide` },
+    { property: "og:url", content: `${SITE_ORIGIN}/home-selling-guide/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Sell a Home in Heritage at Stonebridge | Dr. Jan Duffy" },
     { name: "twitter:description", content: "Sell a Heritage at Stonebridge home with pricing from this community's MLS sales. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/home-selling-guide` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/home-selling-guide/` }],
 };

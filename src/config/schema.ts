@@ -6,6 +6,14 @@ export const SITE_ORIGIN = "https://www.heritageatstonebridgehomes.com";
 /** Last significant content update for sitemap lastmod. */
 export const CONTENT_LASTMOD = "2027-01-01";
 
+/** Canonical page URL. Inner pages use a trailing slash to match Qwik SSG directories. */
+export function pageUrl(path: string): string {
+  if (!path || path === "/") return `${SITE_ORIGIN}/`;
+  const withLead = path.startsWith("/") ? path : `/${path}`;
+  const clean = withLead.split("?")[0].split("#")[0];
+  return clean.endsWith("/") ? `${SITE_ORIGIN}${clean}` : `${SITE_ORIGIN}${clean}/`;
+}
+
 export const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
@@ -25,7 +33,7 @@ export const personJsonLd = {
   image: `${SITE_ORIGIN}${media.agent.fallback}`,
   telephone: business.telephone,
   email: business.email,
-  url: `${SITE_ORIGIN}/about`,
+  url: `${SITE_ORIGIN}/about/`,
   worksFor: { "@id": `${SITE_ORIGIN}/#localbusiness` },
   hasCredential: {
     "@type": "EducationalOccupationalCredential",

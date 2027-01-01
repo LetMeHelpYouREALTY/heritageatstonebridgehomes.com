@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/heritage-at-stonebridge-homes-for-sale", label: "Heritage homes for sale" },
-  { href: "/55-plus-communities", label: "55+ communities" },
-  { href: "/contact", label: "Contact" },
+  { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Heritage homes for sale" },
+  { href: "/55-plus-communities/", label: "55+ communities" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "55+ Homes for Sale in Las Vegas | Heritage at Stonebridge",
-          url: `${SITE_ORIGIN}/55-plus-communities-las-vegas-for-sale`,
+          url: `${SITE_ORIGIN}/55-plus-communities-las-vegas-for-sale/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "55+ homes for sale in Las Vegas, including Heritage at Stonebridge. Call (702) 789-6561 for current MLS listings." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-communities-las-vegas-for-sale` },
+    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-communities-las-vegas-for-sale/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "55+ Homes for Sale in Las Vegas | Heritage at Stonebridge" },
     { name: "twitter:description", content: "55+ homes for sale in Las Vegas, including Heritage at Stonebridge. Call (702) 789-6561 for current MLS listings." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-communities-las-vegas-for-sale` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-communities-las-vegas-for-sale/` }],
 };

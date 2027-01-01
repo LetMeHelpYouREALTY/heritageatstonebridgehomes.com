@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/henderson-active-adult-communities", label: "Henderson active adult" },
-  { href: "/las-vegas-real-estate", label: "Las Vegas real estate" },
-  { href: "/contact", label: "Contact" },
+  { href: "/henderson-active-adult-communities/", label: "Henderson active adult" },
+  { href: "/las-vegas-real-estate/", label: "Las Vegas real estate" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Henderson Real Estate | Dr. Jan Duffy",
-          url: `${SITE_ORIGIN}/henderson-real-estate`,
+          url: `${SITE_ORIGIN}/henderson-real-estate/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Henderson real estate help from Dr. Jan Duffy. Office in Las Vegas 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/henderson-real-estate` },
+    { property: "og:url", content: `${SITE_ORIGIN}/henderson-real-estate/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Henderson Real Estate | Dr. Jan Duffy" },
     { name: "twitter:description", content: "Henderson real estate help from Dr. Jan Duffy. Office in Las Vegas 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/henderson-real-estate` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/henderson-real-estate/` }],
 };

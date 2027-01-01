@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/luxury-homes", label: "Luxury homes" },
-  { href: "/luxury-living-guide", label: "Living guide" },
-  { href: "/amenities", label: "Amenities" },
+  { href: "/luxury-homes/", label: "Luxury homes" },
+  { href: "/luxury-living-guide/", label: "Living guide" },
+  { href: "/amenities/", label: "Amenities" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Luxury 55+ Communities in Las Vegas | Heritage",
-          url: `${SITE_ORIGIN}/luxury-retirement-communities-las-vegas`,
+          url: `${SITE_ORIGIN}/luxury-retirement-communities-las-vegas/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Luxury 55+ homes at Heritage at Stonebridge, Summerlin West 89138. Single-story Lennar plans. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/luxury-retirement-communities-las-vegas` },
+    { property: "og:url", content: `${SITE_ORIGIN}/luxury-retirement-communities-las-vegas/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Luxury 55+ Communities in Las Vegas | Heritage" },
     { name: "twitter:description", content: "Luxury 55+ homes at Heritage at Stonebridge, Summerlin West 89138. Single-story Lennar plans. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/luxury-retirement-communities-las-vegas` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/luxury-retirement-communities-las-vegas/` }],
 };

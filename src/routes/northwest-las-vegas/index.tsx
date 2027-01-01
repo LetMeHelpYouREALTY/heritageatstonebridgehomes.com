@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/summerlin-homes", label: "Summerlin homes" },
-  { href: "/red-rock-canyon-communities", label: "Red Rock communities" },
-  { href: "/contact", label: "Contact" },
+  { href: "/summerlin-homes/", label: "Summerlin homes" },
+  { href: "/red-rock-canyon-communities/", label: "Red Rock communities" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Northwest Las Vegas Real Estate | Summerlin West 89138",
-          url: `${SITE_ORIGIN}/northwest-las-vegas`,
+          url: `${SITE_ORIGIN}/northwest-las-vegas/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Northwest Las Vegas real estate with a focus on Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/northwest-las-vegas` },
+    { property: "og:url", content: `${SITE_ORIGIN}/northwest-las-vegas/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Northwest Las Vegas Real Estate | Summerlin West 89138" },
     { name: "twitter:description", content: "Northwest Las Vegas real estate with a focus on Heritage at Stonebridge in Summerlin West 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/northwest-las-vegas` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/northwest-las-vegas/` }],
 };

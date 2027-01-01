@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/amenities", label: "Amenities" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buy" },
-  { href: "/sell-heritage-at-stonebridge", label: "Sell" },
+  { href: "/amenities/", label: "Amenities" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buy" },
+  { href: "/sell-heritage-at-stonebridge/", label: "Sell" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Heritage at Stonebridge Community Guide | Summerlin West",
-          url: `${SITE_ORIGIN}/community-guides`,
+          url: `${SITE_ORIGIN}/community-guides/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Guide to Heritage at Stonebridge: 421 homes, staffed gate, clubhouse, and how to tour with Dr. Jan Duffy. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/community-guides` },
+    { property: "og:url", content: `${SITE_ORIGIN}/community-guides/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Heritage at Stonebridge Community Guide | Summerlin West" },
     { name: "twitter:description", content: "Guide to Heritage at Stonebridge: 421 homes, staffed gate, clubhouse, and how to tour with Dr. Jan Duffy. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/community-guides` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/community-guides/` }],
 };

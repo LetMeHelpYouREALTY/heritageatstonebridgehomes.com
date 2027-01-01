@@ -1,9 +1,11 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { BreadcrumbNav } from "~/components/community/BreadcrumbNav";
 import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { business } from "~/config/business";
-import { community, faqJsonLd } from "~/config/community";
+import { breadcrumbJsonLd, community, faqJsonLd } from "~/config/community";
+import { CONTENT_LASTMOD, SITE_ORIGIN, pageUrl } from "~/config/schema";
 
 const faqs = [
   {
@@ -27,11 +29,26 @@ const faqs = [
 ] as const;
 
 const faqScript = faqJsonLd(faqs);
+const crumbScript = breadcrumbJsonLd([
+  { name: "Heritage at Stonebridge homes", item: `${SITE_ORIGIN}/` },
+  { name: "Sell your home in Heritage at Stonebridge", item: pageUrl("/sell-heritage-at-stonebridge") },
+]);
+const pageScript = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "Sell your home in Heritage at Stonebridge | Dr. Jan Duffy",
+  url: pageUrl("/sell-heritage-at-stonebridge"),
+  dateModified: CONTENT_LASTMOD,
+  about: { "@id": `${SITE_ORIGIN}/#community` },
+});
 
 export default component$(() => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={faqScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={crumbScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={pageScript} />
+      <BreadcrumbNav current="Sell your home in Heritage at Stonebridge" />
       <CampaignHero
         eyebrow="Seller guide · Heritage at Stonebridge"
         title="Sell your home in Heritage at Stonebridge"
@@ -44,7 +61,7 @@ export default component$(() => {
           Call {business.telephoneDisplay}
         </a>
         <a
-          href="/new-listing-heritage-at-stonebridge"
+          href="/new-listing-heritage-at-stonebridge/"
           class="rounded-full border border-white px-6 py-3 text-center font-medium text-white hover:bg-white hover:text-hsb-dark"
         >
           Listing campaign page
@@ -53,7 +70,12 @@ export default component$(() => {
 
       <section class="bg-hsb-cream py-16">
         <div class="mx-auto max-w-5xl px-4">
-          <h2 class="font-display text-3xl text-hsb-dark">What I do before the sign goes up</h2>
+          <h2 class="font-display text-3xl text-hsb-dark">How I list a Heritage at Stonebridge home</h2>
+          <p class="mt-3 max-w-3xl text-hsb-text">
+            I pull sold comps from this community, read the HOA file in Connect, set the staffed-gate
+            showing plan, then launch the MLS sheet. No list price until that work is done. Call{" "}
+            {business.telephoneDisplay}.
+          </p>
           <ol class="mt-8 grid gap-6 md:grid-cols-2">
             <li class="rounded-2xl bg-white p-6 shadow-sm">
               <h3 class="font-display text-2xl text-hsb-dark">1. Comps</h3>
@@ -154,13 +176,13 @@ export const head: DocumentHead = {
     { property: "og:type", content: "website" },
     {
       property: "og:url",
-      content: "https://www.heritageatstonebridgehomes.com/sell-heritage-at-stonebridge",
+      content: "https://www.heritageatstonebridgehomes.com/sell-heritage-at-stonebridge/",
     },
   ],
   links: [
     {
       rel: "canonical",
-      href: "https://www.heritageatstonebridgehomes.com/sell-heritage-at-stonebridge",
+      href: "https://www.heritageatstonebridgehomes.com/sell-heritage-at-stonebridge/",
     },
   ],
 };

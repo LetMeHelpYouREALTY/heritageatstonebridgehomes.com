@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/amenities", label: "Amenities" },
-  { href: "/about", label: "About Dr. Jan Duffy" },
-  { href: "/summerlin-homes", label: "Summerlin homes" },
+  { href: "/amenities/", label: "Amenities" },
+  { href: "/about/", label: "About Dr. Jan Duffy" },
+  { href: "/summerlin-homes/", label: "Summerlin homes" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Heritage at Stonebridge Neighborhood Insights | 89138",
-          url: `${SITE_ORIGIN}/neighborhood-insights`,
+          url: `${SITE_ORIGIN}/neighborhood-insights/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Facts about Heritage at Stonebridge in Summerlin West 89138: 421 homes, staffed gate, clubhouse at 930 Silverfir Ct. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/neighborhood-insights` },
+    { property: "og:url", content: `${SITE_ORIGIN}/neighborhood-insights/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Heritage at Stonebridge Neighborhood Insights | 89138" },
     { name: "twitter:description", content: "Facts about Heritage at Stonebridge in Summerlin West 89138: 421 homes, staffed gate, clubhouse at 930 Silverfir Ct. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/neighborhood-insights` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/neighborhood-insights/` }],
 };
