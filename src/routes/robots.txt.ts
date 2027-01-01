@@ -69,6 +69,7 @@ Allow: /
 
 Sitemap: https://www.heritageatstonebridgehomes.com/sitemap.xml
 Sitemap: https://www.heritageatstonebridgehomes.com/sitemap-pages.xml
+Sitemap: https://www.heritageatstonebridgehomes.com/sitemap-properties.xml
 Sitemap: https://www.heritageatstonebridgehomes.com/sitemap-images.xml
 `;
 
