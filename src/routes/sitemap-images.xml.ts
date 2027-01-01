@@ -1,6 +1,7 @@
 import { type RequestHandler } from "@builder.io/qwik-city";
+import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
-const SITE = "https://www.heritageatstonebridgehomes.com";
+const SITE = SITE_ORIGIN;
 
 const images = [
   { page: "/", file: "clubhouse-exterior.jpg", title: "Clubhouse exterior at Heritage at Stonebridge" },
@@ -19,7 +20,7 @@ const images = [
 ] as const;
 
 export const onGet: RequestHandler = async (requestEvent) => {
-  const lastmod = new Date().toISOString();
+  const lastmod = CONTENT_LASTMOD;
   const urls = images
     .map(
       (image) => `  <url>

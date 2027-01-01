@@ -231,8 +231,6 @@ export default component$(() => {
         agentEncodedId="QWdlbnQtMjI1MDUw"
         title="Heritage at Stonebridge listings"
         subtitle="Live MLS homes from RealScout. Prices change."
-        priceMin="600000"
-        priceMax="900000"
       />
     </>
   );

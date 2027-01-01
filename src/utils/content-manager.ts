@@ -187,8 +187,6 @@ export const createListingsBlock = (
     sortOrder: "STATUS_AND_SIGNIFICANT_CHANGE",
     listingStatus: "For Sale",
     propertyTypes: "SFR,MF",
-    priceMin: 500000,
-    priceMax: 2000000,
     ...widgetProps,
   },
   layout: {

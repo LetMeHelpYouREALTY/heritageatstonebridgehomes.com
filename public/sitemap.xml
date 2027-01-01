@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <!-- Main pages sitemap -->
+    <!-- Main pages sitemap - All website pages -->
     <sitemap>
         <loc>https://www.heritageatstonebridgehomes.com/sitemap-pages.xml</loc>
-        <lastmod>2025-01-27T00:00:00+00:00</lastmod>
+        <lastmod>2027-01-01</lastmod>
     </sitemap>
     
-    <!-- Images sitemap -->
-    <sitemap>
-        <loc>https://www.heritageatstonebridgehomes.com/sitemap-images.xml</loc>
-        <lastmod>2025-01-27T00:00:00+00:00</lastmod>
-    </sitemap>
-    
-    <!-- Property listings sitemap (if dynamic) -->
+    <!-- Property listings sitemap - Real estate focused pages -->
     <sitemap>
         <loc>https://www.heritageatstonebridgehomes.com/sitemap-properties.xml</loc>
-        <lastmod>2025-01-27T00:00:00+00:00</lastmod>
+        <lastmod>2027-01-01</lastmod>
     </sitemap>
+    
+    <!-- Images sitemap - All images for better SEO -->
+    <sitemap>
+        <loc>https://www.heritageatstonebridgehomes.com/sitemap-images.xml</loc>
+        <lastmod>2027-01-01</lastmod>
+    </sitemap>
+    
 </sitemapindex>

@@ -87,8 +87,6 @@ export default component$(() => {
             <div class="mt-6">
               <RealScoutOfficeListingsWidget
                 agentEncodedId={REALSCOUT_AGENT_ID}
-                priceMin={400000}
-                priceMax={1600000}
               />
             </div>
           </div>

@@ -14,6 +14,14 @@ export default extendConfig(baseConfig, () => {
     plugins: [
       staticAdapter({
         origin: 'https://www.heritageatstonebridgehomes.com',
+        sitemapOutFile: null,
+        include: [
+          '/*',
+          '/sitemap.xml',
+          '/sitemap-pages.xml',
+          '/sitemap-properties.xml',
+          '/sitemap-images.xml',
+        ],
       }),
     ],
   };

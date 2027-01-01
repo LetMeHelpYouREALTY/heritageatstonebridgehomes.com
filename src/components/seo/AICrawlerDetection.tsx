@@ -33,7 +33,7 @@ export const AICrawlerDetection = component$(() => {
         location: "Summerlin, Las Vegas, Nevada",
         homes: 421,
         collections: ["Cromwell", "Stirling", "Evander"],
-        priceRange: "$489,000 - $800,000+",
+        priceRange: "Call for current MLS pricing",
         amenities: [
           "8,000 sq ft clubhouse",
           "Pickleball courts",
@@ -82,7 +82,7 @@ export const AICrawlerDetection = component$(() => {
         { name: "ai-audience", content: "adults-55-plus" },
         { name: "ai-location", content: "Las Vegas, Nevada" },
         { name: "ai-community-type", content: "active-adult-gated-community" },
-        { name: "ai-price-range", content: "$489,000 - $800,000+" },
+        { name: "ai-price-range", content: "Call for current MLS pricing" },
         { name: "ai-agent", content: "Dr. Jan Duffy" },
         { name: "ai-phone", content: "702-789-6561" },
         { name: "ai-email", content: "DrDuffySells@HeritageStonebridge.com" },

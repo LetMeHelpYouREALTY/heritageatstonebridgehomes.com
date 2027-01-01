@@ -27,7 +27,7 @@ export const RouterHead = component$(() => {
       <style>
         {`
 					realscout-office-listings {
-						--rs-listing-divider-color: rgb(101, 141, 172);
+						--rs-listing-divider-color: rgb(134, 80, 34);
 						width: 100%;
 						min-height: 400px;
 						display: block;

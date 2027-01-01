@@ -16,8 +16,8 @@ export const RealScoutOfficeListings = component$<RealScoutOfficeListingsProps>(
     sortOrder = "STATUS_AND_SIGNIFICANT_CHANGE",
     listingStatus = "For Sale",
     propertyTypes = "SFR,MF",
-    priceMin = 500000,
-    priceMax = 600000,
+    priceMin,
+    priceMax,
     className = "",
   }) => {
     useVisibleTask$(({ track }) => {

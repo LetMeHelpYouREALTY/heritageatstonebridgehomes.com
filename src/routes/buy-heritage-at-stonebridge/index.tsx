@@ -103,11 +103,7 @@ export default component$(() => {
             <RealScoutSimpleSearch agentEncodedId={REALSCOUT_AGENT_ID} />
           </div>
           <div class="mt-10">
-            <RealScoutOfficeListingsWidget
-              agentEncodedId={REALSCOUT_AGENT_ID}
-              priceMin={400000}
-              priceMax={1600000}
-            />
+            <RealScoutOfficeListingsWidget agentEncodedId={REALSCOUT_AGENT_ID} />
           </div>
         </div>
       </section>

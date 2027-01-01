@@ -28,7 +28,7 @@ export const CampaignHero = component$<CampaignHeroProps>(
           priority
           class="absolute inset-0 h-full w-full object-cover"
         />
-        <div class="absolute inset-0 bg-gradient-to-r from-hsb-dark/85 via-hsb-dark/55 to-hsb-dark/20" />
+        <div class="absolute inset-0 bg-gradient-to-r from-hsb-dark/90 via-hsb-dark/75 to-hsb-dark/55" />
         <div class="lux-wrap relative py-20 sm:py-28">
           <p class="text-xs font-semibold uppercase tracking-[0.22em] text-hsb-accent-light">{eyebrow}</p>
           <h1 class="mt-4 max-w-3xl font-display text-4xl leading-tight text-white sm:text-6xl">{title}</h1>

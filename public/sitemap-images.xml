@@ -3,23 +3,106 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.heritageatstonebridgehomes.com/</loc>
+    <lastmod>2027-01-01</lastmod>
     <image:image>
       <image:loc>https://www.heritageatstonebridgehomes.com/images/clubhouse-exterior.jpg</image:loc>
       <image:title>Clubhouse exterior at Heritage at Stonebridge</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://www.heritageatstonebridgehomes.com/amenities</loc>
+    <loc>https://www.heritageatstonebridgehomes.com/</loc>
+    <lastmod>2027-01-01</lastmod>
     <image:image>
       <image:loc>https://www.heritageatstonebridgehomes.com/images/pool-cabanas.jpg</image:loc>
       <image:title>Resort pool and cabanas at Heritage at Stonebridge</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://www.heritageatstonebridgehomes.com/about</loc>
+    <loc>https://www.heritageatstonebridgehomes.com/</loc>
+    <lastmod>2027-01-01</lastmod>
     <image:image>
       <image:loc>https://www.heritageatstonebridgehomes.com/images/dr-jan-duffy.jpg</image:loc>
       <image:title>Dr. Jan Duffy, REALTOR</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/amenities</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/fitness-center.jpg</image:loc>
+      <image:title>Fitness center at Heritage at Stonebridge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/amenities</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/pickleball.jpg</image:loc>
+      <image:title>Pickleball courts at Heritage at Stonebridge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/amenities</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/bocce.jpg</image:loc>
+      <image:title>Bocce courts at Heritage at Stonebridge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/amenities</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/lap-pool.jpg</image:loc>
+      <image:title>Lap pool at Heritage at Stonebridge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/amenities</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/fire-pit.jpg</image:loc>
+      <image:title>Fire pit lawn at Heritage at Stonebridge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/amenities</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/staffed-gate.jpg</image:loc>
+      <image:title>Staffed gatehouse at Heritage at Stonebridge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/about</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/dr-jan-duffy.jpg</image:loc>
+      <image:title>Dr. Jan Duffy headshot</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/contact</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/staffed-gate.jpg</image:loc>
+      <image:title>Staffed gate at Heritage at Stonebridge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/red-rock-calico-hills.jpg</image:loc>
+      <image:title>Calico Hills at Red Rock Canyon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.heritageatstonebridgehomes.com/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://www.heritageatstonebridgehomes.com/images/og-heritage-stonebridge.jpg</image:loc>
+      <image:title>Heritage at Stonebridge social preview</image:title>
     </image:image>
   </url>
 </urlset>

@@ -3,6 +3,9 @@ import { media } from "./media";
 
 export const SITE_ORIGIN = "https://www.heritageatstonebridgehomes.com";
 
+/** Last significant content update for sitemap lastmod. */
+export const CONTENT_LASTMOD = "2027-01-01";
+
 export const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",

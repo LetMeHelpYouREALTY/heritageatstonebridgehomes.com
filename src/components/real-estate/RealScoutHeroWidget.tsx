@@ -17,8 +17,8 @@ export const RealScoutHeroWidget = component$<RealScoutHeroWidgetProps>(
     sortOrder = "STATUS_AND_SIGNIFICANT_CHANGE",
     listingStatus = "For Sale",
     propertyTypes = "SFR,MF",
-    priceMin = "500000",
-    priceMax = "800000",
+    priceMin,
+    priceMax,
     title = "Featured homes",
     subtitle = "Live MLS listings",
   }) => {

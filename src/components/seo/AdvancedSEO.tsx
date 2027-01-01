@@ -123,7 +123,7 @@ export const AdvancedSEO = component$(() => {
               },
             ],
             numberOfUnits: 421,
-            priceRange: "$489,000 - $800,000+",
+            priceRange: "Call for current MLS pricing",
             developer: {
               "@type": "Organization",
               name: "Heritage at Stonebridge Development",
@@ -150,7 +150,7 @@ export const AdvancedSEO = component$(() => {
         { name: "ai-audience", content: "adults-55-plus" },
         { name: "ai-location", content: "Las Vegas, Nevada" },
         { name: "ai-community-type", content: "active-adult-gated-community" },
-        { name: "ai-price-range", content: "$489,000 - $800,000+" },
+        { name: "ai-price-range", content: "Call for current MLS pricing" },
         { name: "ai-agent", content: "Dr. Jan Duffy" },
         { name: "ai-phone", content: "702-789-6561" },
         { name: "ai-email", content: "DrDuffySells@HeritageStonebridge.com" },
@@ -195,7 +195,7 @@ export const AdvancedSEO = component$(() => {
         {
           name: "content-security-policy",
           content:
-            "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://widgetbe.com https://*.widgetbe.com; connect-src 'self' https://widgetbe.com https://*.widgetbe.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com;",
+            "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://em.realscout.com https://www.realscout.com; connect-src 'self' https://em.realscout.com https://www.realscout.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com;",
         },
       ];
 

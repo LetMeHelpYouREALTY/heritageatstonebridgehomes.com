@@ -17,8 +17,8 @@ export const RealScoutPremiumWidget = component$<RealScoutPremiumWidgetProps>(
     sortOrder = "STATUS_AND_SIGNIFICANT_CHANGE",
     listingStatus = "For Sale",
     propertyTypes = "SFR,MF",
-    priceMin = "700000",
-    priceMax = "1200000",
+    priceMin,
+    priceMax,
     title = "Premium Estate Homes",
     subtitle = "Exclusive Luxury Properties",
   }) => {
@@ -105,8 +105,7 @@ export const RealScoutPremiumWidget = component$<RealScoutPremiumWidgetProps>(
               <div class="bg-gradient-to-r from-gray-700 to-gray-800 p-6 text-white">
                 <h3 class="text-xl font-bold mb-2">Estate Collection</h3>
                 <p class="text-gray-300">
-                  Ultra-luxury homes ${parseInt(priceMin).toLocaleString()} - $
-                  {parseInt(priceMax).toLocaleString()}
+                  Live MLS listings. Prices change.
                 </p>
               </div>
               <div class="p-6">

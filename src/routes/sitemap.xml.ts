@@ -1,7 +1,8 @@
 import { type RequestHandler } from "@builder.io/qwik-city";
+import { CONTENT_LASTMOD } from "~/config/schema";
 
 export const onGet: RequestHandler = async (requestEvent) => {
-  const currentDate = new Date().toISOString();
+  const currentDate = CONTENT_LASTMOD;
   
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

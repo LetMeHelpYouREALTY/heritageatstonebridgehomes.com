@@ -89,8 +89,6 @@ export const realEstateContentConfig: RealScoutContentConfig = {
         sortOrder: "STATUS_AND_SIGNIFICANT_CHANGE",
         listingStatus: "For Sale",
         propertyTypes: "SFR,MF",
-        priceMin: 500000,
-        priceMax: 2000000,
       },
       layout: {
         columns: 1,
@@ -103,23 +101,21 @@ export const realEstateContentConfig: RealScoutContentConfig = {
         features: ["Premium Properties", "Gated Community", "Luxury Amenities"],
         badges: ["Featured", "Price Reduced", "New Listing"],
         ctaText: "View All Properties",
-        ctaLink: "/properties",
+        ctaLink: "/homes-for-sale-stonebridge-summerlin",
       },
     },
     {
       id: "luxury-homes",
       type: "office-listings",
-      title: "Luxury Homes Over $1M",
+      title: "Heritage at Stonebridge listings",
       description:
-        "Discover our exclusive collection of luxury homes priced over $1 million in Heritage at Stonebridge.",
+        "Live MLS homes in Heritage at Stonebridge. Prices change. Call (702) 789-6561.",
       agentEncodedId: "QWdlbnQtMjI1MDUw",
       className: "min-h-[450px]",
       widgetProps: {
         sortOrder: "PRICE_DESC",
         listingStatus: "For Sale",
         propertyTypes: "SFR",
-        priceMin: 1000000,
-        priceMax: 5000000,
       },
       layout: {
         columns: 2,
@@ -145,8 +141,6 @@ export const realEstateContentConfig: RealScoutContentConfig = {
         sortOrder: "PRICE_ASC",
         listingStatus: "For Sale",
         propertyTypes: "CONDO,TOWNHOUSE",
-        priceMin: 300000,
-        priceMax: 800000,
       },
       layout: {
         columns: 2,

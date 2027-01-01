@@ -1,4 +1,4 @@
-import { component$, useSignal, useVisibleTask$ } from "@builder.io/qwik";
+import { component$, useSignal } from "@builder.io/qwik";
 import { NapBar } from "~/components/nap/NapBar";
 import { business } from "~/config/business";
 import { media } from "~/config/media";
@@ -13,24 +13,10 @@ const links = [
 ] as const;
 
 export default component$(() => {
-  const isSticky = useSignal(false);
   const menuOpen = useSignal(false);
 
-  useVisibleTask$(() => {
-    if (typeof window === "undefined") return;
-    const handleScroll = () => {
-      isSticky.value = window.scrollY > 24;
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  });
-
   return (
-    <header
-      class={`${
-        isSticky.value ? "fixed top-0 right-0 left-0 z-50 shadow-md" : "relative"
-      } bg-hsb-cream/95 backdrop-blur-md`}
-    >
+    <header class="sticky top-0 z-50 bg-hsb-cream/95 backdrop-blur-md">
       <NapBar />
       <div class="lux-wrap flex items-center justify-between gap-4 py-4">
         <a href="/" class="flex items-center gap-3" title={business.name}>

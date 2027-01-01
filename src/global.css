@@ -119,6 +119,71 @@ realscout-home-value {
   background-color: #f6f1e8 !important;
 }
 
+/* Keep leftover template yellow, purple, gold, and similar CTAs in the bronze system. */
+.bg-yellow-400,
+.bg-yellow-500,
+.bg-yellow-600,
+.bg-yellow-700,
+.hover\:bg-yellow-500:hover,
+.hover\:bg-yellow-600:hover,
+.hover\:bg-yellow-700:hover,
+.from-yellow-400,
+.from-yellow-500,
+.from-yellow-600,
+.from-yellow-900,
+.to-yellow-500,
+.to-yellow-600,
+.via-amber-800,
+.to-orange-700,
+.bg-purple-600,
+.bg-purple-700,
+.bg-purple-800,
+.hover\:bg-purple-700:hover,
+.from-purple-600,
+.from-purple-700,
+.from-purple-800,
+.from-purple-900,
+.to-purple-700,
+.to-purple-800,
+.via-purple-800,
+.bg-pink-600,
+.bg-rose-600,
+.from-pink-900,
+.via-rose-800,
+.to-red-700 {
+  background-color: #865022 !important;
+  --tw-gradient-from: #24302c !important;
+  --tw-gradient-to: #865022 !important;
+  --tw-gradient-stops: #24302c, #865022 !important;
+}
+
+.text-yellow-400,
+.text-yellow-600,
+.text-purple-600,
+.text-purple-800,
+.text-gold-600,
+.hover\:text-yellow-600:hover,
+.hover\:text-purple-800:hover {
+  color: #865022 !important;
+}
+
+.bg-yellow-50,
+.bg-yellow-100,
+.bg-purple-50,
+.bg-purple-100,
+.from-yellow-50,
+.to-yellow-100,
+.to-orange-50,
+.to-amber-50 {
+  background-color: #f6f1e8 !important;
+}
+
+.border-yellow-400,
+.border-yellow-500,
+.border-purple-600 {
+  border-color: #865022 !important;
+}
+
 /* Keep the public CTA on the GBP line. Hide third-party chat that shows another number. */
 iframe[src*="widgetbe"],
 div[id*="widgetbe"],

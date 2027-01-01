@@ -15,8 +15,8 @@ export const RealScoutOfficeListingsWidget = component$<RealScoutOfficeListingsW
     sortOrder = "STATUS_AND_SIGNIFICANT_CHANGE",
     listingStatus = "For Sale",
     propertyTypes = "SFR,MF",
-    priceMin = 500000,
-    priceMax = 600000,
+    priceMin,
+    priceMax,
   }) => {
     const isScriptLoaded = useSignal(false);
     const hasError = useSignal(false);
