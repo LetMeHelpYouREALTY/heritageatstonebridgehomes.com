@@ -24,6 +24,8 @@ export default component$(() => {
         />
         <link rel="manifest" href="/manifest.json" />
         <RouterHead />
+        {/* Vercel Web Analytics */}
+        <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
         {/* RealScout Widget Integration */}
         <script
           src="https://em.realscout.com/widgets/realscout-web-components.umd.js"
