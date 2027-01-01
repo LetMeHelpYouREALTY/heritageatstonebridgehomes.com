@@ -1,8 +1,6 @@
 import { component$ } from "@builder.io/qwik";
-import { LOCAL_BUSINESS_JSON_LD } from "~/config/business";
+import { SITE_GRAPH_JSON_LD } from "~/config/schema";
 
 export const LocalBusinessSchema = component$(() => {
-  return (
-    <script type="application/ld+json" dangerouslySetInnerHTML={LOCAL_BUSINESS_JSON_LD} />
-  );
+  return <script type="application/ld+json" dangerouslySetInnerHTML={SITE_GRAPH_JSON_LD} />;
 });

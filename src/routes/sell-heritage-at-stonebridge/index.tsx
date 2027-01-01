@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     question: "Who is the listing agent?",
-    answer: `Dr. Jan Duffy, REALTOR®, licensed since 2008 · 35 years in Las Vegas. Office: ${business.addressDisplay}. Phone ${business.telephoneDisplay}.`,
+    answer: `Dr. Jan Duffy, REALTOR®, licensed since 2008. Office: ${business.addressDisplay}. Phone ${business.telephoneDisplay}.`,
   },
 ] as const;
 
@@ -154,13 +154,13 @@ export const head: DocumentHead = {
     { property: "og:type", content: "website" },
     {
       property: "og:url",
-      content: "https://www.heritagestonebridge.com/sell-heritage-at-stonebridge",
+      content: "https://www.heritageatstonebridgehomes.com/sell-heritage-at-stonebridge",
     },
   ],
   links: [
     {
       rel: "canonical",
-      href: "https://www.heritagestonebridge.com/sell-heritage-at-stonebridge",
+      href: "https://www.heritageatstonebridgehomes.com/sell-heritage-at-stonebridge",
     },
   ],
 };

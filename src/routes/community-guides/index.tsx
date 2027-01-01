@@ -28,7 +28,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/community-guides",
+      content: "https://www.heritageatstonebridgehomes.com/community-guides",
     },
     {
       name: "twitter:card",
@@ -206,7 +206,7 @@ Format as JSON with sections: summerlin_guide, henderson_guide, red_rock_guide, 
           "@type": "WebPage",
           "name": "Community Guides Las Vegas | Neighborhood Information",
           "description": "Explore comprehensive community guides for Las Vegas neighborhoods with amenities and lifestyle insights.",
-          "url": "https://heritagestonebridge.com/community-guides",
+          "url": "https://www.heritageatstonebridgehomes.com/community-guides",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

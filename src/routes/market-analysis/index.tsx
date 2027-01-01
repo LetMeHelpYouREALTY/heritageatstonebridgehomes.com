@@ -15,7 +15,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/market-analysis",
+      content: "https://www.heritageatstonebridgehomes.com/market-analysis",
     },
     {
       name: "content-type",
@@ -43,7 +43,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/market-analysis",
+      content: "https://www.heritageatstonebridgehomes.com/market-analysis",
     },
     {
       name: "twitter:card",

@@ -16,7 +16,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/red-rock-canyon-communities",
+      content: "https://www.heritageatstonebridgehomes.com/red-rock-canyon-communities",
     },
     {
       name: "content-type",
@@ -44,7 +44,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/red-rock-canyon-communities",
+      content: "https://www.heritageatstonebridgehomes.com/red-rock-canyon-communities",
     },
     {
       name: "twitter:card",

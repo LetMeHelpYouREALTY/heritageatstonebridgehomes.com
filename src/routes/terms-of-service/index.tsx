@@ -18,7 +18,7 @@ export default component$(() => {
     <article class="max-w-3xl mx-auto px-4 py-16">
       <h1 class="text-4xl font-bold text-gray-900 mb-6">Terms of Service</h1>
       <p class="text-gray-600 mb-8">
-        Use of heritagestonebridge.com is subject to these terms. Real estate services are provided
+        Use of heritageatstonebridgehomes.com is subject to these terms. Real estate services are provided
         by Dr. Jan Duffy with {business.broker}.
       </p>
       <NapBlock />

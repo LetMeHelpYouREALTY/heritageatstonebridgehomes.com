@@ -19,19 +19,18 @@ export default component$(() => {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
           rel="stylesheet"
         />
+        <link rel="describedby" href="/llms.txt" />
         <link rel="manifest" href="/manifest.json" />
         <RouterHead />
         {/* RealScout Widget Integration */}
         <script
           src="https://em.realscout.com/widgets/realscout-web-components.umd.js"
           type="module"
-          integrity="sha384-REALSCOUT_INTEGRITY_HASH"
           crossOrigin="anonymous"
         ></script>
-              <script dangerouslySetInnerHTML={`(function(w,i,d,g,e,t){w["WidgetTrackerObject"]=g;(w[g]=w[g]||function() {(w[g].q=w[g].q||[]).push(arguments);}),(w[g].ds=1*new Date());(e="script"), (t=d.createElement(e)),(e=d.getElementsByTagName(e)[0]);t.async=1;t.src=i; e.parentNode.insertBefore(t,e);}) (window,"https://widgetbe.com/agent",document,"widgetTracker"); window.widgetTracker("create", "WT-XQHVYQWW"); window.widgetTracker("send", "pageview");`} />
       </head>
       <body lang="en">
         <RouterOutlet />

@@ -28,7 +28,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/neighborhood-insights",
+      content: "https://www.heritageatstonebridgehomes.com/neighborhood-insights",
     },
     {
       name: "twitter:card",
@@ -181,7 +181,7 @@ Format as JSON with sections: market_overview, neighborhood_analysis, price_tren
           "@type": "WebPage",
           "name": "Las Vegas Neighborhood Insights | AI-Powered Market Analysis",
           "description": "Get AI-powered insights into Las Vegas neighborhoods, market trends, and community analysis.",
-          "url": "https://heritagestonebridge.com/neighborhood-insights",
+          "url": "https://www.heritageatstonebridgehomes.com/neighborhood-insights",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

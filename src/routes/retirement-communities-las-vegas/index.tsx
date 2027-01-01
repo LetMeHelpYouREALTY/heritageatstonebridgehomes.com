@@ -16,7 +16,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/retirement-communities-las-vegas",
+      content: "https://www.heritageatstonebridgehomes.com/retirement-communities-las-vegas",
     },
     {
       name: "content-type",
@@ -44,7 +44,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/retirement-communities-las-vegas",
+      content: "https://www.heritageatstonebridgehomes.com/retirement-communities-las-vegas",
     },
     {
       name: "twitter:card",
@@ -71,7 +71,7 @@ export default component$(() => {
       serviceSchema.textContent = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://heritagestonebridge.com/retirement-communities-las-vegas#service",
+        "@id": "https://www.heritageatstonebridgehomes.com/retirement-communities-las-vegas#service",
         "name": "Retirement Communities Las Vegas",
         "description": "Expert real estate services specializing in retirement communities in Las Vegas, providing comprehensive guidance for 55+ communities, active adult living, and maintenance-free retirement.",
         "provider": {
@@ -137,19 +137,19 @@ export default component$(() => {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://heritagestonebridge.com"
+            "item": "https://www.heritageatstonebridgehomes.com"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "55+ Communities",
-            "item": "https://heritagestonebridge.com/55-plus-communities"
+            "item": "https://www.heritageatstonebridgehomes.com/55-plus-communities"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Retirement Communities",
-            "item": "https://heritagestonebridge.com/retirement-communities-las-vegas"
+            "item": "https://www.heritageatstonebridgehomes.com/retirement-communities-las-vegas"
           }
         ]
       });

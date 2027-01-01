@@ -28,7 +28,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/community-comparison",
+      content: "https://www.heritageatstonebridgehomes.com/community-comparison",
     },
     {
       name: "twitter:card",
@@ -189,7 +189,7 @@ Format as JSON with sections: heritage_stonebridge, del_webb_communities, sun_ci
           "@type": "WebPage",
           "name": "Las Vegas 55+ Community Comparison | Active Adult Living Guide",
           "description": "Compare Las Vegas 55+ communities including Heritage at Stonebridge, Del Webb, Sun City, and Siena.",
-          "url": "https://heritagestonebridge.com/community-comparison",
+          "url": "https://www.heritageatstonebridgehomes.com/community-comparison",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

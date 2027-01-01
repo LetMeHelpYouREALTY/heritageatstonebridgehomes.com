@@ -1,73 +1,78 @@
 import { type RequestHandler } from "@builder.io/qwik-city";
 
-export const onGet: RequestHandler = async (requestEvent) => {
-  const robots = `# Robots.txt for Heritage at Stonebridge
-# Updated: ${new Date().toISOString().split('T')[0]}
+const robots = `# Heritage Stonebridge | Homes By Dr. Jan Duffy
 
 User-agent: *
 Allow: /
+Disallow: /sitemap-test/
+Disallow: /admin/
 
-# Allow all major search engines
 User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
-User-agent: Slurp
+User-agent: GPTBot
 Allow: /
 
-User-agent: DuckDuckBot
-Allow: /
-
-# Allow AI crawlers
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: OpenAI-SearchBot
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: meta-externalfetcher
 Allow: /
 
 User-agent: YouBot
 Allow: /
 
-User-agent: Meta-ExternalAgent
+User-agent: Diffbot
 Allow: /
 
-# Block unnecessary crawlers
-User-agent: AhrefsBot
-Disallow: /
+User-agent: CCBot
+Allow: /
 
-User-agent: SemrushBot
-Disallow: /
+User-agent: Bytespider
+Allow: /
 
-User-agent: MJ12bot
-Disallow: /
+Sitemap: https://www.heritageatstonebridgehomes.com/sitemap.xml
+Sitemap: https://www.heritageatstonebridgehomes.com/sitemap-pages.xml
+Sitemap: https://www.heritageatstonebridgehomes.com/sitemap-images.xml
+`;
 
-# Disallow admin and temporary files
-Disallow: /admin/
-Disallow: /wp-admin/
-Disallow: /temp/
-Disallow: /cache/
-Disallow: /*.pdf$
-
-# Crawl delay for polite crawling
-Crawl-delay: 1
-
-# Sitemap locations - Optimized for Google Search Console
-Sitemap: https://heritagestonebridge.com/sitemap.xml
-Sitemap: https://heritagestonebridge.com/sitemap-pages.xml
-Sitemap: https://heritagestonebridge.com/sitemap-properties.xml
-Sitemap: https://heritagestonebridge.com/sitemap-images.xml
-
-# Host directive
-Host: https://heritagestonebridge.com`;
-
+export const onGet: RequestHandler = async (requestEvent) => {
   requestEvent.headers.set("Content-Type", "text/plain");
   requestEvent.headers.set("Cache-Control", "public, max-age=86400");
   requestEvent.send(200, robots);

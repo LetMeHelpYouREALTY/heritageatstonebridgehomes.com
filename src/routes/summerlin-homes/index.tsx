@@ -16,7 +16,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/summerlin-homes",
+      content: "https://www.heritageatstonebridgehomes.com/summerlin-homes",
     },
     {
       name: "content-type",
@@ -44,7 +44,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/summerlin-homes",
+      content: "https://www.heritageatstonebridgehomes.com/summerlin-homes",
     },
     {
       name: "twitter:card",

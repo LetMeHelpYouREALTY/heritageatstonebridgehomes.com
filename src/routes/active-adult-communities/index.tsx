@@ -29,7 +29,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/active-adult-communities",
+      content: "https://www.heritageatstonebridgehomes.com/active-adult-communities",
     },
     {
       name: "twitter:card",
@@ -195,7 +195,7 @@ Format as JSON with sections: community_overview, lifestyle_amenities, social_ac
           "@type": "WebPage",
           "name": "Active Adult Communities Las Vegas | 55+ Living Guide",
           "description": "Discover premier active adult communities in Las Vegas with resort amenities and luxury homes.",
-          "url": "https://heritagestonebridge.com/active-adult-communities",
+          "url": "https://www.heritageatstonebridgehomes.com/active-adult-communities",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

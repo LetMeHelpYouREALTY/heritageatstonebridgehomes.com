@@ -28,7 +28,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/first-time-buyers",
+      content: "https://www.heritageatstonebridgehomes.com/first-time-buyers",
     },
     {
       name: "twitter:card",
@@ -206,7 +206,7 @@ Format as JSON with sections: pre_approval_process, down_payment_assistance, buy
           "@type": "WebPage",
           "name": "First Time Buyers Guide Las Vegas | Home Buying Tips",
           "description": "Complete first-time home buyer guide for Las Vegas real estate with expert advice on financing and home buying process.",
-          "url": "https://heritagestonebridge.com/first-time-buyers",
+          "url": "https://www.heritageatstonebridgehomes.com/first-time-buyers",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

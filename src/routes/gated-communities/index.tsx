@@ -29,7 +29,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/gated-communities",
+      content: "https://www.heritageatstonebridgehomes.com/gated-communities",
     },
     {
       name: "twitter:card",
@@ -207,7 +207,7 @@ Format as JSON with sections: community_definition, security_types, security_ben
           "@type": "WebPage",
           "name": "Gated Communities Las Vegas | Secure Luxury Living",
           "description": "Explore premier gated communities in Las Vegas offering security, privacy, and luxury amenities.",
-          "url": "https://heritagestonebridge.com/gated-communities",
+          "url": "https://www.heritageatstonebridgehomes.com/gated-communities",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

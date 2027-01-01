@@ -19,7 +19,7 @@ export default component$(() => {
       <h1 class="text-4xl font-bold text-gray-900 mb-6">Privacy Policy</h1>
       <p class="text-gray-600 mb-8">
         {business.name} respects your privacy. This page describes how we handle contact
-        information submitted through heritagestonebridge.com.
+        information submitted through heritageatstonebridgehomes.com.
       </p>
       <NapBlock />
       <div class="prose prose-gray mt-8 space-y-4 text-gray-700">

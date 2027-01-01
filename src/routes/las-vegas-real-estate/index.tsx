@@ -17,7 +17,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/las-vegas-real-estate",
+      content: "https://www.heritageatstonebridgehomes.com/las-vegas-real-estate",
     },
     {
       name: "content-type",
@@ -45,7 +45,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/las-vegas-real-estate",
+      content: "https://www.heritageatstonebridgehomes.com/las-vegas-real-estate",
     },
     {
       name: "twitter:card",
@@ -72,18 +72,18 @@ export default component$(() => {
       localBusinessSchema.textContent = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "@id": "https://heritagestonebridge.com/las-vegas-real-estate#localbusiness",
+        "@id": "https://www.heritageatstonebridgehomes.com/las-vegas-real-estate#localbusiness",
         "name": "Heritage at Stonebridge - Las Vegas Real Estate",
         "description": "Premier Heritage at Stonebridge real estate services in Las Vegas. Expert knowledge of Las Vegas market trends, pricing, and neighborhood insights with comprehensive coverage of all Las Vegas areas.",
         "image": {
           "@type": "ImageObject",
-          "url": "https://heritagestonebridge.com/images/las-vegas-real-estate.jpg",
+          "url": "https://www.heritageatstonebridgehomes.com/images/las-vegas-real-estate.jpg",
           "width": 1200,
           "height": 630
         },
         "telephone": "+1-702-789-6561",
         "email": "DrDuffySells@HeritageStonebridge.com",
-        "url": "https://heritagestonebridge.com/las-vegas-real-estate",
+        "url": "https://www.heritageatstonebridgehomes.com/las-vegas-real-estate",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Las Vegas",
@@ -93,8 +93,8 @@ export default component$(() => {
         },
         "geo": {
           "@type": "GeoCoordinates", 
-          "latitude": "36.1699",
-          "longitude": "-115.1398"
+          "latitude": "36.1716",
+          "longitude": "-115.3384"
         },
         "openingHoursSpecification": openingHoursSpecification,
         "priceRange": "$$",
@@ -102,8 +102,8 @@ export default component$(() => {
           "@type": "GeoCircle",
           "geoMidpoint": {
             "@type": "GeoCoordinates",
-            "latitude": "36.1699",
-            "longitude": "-115.1398"
+            "latitude": "36.1716",
+            "longitude": "-115.3384"
           },
           "geoRadius": "50000"
         },
@@ -240,13 +240,13 @@ export default component$(() => {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://heritagestonebridge.com"
+            "item": "https://www.heritageatstonebridgehomes.com"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Las Vegas Real Estate",
-            "item": "https://heritagestonebridge.com/las-vegas-real-estate"
+            "item": "https://www.heritageatstonebridgehomes.com/las-vegas-real-estate"
           }
         ]
       });

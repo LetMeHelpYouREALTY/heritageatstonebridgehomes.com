@@ -29,7 +29,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/luxury-homes",
+      content: "https://www.heritageatstonebridgehomes.com/luxury-homes",
     },
     {
       name: "twitter:card",
@@ -207,7 +207,7 @@ Format as JSON with sections: luxury_definition, premium_amenities, high_end_fin
           "@type": "WebPage",
           "name": "Luxury Homes Las Vegas | Premium Real Estate",
           "description": "Discover luxury homes in Las Vegas featuring premium amenities and exclusive locations.",
-          "url": "https://heritagestonebridge.com/luxury-homes",
+          "url": "https://www.heritageatstonebridgehomes.com/luxury-homes",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

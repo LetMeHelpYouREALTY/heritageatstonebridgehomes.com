@@ -16,7 +16,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/henderson-active-adult-communities",
+      content: "https://www.heritageatstonebridgehomes.com/henderson-active-adult-communities",
     },
     {
       name: "content-type",
@@ -44,7 +44,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/henderson-active-adult-communities",
+      content: "https://www.heritageatstonebridgehomes.com/henderson-active-adult-communities",
     },
     {
       name: "twitter:card",
@@ -71,7 +71,7 @@ export default component$(() => {
       serviceSchema.textContent = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://heritagestonebridge.com/henderson-active-adult-communities#service",
+        "@id": "https://www.heritageatstonebridgehomes.com/henderson-active-adult-communities#service",
         "name": "Henderson Active Adult Communities",
         "description": "Expert real estate services specializing in active adult communities in Henderson, including Sun City Anthem, MacDonald Ranch, and Seven Hills.",
         "provider": {
@@ -137,19 +137,19 @@ export default component$(() => {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://heritagestonebridge.com"
+            "item": "https://www.heritageatstonebridgehomes.com"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "55+ Communities",
-            "item": "https://heritagestonebridge.com/55-plus-communities"
+            "item": "https://www.heritageatstonebridgehomes.com/55-plus-communities"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Henderson Communities",
-            "item": "https://heritagestonebridge.com/henderson-active-adult-communities"
+            "item": "https://www.heritageatstonebridgehomes.com/henderson-active-adult-communities"
           }
         ]
       });

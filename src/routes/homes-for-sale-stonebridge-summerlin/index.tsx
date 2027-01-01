@@ -27,11 +27,11 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/homes-for-sale-stonebridge-summerlin",
+      content: "https://www.heritageatstonebridgehomes.com/homes-for-sale-stonebridge-summerlin",
     },
     {
       property: "og:image",
-      content: "https://heritagestonebridge.com/images/stonebridge-homes-hero.webp",
+      content: "https://www.heritageatstonebridgehomes.com/images/stonebridge-homes-hero.webp",
     },
     {
       name: "twitter:card",
@@ -62,7 +62,7 @@ export const head: DocumentHead = {
   links: [
     {
       rel: "canonical",
-      href: "https://heritagestonebridge.com/homes-for-sale-stonebridge-summerlin",
+      href: "https://www.heritageatstonebridgehomes.com/homes-for-sale-stonebridge-summerlin",
     },
   ],
 };
@@ -78,8 +78,8 @@ export default component$(() => {
         name: "Homes for Sale in Stonebridge, Summerlin, Las Vegas NV",
         description:
           "Discover luxury homes for sale in Stonebridge, Summerlin, Las Vegas NV. Gated community with resort amenities, mountain views, and active adult living.",
-        url: "https://heritagestonebridge.com/homes-for-sale-stonebridge-summerlin",
-        image: "https://heritagestonebridge.com/images/stonebridge-homes-hero.webp",
+        url: "https://www.heritageatstonebridgehomes.com/homes-for-sale-stonebridge-summerlin",
+        image: "https://www.heritageatstonebridgehomes.com/images/stonebridge-homes-hero.webp",
         mainEntity: {
           "@type": "ItemList",
           itemListElement: [
@@ -89,7 +89,7 @@ export default component$(() => {
               item: {
                 "@type": "ResidentialComplex",
                 name: "Stonebridge Community",
-                url: "https://heritagestonebridge.com/homes-for-sale-stonebridge-summerlin",
+                url: "https://www.heritageatstonebridgehomes.com/homes-for-sale-stonebridge-summerlin",
               },
             },
           ],
@@ -105,13 +105,13 @@ export default component$(() => {
             "@type": "ListItem",
             position: 1,
             name: "Home",
-            item: "https://heritagestonebridge.com",
+            item: "https://www.heritageatstonebridgehomes.com",
           },
           {
             "@type": "ListItem",
             position: 2,
             name: "Homes for Sale in Stonebridge",
-            item: "https://heritagestonebridge.com/homes-for-sale-stonebridge-summerlin",
+            item: "https://www.heritageatstonebridgehomes.com/homes-for-sale-stonebridge-summerlin",
           },
         ],
       };
@@ -123,7 +123,7 @@ export default component$(() => {
         name: "Dr. Jan Duffy - Stonebridge Real Estate Specialist",
         description:
           "Las Vegas Real Estate Expert specializing in Stonebridge, Summerlin homes for sale. Licensed Nevada Real Estate Professional.",
-        url: "https://heritagestonebridge.com/homes-for-sale-stonebridge-summerlin",
+        url: "https://www.heritageatstonebridgehomes.com/homes-for-sale-stonebridge-summerlin",
         telephone: "702-789-6561",
         email: "DrDuffySells@HeritageStonebridge.com",
         address: {
@@ -135,8 +135,8 @@ export default component$(() => {
         },
         geo: {
           "@type": "GeoCoordinates",
-          latitude: "36.1699",
-          longitude: "-115.1398",
+          latitude: "36.1716",
+          longitude: "-115.3384",
         },
         areaServed: [
           {

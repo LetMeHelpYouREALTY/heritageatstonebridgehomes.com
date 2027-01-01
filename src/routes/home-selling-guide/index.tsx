@@ -28,7 +28,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/home-selling-guide",
+      content: "https://www.heritageatstonebridgehomes.com/home-selling-guide",
     },
     {
       name: "twitter:card",
@@ -208,7 +208,7 @@ Format as JSON with sections: pre_listing_prep, pricing_strategies, home_staging
           "description": "Professional home selling services in Las Vegas, Henderson, and Summerlin. Expert guidance through every step of the selling process with proven results and market expertise.",
           "provider": {
             "@type": "RealEstateAgent",
-            "@id": "https://heritagestonebridge.com/#organization",
+            "@id": "https://www.heritageatstonebridgehomes.com/#organization",
             "name": "Dr. Jan Duffy",
             "telephone": "702-789-6561",
             "email": "DrDuffySells@HeritageStonebridge.com"
@@ -344,13 +344,13 @@ Format as JSON with sections: pre_listing_prep, pricing_strategies, home_staging
               "@type": "ListItem",
               "position": 1,
               "name": "Home",
-              "item": "https://heritagestonebridge.com"
+              "item": "https://www.heritageatstonebridgehomes.com"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Home Selling Guide",
-              "item": "https://heritagestonebridge.com/home-selling-guide"
+              "item": "https://www.heritageatstonebridgehomes.com/home-selling-guide"
             }
           ]
         })}

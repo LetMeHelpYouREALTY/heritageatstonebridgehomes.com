@@ -1,6 +1,8 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
-import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
+import { AmenityGrid } from "~/components/community/AmenityGrid";
+import { ContactStrip } from "~/components/community/ContactStrip";
+import { SitePhoto } from "~/components/media/SitePhoto";
 import { RealScoutHeroWidget } from "~/components/real-estate/RealScoutHeroWidget";
 import { business } from "~/config/business";
 import {
@@ -9,6 +11,8 @@ import {
   community,
   faqJsonLd,
 } from "~/config/community";
+import { gallery, media } from "~/config/media";
+import { SITE_ORIGIN } from "~/config/schema";
 
 const homeFaqs = [
   {
@@ -27,141 +31,192 @@ const homeFaqs = [
   },
   {
     question: "How do I start with Dr. Jan Duffy?",
-    answer: `Call or text ${business.telephoneDisplay}. Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas, works with buyers and sellers inside Heritage at Stonebridge. Office hours: ${business.hoursDisplay}.`,
+    answer: `Call or text ${business.telephoneDisplay}. Dr. Jan Duffy, licensed since 2008, works with buyers and sellers inside Heritage at Stonebridge. Office hours: ${business.hoursDisplay}.`,
   },
 ] as const;
 
 const homeFaqScript = faqJsonLd(homeFaqs);
-const homeBreadcrumbScript = breadcrumbJsonLd([
-  { name: "Home", item: "https://heritagestonebridge.com/" },
-]);
+const homeBreadcrumbScript = breadcrumbJsonLd([{ name: "Home", item: `${SITE_ORIGIN}/` }]);
 
 export default component$(() => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={homeFaqScript} />
       <script type="application/ld+json" dangerouslySetInnerHTML={homeBreadcrumbScript} />
-      {/* Hero Section */}
-      <section class="relative bg-hsb-cream py-16 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 py-8 relative z-10">
-          <div class="text-center mb-8">
-            <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent mb-4">
-              Summerlin West · 89138
-            </p>
-            <h1 class="text-4xl md:text-6xl font-display text-hsb-dark mb-4">
-              Heritage at Stonebridge
-            </h1>
-            <p class="text-xl md:text-2xl text-hsb-text max-w-3xl mx-auto mb-8 font-medium">
-              421 guard-gated 55+ homes in Summerlin West
-            </p>
-            <p class="text-lg text-hsb-text max-w-4xl mx-auto mb-8">
-              Lennar built the houses. A staffed gate checks visitors. The clubhouse has pools, a fitness center, pickleball, and bocce. Dr. Jan Duffy helps buyers and sellers inside this community. Call (702) 789-6561.
-            </p>
-            <div class="text-center mb-8">
-              <p class="text-base text-gray-500 max-w-3xl mx-auto">
-                <strong>Popular Searches:</strong> Heritage at Stonebridge reviews • Homes for sale in Heritage at Stonebridge • 
-                New Construction 55+ communities in Summerlin, NV • Stonebridge Summerlin • Stonebridge Las Vegas • 
-                Heritage Las Vegas NV • Heritage 55+ community • Lennar Summerlin
-              </p>
-            </div>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href="/buy-heritage-at-stonebridge"
-                class="bg-hsb-primary text-white px-8 py-4 rounded-full font-semibold hover:bg-hsb-primary-dark transition-colors inline-block text-center text-lg"
-              >
-                Buy in Heritage
-              </a>
-              <a
-                href="/sell-heritage-at-stonebridge"
-                class="border-2 border-hsb-primary text-hsb-primary px-8 py-4 rounded-full font-semibold hover:bg-hsb-primary hover:text-white transition-colors inline-block text-center text-lg"
-              >
-                Sell in Heritage
-              </a>
-              <a
-                href="/new-listing-heritage-at-stonebridge"
-                class="bg-hsb-accent text-white px-8 py-4 rounded-full font-semibold hover:bg-hsb-accent-dark transition-colors inline-block text-center text-lg"
-              >
-                New listing
-              </a>
-            </div>
+
+      <section class="relative min-h-[78vh] overflow-hidden bg-hsb-dark text-white">
+        <SitePhoto
+          src={media.clubhouseExterior.src}
+          alt={media.clubhouseExterior.alt}
+          width={media.clubhouseExterior.width}
+          height={media.clubhouseExterior.height}
+          priority
+          class="absolute inset-0 h-full w-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-hsb-dark/85 via-hsb-dark/50 to-transparent" />
+        <div class="lux-wrap relative py-24 sm:py-32">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-hsb-accent-light">
+            Summerlin West · 89138
+          </p>
+          <h1 class="mt-4 max-w-3xl font-display text-5xl leading-tight text-white sm:text-7xl">
+            Heritage at Stonebridge homes
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg text-hsb-sand">
+            Heritage at Stonebridge is a guard-gated 55+ Lennar community with {community.homes}{" "}
+            single-story homes in Summerlin West. Call {business.telephoneDisplay} to tour with Dr.
+            Jan Duffy.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href={business.telephoneHref} class="lux-btn">
+              Call {business.telephoneDisplay}
+            </a>
+            <a href="/buy-heritage-at-stonebridge" class="lux-btn-ghost">
+              Buy in Heritage
+            </a>
+            <a href="/sell-heritage-at-stonebridge" class="lux-btn-ghost">
+              Sell in Heritage
+            </a>
           </div>
         </div>
       </section>
 
-      {/* Community Amenities Section */}
-      <section class="bg-gray-50 py-16">
-        <div class="max-w-7xl mx-auto px-4">
-          <div class="text-center mb-12">
-            <h2 class="text-3xl font-bold text-gray-900 mb-4">Luxury Amenities & Lifestyle</h2>
-            <p class="text-lg text-gray-600 mb-8">Experience the finest in 55+ active adult living with resort-style amenities</p>
-            <div class="flex flex-wrap justify-center gap-4 mb-8">
-              <a href="/55-plus-communities/" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors">
-                Explore 55+ Communities
-              </a>
-              <a href="/summerlin-homes/" class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition-colors">
-                Summerlin Homes
-              </a>
-              <a href="/real-estate/" class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition-colors">
-                Real Estate Tools
-              </a>
-            </div>
+      <section class="border-b border-hsb-border bg-hsb-cream py-10">
+        <div class="lux-wrap grid gap-6 sm:grid-cols-3">
+          <div>
+            <p class="font-display text-4xl text-hsb-primary">{community.homes}</p>
+            <p class="mt-1 text-sm uppercase tracking-wide text-hsb-muted">Single-story homes</p>
           </div>
-          <div class="grid md:grid-cols-3 gap-8">
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-              <h3 class="text-xl font-bold mb-2">8,000 Sq Ft Clubhouse</h3>
-              <p class="text-gray-600">State-of-the-art facility with fitness center, multi-purpose rooms, and social spaces</p>
-            </div>
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-              <h3 class="text-xl font-bold mb-2">Resort-Style Pool & Spa</h3>
-              <p class="text-gray-600">Outdoor pool, heated lap pool, and spa for relaxation and water aerobics</p>
-            </div>
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-              <h3 class="text-xl font-bold mb-2">Pickleball & Bocce Courts</h3>
-              <p class="text-gray-600">Multiple courts for friendly games and organized tournaments</p>
-            </div>
+          <div>
+            <p class="font-display text-4xl text-hsb-primary">{community.amenityCountLabel}</p>
+            <p class="mt-1 text-sm uppercase tracking-wide text-hsb-muted">Clubhouse amenities</p>
+          </div>
+          <div>
+            <p class="font-display text-4xl text-hsb-primary">55+</p>
+            <p class="mt-1 text-sm uppercase tracking-wide text-hsb-muted">Age-qualified community</p>
           </div>
         </div>
       </section>
 
-      {/* Why Choose Heritage Section */}
-      <section class="py-16 bg-white">
-        <div class="max-w-7xl mx-auto px-4">
-          <div class="text-center mb-12">
-            <h2 class="text-3xl font-bold text-gray-900 mb-4">Why Choose Heritage at Stonebridge?</h2>
-            <p class="text-lg text-gray-600 mb-8">Discover what makes our community the premier choice for 55+ living in Las Vegas</p>
+      <section class="bg-white py-16">
+        <div class="lux-wrap">
+          <p class="lux-kicker">Clubhouse and courts</p>
+          <h2 class="mt-3 font-display text-4xl text-hsb-dark">
+            Heritage at Stonebridge amenities in Summerlin West
+          </h2>
+          <p class="mt-4 max-w-3xl text-lg text-hsb-text">
+            The clubhouse at {community.clubhouseDisplay} holds the pools, fitness rooms, pickleball,
+            and bocce. Visitors check in at the staffed gate.
+          </p>
+          <div class="mt-10">
+            <AmenityGrid />
           </div>
-          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div class="text-center">
-              <h3 class="text-xl font-bold text-gray-900 mb-3">Three Home Collections</h3>
-              <p class="text-gray-600">Cromwell (1,232-1,422 sq ft), Stirling (1,747-2,236 sq ft), and Evander (2,515-2,873 sq ft)</p>
-            </div>
-            <div class="text-center">
-              <h3 class="text-xl font-bold text-gray-900 mb-3">Lennar Everything's Included</h3>
-              <p class="text-gray-600">Popular features and upgrades included at no extra cost</p>
-            </div>
-            <div class="text-center">
-              <h3 class="text-xl font-bold text-gray-900 mb-3">Red Rock Canyon Views</h3>
-              <p class="text-gray-600">Stunning mountain backdrop with easy access to outdoor recreation</p>
-            </div>
-            <div class="text-center">
-              <h3 class="text-xl font-bold text-gray-900 mb-3">Today's prices</h3>
-              <p class="text-gray-600">List prices change with the MLS. Call (702) 789-6561 for the homes on the market now.</p>
-            </div>
-          </div>
+          <p class="mt-8">
+            <a href="/amenities" class="font-semibold text-hsb-primary underline-offset-4 hover:underline">
+              See Heritage at Stonebridge amenities
+            </a>
+          </p>
         </div>
       </section>
 
       <section class="bg-hsb-sand py-16">
-        <div class="max-w-5xl mx-auto px-4">
-          <h2 class="text-3xl font-display text-hsb-dark text-center mb-4">
-            Heritage at Stonebridge questions
-          </h2>
-          <p class="text-center text-hsb-text mb-10 max-w-2xl mx-auto">
-            Straight answers about buying, selling, and living in this Summerlin West 55+ community.
+        <div class="lux-wrap">
+          <p class="lux-kicker">On the grounds</p>
+          <h2 class="mt-3 font-display text-4xl text-hsb-dark">Photos from Heritage at Stonebridge</h2>
+          <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {gallery.map((photo) => (
+              <SitePhoto
+                key={photo.src}
+                src={photo.src}
+                alt={photo.alt}
+                width={photo.width}
+                height={photo.height}
+                class="h-48 w-full object-cover"
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-hsb-cream py-16">
+        <div class="lux-wrap grid items-center gap-10 lg:grid-cols-2">
+          <SitePhoto
+            src={media.agent.src}
+            alt={media.agent.alt}
+            width={media.agent.width}
+            height={media.agent.height}
+            class="mx-auto h-80 w-80 object-cover"
+          />
+          <div>
+            <p class="lux-kicker">{business.name}</p>
+            <h2 class="mt-3 font-display text-4xl text-hsb-dark">Work with Dr. Jan Duffy</h2>
+            <p class="mt-4 text-lg text-hsb-text">
+              Dr. Jan Duffy, REALTOR® with {business.broker}, license {business.license}, helps
+              buyers and sellers inside Heritage at Stonebridge. Office: {business.addressDisplay}.{" "}
+              {business.hoursDisplay}.
+            </p>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a href={business.telephoneHref} class="lux-btn">
+                Call {business.telephoneDisplay}
+              </a>
+              <a href="/about" class="lux-btn-outline">
+                About Dr. Jan Duffy
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-white py-16">
+        <div class="lux-wrap grid gap-8 lg:grid-cols-3">
+          <article class="border border-hsb-border p-6">
+            <h2 class="font-display text-2xl text-hsb-dark">Cromwell collection</h2>
+            <p class="mt-3 text-hsb-text">Published plans list Cromwell homes at 1,232–1,422 sq ft.</p>
+          </article>
+          <article class="border border-hsb-border p-6">
+            <h2 class="font-display text-2xl text-hsb-dark">Stirling collection</h2>
+            <p class="mt-3 text-hsb-text">Published plans list Stirling homes at 1,747–2,236 sq ft.</p>
+          </article>
+          <article class="border border-hsb-border p-6">
+            <h2 class="font-display text-2xl text-hsb-dark">Evander collection</h2>
+            <p class="mt-3 text-hsb-text">Published plans list Evander homes at 2,515–2,873 sq ft.</p>
+          </article>
+        </div>
+        <p class="lux-wrap mt-6 text-sm text-hsb-muted">
+          List prices change with the MLS. Call {business.telephoneDisplay} for homes on the market
+          now. The home photo on this site is a Lennar elevation rendering, not a listing photo.
+        </p>
+      </section>
+
+      <section class="relative overflow-hidden bg-hsb-dark py-20 text-white">
+        <SitePhoto
+          src={media.redRock.src}
+          alt={media.redRock.alt}
+          width={media.redRock.width}
+          height={media.redRock.height}
+          class="absolute inset-0 h-full w-full object-cover opacity-40"
+        />
+        <div class="lux-wrap relative">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-hsb-accent-light">
+            Nearby
           </p>
-          <div class="space-y-6">
+          <h2 class="mt-3 font-display text-4xl text-white">Red Rock Canyon from Summerlin West</h2>
+          <p class="mt-4 max-w-2xl text-lg text-hsb-sand">
+            Heritage at Stonebridge sits in 89138, west of the Strip, with Red Rock Canyon as the
+            mountain backdrop. Photo: Frank Schulenburg, CC BY-SA 4.0, Wikimedia Commons.
+          </p>
+        </div>
+      </section>
+
+      <section class="bg-hsb-cream py-16">
+        <div class="lux-wrap max-w-4xl">
+          <h2 class="font-display text-4xl text-hsb-dark">Heritage at Stonebridge questions</h2>
+          <p class="mt-4 text-hsb-text">
+            Direct answers about buying, selling, and the clubhouse in this Summerlin West 55+
+            community.
+          </p>
+          <div class="mt-10 space-y-6">
             {homeFaqs.map((item) => (
-              <article key={item.question} class="rounded-2xl bg-white p-6 shadow-sm">
+              <article key={item.question} class="border border-hsb-border bg-white p-6">
                 <h3 class="font-display text-2xl text-hsb-dark">{item.question}</h3>
                 <p class="mt-2 text-hsb-text">{item.answer}</p>
               </article>
@@ -170,179 +225,60 @@ export default component$(() => {
         </div>
       </section>
 
-      {/* Call to Action */}
-      <section class="bg-hsb-dark py-16">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-          <h2 class="text-3xl font-display text-white mb-4">Tour Heritage at Stonebridge</h2>
-          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
-            421 homes. Staffed gate. Clubhouse at 930 Silverfir Court. Call (702) 789-6561.
-          </p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="/buy-heritage-at-stonebridge"
-              class="bg-hsb-accent text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-hsb-accent-dark transition-colors inline-block text-center"
-            >
-              Buy a home
-            </a>
-            <a
-              href="tel:+17027896561"
-              class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-hsb-dark transition-colors inline-block text-center"
-            >
-              Call (702) 789-6561
-            </a>
-          </div>
-        </div>
-      </section>
+      <ContactStrip />
 
-      {/* RealScout Hero Widget */}
-              <RealScoutHeroWidget
-                agentEncodedId="QWdlbnQtMjI1MDUw"
-                title="Exclusive Heritage at Stonebridge Listings"
-                subtitle="Schedule Your Private Tour Today"
-                priceMin="600000"
-                priceMax="900000"
-              />
-
-              {/* RealScout Sticky Widget */}
-              <RealScoutStickyWidget
-                agentEncodedId="QWdlbnQtMjI1MDUw"
-                title="Featured Listings"
-                subtitle="Call (702) 789-6561"
-                priceMin="600000"
-                priceMax="900000"
-              />
+      <RealScoutHeroWidget
+        agentEncodedId="QWdlbnQtMjI1MDUw"
+        title="Heritage at Stonebridge listings"
+        subtitle="Live MLS homes from RealScout. Prices change."
+        priceMin="600000"
+        priceMax="900000"
+      />
     </>
   );
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge | 55+ Summerlin, NV",
+  title: "Heritage at Stonebridge Realtor | 55+ Summerlin West Homes",
   meta: [
     {
       name: "description",
       content:
         "421 guard-gated Lennar homes in Summerlin West (89138). Clubhouse pools, fitness, and pickleball. Dr. Jan Duffy, REALTOR® since 2008. Call (702) 789-6561.",
     },
-    // Enhanced Meta Tags for AI & Search Engine Understanding
     {
       name: "robots",
       content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
     },
     {
-      name: "googlebot",
-      content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-    },
-    {
-      name: "bingbot",
-      content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-    },
-    // Canonical URL
-    {
-      name: "canonical",
-      content: "https://heritagestonebridge.com/",
-    },
-    // AI-Friendly Content Tags
-    {
-      name: "content-type",
-      content: "real-estate-community",
-    },
-    {
-      name: "audience",
-      content: "adults-55-plus",
-    },
-    {
-      name: "location",
-      content: "Las Vegas, Nevada, USA",
-    },
-    {
-      name: "community-type",
-      content: "active-adult-gated-community",
-    },
-    // Open Graph for social sharing
-    {
       property: "og:title",
-      content: "Heritage at Stonebridge | 55+ Summerlin, NV",
+      content: "Heritage at Stonebridge Realtor | 55+ Summerlin West Homes",
     },
     {
       property: "og:description",
       content:
         "421 guard-gated Lennar homes in Summerlin West (89138). Clubhouse pools, fitness, and pickleball. Dr. Jan Duffy. Call (702) 789-6561.",
     },
-    {
-      property: "og:image",
-      content: DEFAULT_OG_IMAGE,
-    },
-    {
-      property: "og:image:width",
-      content: "1200",
-    },
-    {
-      property: "og:image:height",
-      content: "630",
-    },
-    {
-      property: "og:type",
-      content: "website",
-    },
-    {
-      property: "og:url",
-      content: "https://heritagestonebridge.com",
-    },
-    {
-      property: "og:site_name",
-      content: "Heritage at Stonebridge",
-    },
-    {
-      property: "og:locale",
-      content: "en_US",
-    },
-    // Local SEO
-    {
-      name: "geo.region",
-      content: "US-NV",
-    },
-    {
-      name: "geo.placename",
-      content: "Las Vegas, Nevada",
-    },
-    {
-      name: "geo.position",
-      content: "36.1699;-115.1398",
-    },
-    {
-      name: "twitter:card",
-      content: "summary_large_image",
-    },
-    {
-      name: "twitter:site",
-      content: "@heritage_stonebridge",
-    },
-    {
-      name: "twitter:image",
-      content: DEFAULT_OG_IMAGE,
-    },
-    {
-      name: "twitter:title",
-      content: "Heritage at Stonebridge | 55+ Summerlin, NV",
-    },
+    { property: "og:image", content: DEFAULT_OG_IMAGE },
+    { property: "og:image:width", content: "1200" },
+    { property: "og:image:height", content: "630" },
+    { property: "og:type", content: "website" },
+    { property: "og:url", content: `${SITE_ORIGIN}/` },
+    { property: "og:site_name", content: business.name },
+    { property: "og:locale", content: "en_US" },
+    { name: "geo.region", content: "US-NV" },
+    { name: "geo.placename", content: "Las Vegas, Nevada" },
+    { name: "geo.position", content: `${business.geo.latitude};${business.geo.longitude}` },
+    { name: "ICBM", content: `${business.geo.latitude}, ${business.geo.longitude}` },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:image", content: DEFAULT_OG_IMAGE },
+    { name: "twitter:title", content: "Heritage at Stonebridge Realtor | 55+ Summerlin West Homes" },
     {
       name: "twitter:description",
       content:
         "421 guard-gated Lennar homes in Summerlin West (89138). Clubhouse pools, fitness, and pickleball. Dr. Jan Duffy. Call (702) 789-6561.",
     },
-    {
-      name: "author",
-      content: "Dr. Jan Duffy",
-    },
-    {
-      name: "viewport",
-      content: "width=device-width, initial-scale=1.0",
-    },
+    { name: "author", content: "Dr. Jan Duffy" },
   ],
-  links: [
-    {
-      rel: "canonical",
-      href: "https://heritagestonebridge.com",
-    },
-  ],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/` }],
 };

@@ -28,7 +28,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/testimonials",
+      content: "https://www.heritageatstonebridgehomes.com/testimonials",
     },
     {
       name: "twitter:card",
@@ -206,7 +206,7 @@ Format as JSON with sections: first_time_buyers, luxury_homes, 55_plus_communiti
           "@type": "WebPage",
           "name": "Client Testimonials | Dr. Jan Duffy Real Estate Reviews",
           "description": "Read authentic client testimonials and reviews for Dr. Jan Duffy, Las Vegas real estate expert.",
-          "url": "https://heritagestonebridge.com/testimonials",
+          "url": "https://www.heritageatstonebridgehomes.com/testimonials",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

@@ -7,19 +7,19 @@ export const onGet: RequestHandler = async (requestEvent) => {
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <!-- Main pages sitemap - All website pages -->
     <sitemap>
-        <loc>https://heritagestonebridge.com/sitemap-pages.xml</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/sitemap-pages.xml</loc>
         <lastmod>${currentDate}</lastmod>
     </sitemap>
     
     <!-- Property listings sitemap - Real estate focused pages -->
     <sitemap>
-        <loc>https://heritagestonebridge.com/sitemap-properties.xml</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/sitemap-properties.xml</loc>
         <lastmod>${currentDate}</lastmod>
     </sitemap>
     
     <!-- Images sitemap - All images for better SEO -->
     <sitemap>
-        <loc>https://heritagestonebridge.com/sitemap-images.xml</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/sitemap-images.xml</loc>
         <lastmod>${currentDate}</lastmod>
     </sitemap>
     

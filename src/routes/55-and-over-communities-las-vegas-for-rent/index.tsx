@@ -16,7 +16,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/55-and-over-communities-las-vegas-for-rent",
+      content: "https://www.heritageatstonebridgehomes.com/55-and-over-communities-las-vegas-for-rent",
     },
     {
       name: "content-type",
@@ -44,7 +44,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/55-and-over-communities-las-vegas-for-rent",
+      content: "https://www.heritageatstonebridgehomes.com/55-and-over-communities-las-vegas-for-rent",
     },
     {
       name: "twitter:card",
@@ -71,7 +71,7 @@ export default component$(() => {
       serviceSchema.textContent = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://heritagestonebridge.com/55-and-over-communities-las-vegas-for-rent#service",
+        "@id": "https://www.heritageatstonebridgehomes.com/55-and-over-communities-las-vegas-for-rent#service",
         "name": "55+ Communities in Las Vegas for Rent",
         "description": "Expert real estate services specializing in 55+ communities for rent in Las Vegas, providing rental listings and guidance for active adult renters.",
         "provider": {
@@ -137,19 +137,19 @@ export default component$(() => {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://heritagestonebridge.com"
+            "item": "https://www.heritageatstonebridgehomes.com"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "55+ Communities",
-            "item": "https://heritagestonebridge.com/55-plus-communities"
+            "item": "https://www.heritageatstonebridgehomes.com/55-plus-communities"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Communities for Rent",
-            "item": "https://heritagestonebridge.com/55-and-over-communities-las-vegas-for-rent"
+            "item": "https://www.heritageatstonebridgehomes.com/55-and-over-communities-las-vegas-for-rent"
           }
         ]
       });

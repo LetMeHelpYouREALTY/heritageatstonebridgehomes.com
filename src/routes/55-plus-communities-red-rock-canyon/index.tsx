@@ -13,8 +13,8 @@ export default component$(() => {
         name: "Heritage at Stonebridge",
         description:
           "Premier 55+ active adult community in Summerlin West, Las Vegas, featuring luxury homes and resort-style amenities near Red Rock Canyon.",
-        url: "https://heritagestonebridge.com/55-plus-communities-red-rock-canyon",
-        image: "https://heritagestonebridge.com/images/heritage-stonebridge-hero.webp",
+        url: "https://www.heritageatstonebridgehomes.com/55-plus-communities-red-rock-canyon",
+        image: "https://www.heritageatstonebridgehomes.com/images/heritage-stonebridge-hero.webp",
         address: {
           "@type": "PostalAddress",
           streetAddress: "Crossbridge Dr",
@@ -25,7 +25,7 @@ export default component$(() => {
         },
         geo: {
           "@type": "GeoCoordinates",
-          latitude: "36.1699",
+          latitude: "36.1716",
           longitude: "-115.3338",
         },
         amenityFeature: [
@@ -313,7 +313,7 @@ export default component$(() => {
               </h3>
               <div class="relative h-96 rounded-lg overflow-hidden">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3213.1234567890!2d-115.3338!3d36.1699!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c1234567890%3A0x1234567890abcdef!2sHeritage%20at%20Stonebridge%2C%20Las%20Vegas%2C%20NV!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3213.1234567890!2d-115.3338!3d36.1716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c1234567890%3A0x1234567890abcdef!2sHeritage%20at%20Stonebridge%2C%20Las%20Vegas%2C%20NV!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -1151,11 +1151,11 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/55-plus-communities-red-rock-canyon",
+      content: "https://www.heritageatstonebridgehomes.com/55-plus-communities-red-rock-canyon",
     },
     {
       property: "og:image",
-      content: "https://heritagestonebridge.com/images/heritage-stonebridge-hero.webp",
+      content: "https://www.heritageatstonebridgehomes.com/images/heritage-stonebridge-hero.webp",
     },
     {
       name: "twitter:card",
@@ -1186,7 +1186,7 @@ export const head: DocumentHead = {
   links: [
     {
       rel: "canonical",
-      href: "https://heritagestonebridge.com/55-plus-communities-red-rock-canyon",
+      href: "https://www.heritageatstonebridgehomes.com/55-plus-communities-red-rock-canyon",
     },
   ],
 };

@@ -7,7 +7,7 @@ export default async function handler(request: Request) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Heritage at Stonebridge - Las Vegas 55+ Communities</title>
   <meta name="description" content="Discover luxury 55+ active adult communities near Red Rock Canyon in Summerlin, Las Vegas. Heritage at Stonebridge offers gated living, resort amenities & stunning mountain views.">
-  <link rel="canonical" href="https://heritagestonebridge.com">
+  <link rel="canonical" href="https://www.heritageatstonebridgehomes.com">
   <script type="module" src="/build/qwikloader.js"></script>
 </head>
 <body>

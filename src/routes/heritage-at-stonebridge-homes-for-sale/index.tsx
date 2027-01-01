@@ -16,7 +16,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/heritage-at-stonebridge-homes-for-sale",
+      content: "https://www.heritageatstonebridgehomes.com/heritage-at-stonebridge-homes-for-sale",
     },
     {
       name: "content-type",
@@ -44,7 +44,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/heritage-at-stonebridge-homes-for-sale",
+      content: "https://www.heritageatstonebridgehomes.com/heritage-at-stonebridge-homes-for-sale",
     },
     {
       name: "twitter:card",
@@ -71,7 +71,7 @@ export default component$(() => {
       residentialComplexSchema.textContent = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "ResidentialComplex",
-        "@id": "https://heritagestonebridge.com/heritage-at-stonebridge-homes-for-sale#residential-complex",
+        "@id": "https://www.heritageatstonebridgehomes.com/heritage-at-stonebridge-homes-for-sale#residential-complex",
         "name": "Heritage at Stonebridge",
         "description": "Lennar's premier 55+ active adult community in Summerlin West with Everything's Included® features and Red Rock Canyon views.",
         "address": {
@@ -84,8 +84,8 @@ export default component$(() => {
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": "36.1699",
-          "longitude": "-115.1398"
+          "latitude": "36.1716",
+          "longitude": "-115.3384"
         },
         "amenityFeature": [
           {
@@ -109,14 +109,14 @@ export default component$(() => {
             "value": "Secure gated entrance with RV parking"
           }
         ],
-        "numberOfUnits": "500+",
+        "numberOfUnits": "421",
         "priceRange": "$464,990-$1,200,000",
         "developer": {
           "@type": "Organization",
           "name": "Lennar Corporation"
         },
         "ageRestriction": "55+",
-        "url": "https://heritagestonebridge.com/heritage-at-stonebridge-homes-for-sale"
+        "url": "https://www.heritageatstonebridgehomes.com/heritage-at-stonebridge-homes-for-sale"
       });
 
       // Real Estate Agent Schema
@@ -125,7 +125,7 @@ export default component$(() => {
       agentSchema.textContent = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "RealEstateAgent",
-        "@id": "https://heritagestonebridge.com/heritage-at-stonebridge-homes-for-sale#agent",
+        "@id": "https://www.heritageatstonebridgehomes.com/heritage-at-stonebridge-homes-for-sale#agent",
         "name": "Dr. Jan Duffy",
         "description": "Las Vegas Real Estate Expert specializing in Heritage at Stonebridge and 55+ communities",
         "telephone": "+1-702-789-6561",
@@ -207,19 +207,19 @@ export default component$(() => {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://heritagestonebridge.com"
+            "item": "https://www.heritageatstonebridgehomes.com"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "55+ Communities",
-            "item": "https://heritagestonebridge.com/55-plus-communities"
+            "item": "https://www.heritageatstonebridgehomes.com/55-plus-communities"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Heritage at Stonebridge",
-            "item": "https://heritagestonebridge.com/heritage-at-stonebridge-homes-for-sale"
+            "item": "https://www.heritageatstonebridgehomes.com/heritage-at-stonebridge-homes-for-sale"
           }
         ]
       });

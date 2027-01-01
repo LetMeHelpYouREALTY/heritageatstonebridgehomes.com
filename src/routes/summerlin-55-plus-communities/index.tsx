@@ -16,7 +16,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/summerlin-55-plus-communities",
+      content: "https://www.heritageatstonebridgehomes.com/summerlin-55-plus-communities",
     },
     {
       name: "content-type",
@@ -44,7 +44,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/summerlin-55-plus-communities",
+      content: "https://www.heritageatstonebridgehomes.com/summerlin-55-plus-communities",
     },
     {
       name: "twitter:card",
@@ -71,7 +71,7 @@ export default component$(() => {
       serviceSchema.textContent = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://heritagestonebridge.com/summerlin-55-plus-communities#service",
+        "@id": "https://www.heritageatstonebridgehomes.com/summerlin-55-plus-communities#service",
         "name": "Summerlin 55+ Communities",
         "description": "Expert real estate services specializing in 55+ communities in Summerlin Las Vegas, providing comprehensive guidance for active adult living in premier master-planned communities.",
         "provider": {
@@ -137,19 +137,19 @@ export default component$(() => {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://heritagestonebridge.com"
+            "item": "https://www.heritageatstonebridgehomes.com"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "55+ Communities",
-            "item": "https://heritagestonebridge.com/55-plus-communities"
+            "item": "https://www.heritageatstonebridgehomes.com/55-plus-communities"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Summerlin Communities",
-            "item": "https://heritagestonebridge.com/summerlin-55-plus-communities"
+            "item": "https://www.heritageatstonebridgehomes.com/summerlin-55-plus-communities"
           }
         ]
       });

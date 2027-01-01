@@ -57,31 +57,43 @@ export function breadcrumbJsonLd(
 
 /** Default social preview image (1200×630 hero). */
 export const DEFAULT_OG_IMAGE =
-  "https://heritagestonebridge.com/images/heritage-stonebridge-hero.webp";
+  "https://www.heritageatstonebridgehomes.com/images/og-heritage-stonebridge.jpg";
 
 export const communityAmenities = [
   {
     title: "Heated pools",
     detail: "Pools, a hot tub, and shaded cabanas sit at the clubhouse.",
+    image: "/images/pool-cabanas.webp",
+    alt: "Resort pool and cabanas at the Heritage at Stonebridge clubhouse",
   },
   {
     title: "Fitness center",
     detail: "Equipment, group classes, and a fitness studio are on site.",
+    image: "/images/fitness-center.webp",
+    alt: "Fitness center inside the Heritage at Stonebridge clubhouse",
   },
   {
     title: "Grand clubhouse",
     detail: "Lounge, kitchen, and meeting rooms look toward the Strip and Red Rock.",
+    image: "/images/clubhouse-lounge-fireplace.webp",
+    alt: "Clubhouse lounge with a fireplace at Heritage at Stonebridge",
   },
   {
     title: "Pickleball and bocce",
     detail: "Courts are inside the community, next to the clubhouse.",
+    image: "/images/pickleball.webp",
+    alt: "Pickleball courts at Heritage at Stonebridge",
   },
   {
-    title: "Walking paths",
-    detail: "Paths run through desert landscaping with mountain views.",
+    title: "Fire pit lawn",
+    detail: "A fire pit and lawn sit at the clubhouse with mountain views.",
+    image: "/images/fire-pit.webp",
+    alt: "Fire pit and lawn with mountain views at Heritage at Stonebridge",
   },
   {
     title: "Staffed gate",
     detail: "A gatehouse checks visitors. Access is not a shared code.",
+    image: "/images/staffed-gate.webp",
+    alt: "Staffed gatehouse at Heritage at Stonebridge",
   },
 ] as const;

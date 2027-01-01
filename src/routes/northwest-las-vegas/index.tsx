@@ -16,7 +16,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/northwest-las-vegas",
+      content: "https://www.heritageatstonebridgehomes.com/northwest-las-vegas",
     },
     {
       name: "content-type",
@@ -44,7 +44,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/northwest-las-vegas",
+      content: "https://www.heritageatstonebridgehomes.com/northwest-las-vegas",
     },
     {
       name: "twitter:card",

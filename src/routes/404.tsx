@@ -10,25 +10,22 @@ export const head: DocumentHead = {
       name: "description",
       content: `That page was not found. Contact ${business.name} at ${business.telephoneDisplay}. ${business.addressDisplay}.`,
     },
-    {
-      name: "robots",
-      content: "noindex, follow",
-    },
+    { name: "robots", content: "noindex, follow" },
   ],
 };
 
 export default component$(() => {
   return (
-    <section class="max-w-3xl mx-auto px-4 py-16 text-center">
-      <h1 class="text-4xl font-bold text-gray-900 mb-4">Page not found</h1>
-      <p class="text-gray-600 mb-8">
-        That URL is not on heritagestonebridge.com. Call or visit us using the details below.
+    <section class="lux-wrap py-16">
+      <h1 class="font-display text-4xl text-hsb-dark">Page not found</h1>
+      <p class="mt-4 text-hsb-text">
+        That URL is not on this site. Call {business.telephoneDisplay} or use the details below.
       </p>
-      <div class="text-left">
+      <div class="mt-8 max-w-xl">
         <NapBlock />
       </div>
       <p class="mt-8">
-        <a href="/" class="text-blue-700 font-semibold hover:underline">
+        <a href="/" class="lux-btn">
           Return home
         </a>
       </p>

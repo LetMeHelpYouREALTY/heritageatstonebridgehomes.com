@@ -1,140 +1,128 @@
-/**
- * Tailwind CSS imports
- * View the full documentation at https://tailwindcss.com
- */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
-    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    background-color: #f8f5f0;
-    color: #3d4a45;
+    font-family: "Source Sans 3", "Segoe UI", sans-serif;
+    background-color: #f6f1e8;
+    color: #2c3531;
   }
 
   h1,
   h2,
   h3,
   h4 {
-    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    letter-spacing: -0.02em;
+  }
+
+  .text-white h1,
+  .text-white h2,
+  .text-white h3,
+  .text-white h4,
+  h1.text-white,
+  h2.text-white,
+  h3.text-white,
+  h4.text-white {
+    color: #ffffff;
   }
 
   :root {
-    --qwik-dark-blue: #006ce9;
-    --qwik-light-blue: #18b6f6;
-    --qwik-light-purple: #ac7ff4;
-    --qwik-dark-purple: #713fc2;
-    --qwik-dirty-black: #1d2033;
-    --qwik-dark-background: #151934;
-    --qwik-dark-text: #ffffff;
-
-    /* RealScout Widget Customization */
-    --rs-listing-divider-color: rgb(101, 141, 172);
-    --rs-primary-color: #0a2540;
-    --rs-secondary-color: #3a8dde;
-    --rs-accent-color: #16b286;
-    --rs-background-color: #f7f9fc;
+    --rs-listing-divider-color: rgb(134, 80, 34);
+    --rs-primary-color: #24302c;
+    --rs-secondary-color: #865022;
+    --rs-accent-color: #865022;
+    --rs-background-color: #f6f1e8;
   }
 }
 
-/* RealScout Widget Styles - Complete Arsenal */
-realscout-office-listings {
-  --rs-listing-divider-color: rgb(101, 141, 172);
-  width: 100%;
-  min-height: 480px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+@layer components {
+  .lux-wrap {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .lux-kicker {
+    @apply text-xs font-semibold uppercase tracking-[0.22em] text-hsb-primary;
+  }
+
+  .lux-btn {
+    @apply inline-flex items-center justify-center rounded-none border border-hsb-primary bg-hsb-primary px-6 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-hsb-primary-dark;
+  }
+
+  .lux-btn-ghost {
+    @apply inline-flex items-center justify-center rounded-none border border-white/80 bg-transparent px-6 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-hsb-dark;
+  }
+
+  .lux-btn-outline {
+    @apply inline-flex items-center justify-center rounded-none border border-hsb-primary bg-transparent px-6 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-hsb-primary transition-colors hover:bg-hsb-primary hover:text-white;
+  }
 }
 
-realscout-simple-search {
-  --rs-ss-font-primary-color: #6a6d72;
-  --rs-ss-searchbar-border-color: hsl(0, 0%, 80%);
-  --rs-ss-box-shadow: 0 10px 15px -3px #0000001a;
-  --rs-ss-widget-width: 500px !important;
-  width: 100%;
-  min-height: 400px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-}
-
-realscout-advanced-search {
-  --rs-as-button-text-color: #ffffff;
-  --rs-as-background-color: #ffffff;
-  --rs-as-button-color: rgb(35, 93, 137);
-  --rs-as-widget-width: 500px !important;
-  width: 100%;
-  min-height: 600px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-}
-
+realscout-office-listings,
+realscout-simple-search,
+realscout-advanced-search,
 realscout-home-value {
-  --rs-hvw-background-color: #ffffff;
-  --rs-hvw-title-color: #000000;
-  --rs-hvw-subtitle-color: rgba(28, 30, 38, 0.5);
-  --rs-hvw-primary-button-text-color: #ffffff;
-  --rs-hvw-primary-button-color: rgb(35, 93, 137);
-  --rs-hvw-secondary-button-text-color: rgb(35, 93, 137);
-  --rs-hvw-secondary-button-color: #ffffff;
-  --rs-hvw-widget-width: auto;
   width: 100%;
-  min-height: 500px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: block;
 }
 
-/* Custom RealScout Widget Container */
-.realscout-widget-container {
-  background: white;
-  border-radius: 12px;
-  padding: 24px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  border: 1px solid #e5e7eb;
-  margin: 24px 0;
+/* Keep leftover template blues inside the bronze/forest system. */
+.bg-blue-600,
+.bg-blue-700,
+.bg-blue-800,
+.bg-blue-900,
+.hover\:bg-blue-700:hover,
+.hover\:bg-blue-800:hover {
+  background-color: #865022 !important;
 }
 
-/* RealScout Widget Loading State */
-.realscout-widget-loading {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 480px;
-  background: #f9fafb;
-  border-radius: 12px;
+.from-blue-500,
+.from-blue-600,
+.from-blue-700,
+.from-blue-800,
+.from-blue-900,
+.to-blue-600,
+.to-blue-700,
+.to-blue-800,
+.to-blue-900,
+.via-blue-800 {
+  --tw-gradient-from: #24302c !important;
+  --tw-gradient-to: #865022 !important;
+  --tw-gradient-stops: #24302c, #865022 !important;
 }
 
-.realscout-widget-loading .spinner {
-  width: 40px;
-  height: 40px;
-  border: 4px solid #e5e7eb;
-  border-top: 4px solid #3a8dde;
-  border-radius: 50%;
-  animation: spin 1s linear infinite;
+.text-blue-100,
+.text-blue-200 {
+  color: #f3eadc !important;
 }
 
-@keyframes spin {
-  0% {
-    transform: rotate(0deg);
-  }
-  100% {
-    transform: rotate(360deg);
-  }
+.text-blue-600,
+.text-blue-700,
+.text-blue-800,
+.hover\:text-blue-600:hover,
+.hover\:text-blue-800:hover {
+  color: #865022 !important;
 }
 
-/**
- * WHAT IS THIS FILE?
- *
- * Globally applied styles. No matter which components are in the page or matching route,
- * the styles in here will be applied to the Document, without any sort of CSS scoping.
- *
- */
+.border-blue-200,
+.border-blue-600 {
+  border-color: #ddd5ca !important;
+}
 
-/**
- * WHAT IS THIS FILE?
- *
- * Globally applied styles. No matter which components are in the page or matching route,
- * the styles in here will be applied to the Document, without any sort of CSS scoping.
- *
- */
+.bg-blue-50,
+.bg-blue-100 {
+  background-color: #f6f1e8 !important;
+}
+
+/* Keep the public CTA on the GBP line. Hide third-party chat that shows another number. */
+iframe[src*="widgetbe"],
+div[id*="widgetbe"],
+div[class*="widgetbe"],
+[class*="WidgetTracker"] {
+  display: none !important;
+}

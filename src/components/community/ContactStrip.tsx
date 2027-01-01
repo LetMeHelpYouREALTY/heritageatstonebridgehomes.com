@@ -5,45 +5,27 @@ import { business } from "~/config/business";
 export const ContactStrip = component$(() => {
   return (
     <section class="bg-white py-16">
-      <div class="mx-auto max-w-5xl px-4">
-        <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent">
-          {business.name}
-        </p>
-        <h2 class="mt-3 font-display text-3xl text-hsb-dark">Talk with Dr. Jan Duffy</h2>
+      <div class="lux-wrap">
+        <p class="lux-kicker">{business.name}</p>
+        <h2 class="mt-3 font-display text-4xl text-hsb-dark">Talk with Dr. Jan Duffy</h2>
         <p class="mt-4 text-lg text-hsb-text">
           {business.addressDisplay}. {business.hoursDisplay}.
         </p>
         <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <a
-            href={business.telephoneHref}
-            class="rounded-full bg-hsb-primary px-6 py-3 text-center font-medium text-white hover:bg-hsb-primary-dark"
-          >
+          <a href={business.telephoneHref} class="lux-btn">
             Call {business.telephoneDisplay}
           </a>
-          <a
-            href={business.smsHref}
-            class="rounded-full border border-hsb-border px-6 py-3 text-center font-medium text-hsb-primary hover:bg-hsb-sand"
-          >
+          <a href={business.smsHref} class="lux-btn-outline">
             Text {business.telephoneDisplay}
           </a>
-          <a
-            href={business.mapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="rounded-full border border-hsb-border px-6 py-3 text-center font-medium text-hsb-primary hover:bg-hsb-sand"
-          >
+          <a href={business.mapsUrl} target="_blank" rel="noopener noreferrer" class="lux-btn-outline">
             Directions
           </a>
-          <a
-            href={business.reviewsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="rounded-full border border-hsb-border px-6 py-3 text-center font-medium text-hsb-primary hover:bg-hsb-sand"
-          >
+          <a href={business.reviewsUrl} target="_blank" rel="noopener noreferrer" class="lux-btn-outline">
             View Google Reviews
           </a>
         </div>
-        <div class="mt-8 overflow-hidden rounded-2xl border border-hsb-border">
+        <div class="mt-8 overflow-hidden border border-hsb-border">
           <iframe
             title="Map of Heritage Stonebridge at Crossbridge Dr, Las Vegas, NV 89138"
             src={business.mapsEmbedUrl}
@@ -53,8 +35,8 @@ export const ContactStrip = component$(() => {
           />
         </div>
         <p class="mt-4 text-sm text-hsb-muted">
-          Wheelchair accessible parking lot and wheelchair accessible entrance. Listing data on
-          this site comes from the MLS through RealScout and can change without notice.
+          Wheelchair accessible parking lot and wheelchair accessible entrance. Listing data on this
+          site comes from the MLS through RealScout and can change without notice.
         </p>
       </div>
     </section>

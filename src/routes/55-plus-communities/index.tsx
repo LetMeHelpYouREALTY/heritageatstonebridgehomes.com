@@ -13,7 +13,7 @@ export default component$(() => {
         name: "55+ Communities Las Vegas | Active Adult Living",
         description:
           "Discover premier 55+ communities in Las Vegas, Summerlin, and Red Rock Canyon. Luxury active adult living with resort amenities, gated security, and mountain views.",
-        url: "https://heritagestonebridge.com/55-plus-communities",
+        url: "https://www.heritageatstonebridgehomes.com/55-plus-communities",
         mainEntity: {
           "@type": "ItemList",
           name: "Las Vegas 55+ Communities",
@@ -25,7 +25,7 @@ export default component$(() => {
                 "@type": "ResidentialComplex",
                 name: "Heritage at Stonebridge",
                 description: "Luxury 55+ community in Summerlin West",
-                url: "https://heritagestonebridge.com",
+                url: "https://www.heritageatstonebridgehomes.com",
               },
             },
             {
@@ -55,13 +55,13 @@ export default component$(() => {
               "@type": "ListItem",
               position: 1,
               name: "Home",
-              item: "https://heritagestonebridge.com",
+              item: "https://www.heritageatstonebridgehomes.com",
             },
             {
               "@type": "ListItem",
               position: 2,
               name: "55+ Communities",
-              item: "https://heritagestonebridge.com/55-plus-communities",
+              item: "https://www.heritageatstonebridgehomes.com/55-plus-communities",
             },
           ],
         },
@@ -516,7 +516,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/55-plus-communities",
+      content: "https://www.heritageatstonebridgehomes.com/55-plus-communities",
     },
     {
       name: "twitter:card",
@@ -547,7 +547,7 @@ export const head: DocumentHead = {
   links: [
     {
       rel: "canonical",
-      href: "https://heritagestonebridge.com/55-plus-communities",
+      href: "https://www.heritageatstonebridgehomes.com/55-plus-communities",
     },
   ],
 };

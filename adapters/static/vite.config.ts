@@ -13,7 +13,7 @@ export default extendConfig(baseConfig, () => {
     },
     plugins: [
       staticAdapter({
-        origin: 'https://heritagestonebridge.com',
+        origin: 'https://www.heritageatstonebridgehomes.com',
       }),
     ],
   };

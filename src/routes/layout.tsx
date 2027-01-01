@@ -1,5 +1,6 @@
 import { component$, Slot, useStyles$ } from "@builder.io/qwik";
 import { routeLoader$ } from "@builder.io/qwik-city";
+import { InnerPageBanner } from "~/components/community/InnerPageBanner";
 import { Footer } from "~/components/footer";
 import { LocalBusinessSchema } from "~/components/seo/LocalBusinessSchema";
 import Header from "~/components/starter/header/header";
@@ -18,6 +19,7 @@ export default component$(() => {
     <>
       <LocalBusinessSchema />
       <Header />
+      <InnerPageBanner />
       <main>
         <Slot />
       </main>

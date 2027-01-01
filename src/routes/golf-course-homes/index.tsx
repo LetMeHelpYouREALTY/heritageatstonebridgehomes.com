@@ -29,7 +29,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/golf-course-homes",
+      content: "https://www.heritageatstonebridgehomes.com/golf-course-homes",
     },
     {
       name: "twitter:card",
@@ -207,7 +207,7 @@ Format as JSON with sections: golf_home_definition, property_types, golf_ameniti
           "@type": "WebPage",
           "name": "Golf Course Homes Las Vegas | Luxury Golf Living",
           "description": "Discover luxury golf course homes in Las Vegas with stunning fairway views and resort amenities.",
-          "url": "https://heritagestonebridge.com/golf-course-homes",
+          "url": "https://www.heritageatstonebridgehomes.com/golf-course-homes",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

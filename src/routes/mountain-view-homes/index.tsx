@@ -29,7 +29,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/mountain-view-homes",
+      content: "https://www.heritageatstonebridgehomes.com/mountain-view-homes",
     },
     {
       name: "twitter:card",
@@ -207,7 +207,7 @@ Format as JSON with sections: mountain_home_definition, view_types, scenic_benef
           "@type": "WebPage",
           "name": "Mountain View Homes Las Vegas | Scenic Luxury Living",
           "description": "Discover stunning mountain view homes in Las Vegas with breathtaking vistas of Red Rock Canyon and Spring Mountains.",
-          "url": "https://heritagestonebridge.com/mountain-view-homes",
+          "url": "https://www.heritageatstonebridgehomes.com/mountain-view-homes",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

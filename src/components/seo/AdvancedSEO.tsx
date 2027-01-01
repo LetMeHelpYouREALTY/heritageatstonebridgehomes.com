@@ -9,12 +9,12 @@ export const AdvancedSEO = component$(() => {
         "@graph": [
           {
             "@type": "RealEstateAgent",
-            "@id": "https://heritagestonebridge.com/#agent",
+            "@id": "https://www.heritageatstonebridgehomes.com/#agent",
             name: "Heritage Stonebridge | Homes By Dr. Jan Duffy",
             email: "DrDuffySells@HeritageStonebridge.com",
             telephone: "702-789-6561",
-            url: "https://heritagestonebridge.com",
-            image: "https://heritagestonebridge.com/images/dr-jan-duffy.jpg",
+            url: "https://www.heritageatstonebridgehomes.com",
+            image: "https://www.heritageatstonebridgehomes.com/images/dr-jan-duffy.jpg",
             address: {
               "@type": "PostalAddress",
               streetAddress: "Crossbridge Dr",
@@ -25,8 +25,8 @@ export const AdvancedSEO = component$(() => {
             },
             geo: {
               "@type": "GeoCoordinates",
-              latitude: 36.1699,
-              longitude: -115.1398,
+              latitude: 36.1716,
+              longitude: -115.3384,
             },
             areaServed: [
               {
@@ -77,11 +77,11 @@ export const AdvancedSEO = component$(() => {
           },
           {
             "@type": "ResidentialComplex",
-            "@id": "https://heritagestonebridge.com/#community",
+            "@id": "https://www.heritageatstonebridgehomes.com/#community",
             name: "Heritage at Stonebridge",
             description: "Luxury 55+ active adult community in Summerlin, Las Vegas",
-            url: "https://heritagestonebridge.com",
-            image: "https://heritagestonebridge.com/images/stonebridge-entrance.jpg",
+            url: "https://www.heritageatstonebridgehomes.com",
+            image: "https://www.heritageatstonebridgehomes.com/images/stonebridge-entrance.jpg",
             address: {
               "@type": "PostalAddress",
               streetAddress: "Crossbridge Dr",
@@ -92,8 +92,8 @@ export const AdvancedSEO = component$(() => {
             },
             geo: {
               "@type": "GeoCoordinates",
-              latitude: 36.1699,
-              longitude: -115.1398,
+              latitude: 36.1716,
+              longitude: -115.3384,
             },
             amenityFeature: [
               {
@@ -178,8 +178,8 @@ export const AdvancedSEO = component$(() => {
         // Advanced geo tags
         { name: "geo.region", content: "US-NV" },
         { name: "geo.placename", content: "Las Vegas" },
-        { name: "geo.position", content: "36.1699;-115.1398" },
-        { name: "ICBM", content: "36.1699, -115.1398" },
+        { name: "geo.position", content: "36.1716;-115.3384" },
+        { name: "ICBM", content: "36.1716, -115.3384" },
 
         // Advanced language and locale
         { name: "language", content: "en-US" },
@@ -229,14 +229,14 @@ export const AdvancedSEO = component$(() => {
           name: "Las Vegas, Nevada",
           geo: {
             "@type": "GeoCoordinates",
-            latitude: 36.1699,
-            longitude: -115.1398,
+            latitude: 36.1716,
+            longitude: -115.3384,
           },
         },
         temporalCoverage: "2025-01-01/2025-12-31",
         distribution: {
           "@type": "DataDownload",
-          contentUrl: "https://heritagestonebridge.com/api/community-data",
+          contentUrl: "https://www.heritageatstonebridgehomes.com/api/community-data",
           encodingFormat: "application/json",
         },
       };

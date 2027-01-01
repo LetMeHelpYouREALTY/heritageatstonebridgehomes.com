@@ -28,7 +28,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/luxury-living-guide",
+      content: "https://www.heritageatstonebridgehomes.com/luxury-living-guide",
     },
     {
       name: "twitter:card",
@@ -206,7 +206,7 @@ Format as JSON with sections: premium_amenities, gated_features, lifestyle_activ
           "@type": "WebPage",
           "name": "Luxury Living Guide Las Vegas | Premium 55+ Communities",
           "description": "Discover luxury living in Las Vegas 55+ communities with premium amenities and gated communities.",
-          "url": "https://heritagestonebridge.com/luxury-living-guide",
+          "url": "https://www.heritageatstonebridgehomes.com/luxury-living-guide",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",

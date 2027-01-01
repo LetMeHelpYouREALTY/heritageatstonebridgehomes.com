@@ -146,7 +146,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/real-estate/",
+      content: "https://www.heritageatstonebridgehomes.com/real-estate/",
     },
     {
       name: "author",
@@ -162,7 +162,7 @@ export const head: DocumentHead = {
     },
     {
       name: "geo.position",
-      content: "36.1699;-115.1398",
+      content: "36.1716;-115.3384",
     },
     {
       property: "og:title",
@@ -179,7 +179,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/real-estate/",
+      content: "https://www.heritageatstonebridgehomes.com/real-estate/",
     },
     {
       property: "og:site_name",
@@ -210,7 +210,7 @@ export const head: DocumentHead = {
   links: [
     {
       rel: "canonical",
-      href: "https://heritagestonebridge.com/real-estate/",
+      href: "https://www.heritageatstonebridgehomes.com/real-estate/",
     },
   ],
 };

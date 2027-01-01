@@ -1,453 +1,84 @@
 import { component$ } from "@builder.io/qwik";
 import { business } from "~/config/business";
+import { media } from "~/config/media";
 
 export const Footer = component$(() => {
   return (
     <footer class="bg-hsb-dark text-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
-          {/* Company Info */}
-          <div>
-            <h3 class="text-xl font-bold mb-4">{business.name}</h3>
-            <p class="text-gray-300 mb-4">
-              Your local guide to Heritage at Stonebridge — Lennar's guard-gated 55+ community in
-              Summerlin West (89138).
-            </p>
-            <div class="space-y-2">
-              <p class="flex items-center">
-                <span class="mr-2">📞</span>
-                <a href={business.telephoneHref} class="hover:text-hsb-accent-light">
-                  {business.telephoneDisplay}
-                </a>
-              </p>
-              <p class="flex items-center">
-                <span class="mr-2">💬</span>
-                <a href={business.smsHref} class="hover:text-hsb-accent-light">
-                  Text {business.telephoneDisplay}
-                </a>
-              </p>
-              <p class="flex items-center">
-                <span class="mr-2">✉️</span>
-                <a href={`mailto:${business.email}`} class="hover:text-hsb-accent-light">
-                  {business.email}
-                </a>
-              </p>
-              <p class="flex items-center">
-                <span class="mr-2">📍</span>
-                {business.addressDisplay}
-              </p>
-              <p class="flex items-start">
-                <span class="mr-2">🕒</span>
-                <span>{business.hoursDisplay}</span>
-              </p>
-              <p class="flex flex-wrap gap-x-3 gap-y-1">
-                <a
-                  href={business.mapsUrl}
-                  class="hover:text-hsb-accent-light underline-offset-2 hover:underline"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Directions
-                </a>
-                <a
-                  href={business.reviewsUrl}
-                  class="hover:text-hsb-accent-light underline-offset-2 hover:underline"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View Google Reviews
-                </a>
-              </p>
-            </div>
-          </div>
-
-          {/* Service Areas */}
-          <div>
-            <h3 class="text-xl font-bold mb-4">Service Areas</h3>
-            <ul class="space-y-2 text-gray-300">
-              <li>
-                <a
-                  href="/las-vegas-real-estate"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service-area"
-                  data-topic="las-vegas-real-estate"
-                  rel="related"
-                >
-                  Las Vegas Real Estate
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/summerlin-homes"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service-area"
-                  data-topic="summerlin-homes"
-                  rel="related"
-                >
-                  Summerlin Homes
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/red-rock-canyon-communities"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service-area"
-                  data-topic="red-rock-canyon"
-                  rel="related"
-                >
-                  Red Rock Canyon Communities
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/henderson-real-estate"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service-area"
-                  data-topic="henderson-real-estate"
-                  rel="related"
-                >
-                  Henderson Real Estate
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/northwest-las-vegas"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service-area"
-                  data-topic="northwest-las-vegas"
-                  rel="related"
-                >
-                  Northwest Las Vegas
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/boulder-city-homes"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service-area"
-                  data-topic="boulder-city-homes"
-                  rel="related"
-                >
-                  Boulder City Homes
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Property Types */}
-          <div>
-            <h3 class="text-xl font-bold mb-4">Property Types</h3>
-            <ul class="space-y-2 text-gray-300">
-              <li>
-                <a
-                  href="/55-plus-communities"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="property-type"
-                  data-topic="55-plus-communities"
-                  rel="related"
-                >
-                  55+ Communities
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/active-adult-communities"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="property-type"
-                  data-topic="active-adult-communities"
-                  rel="related"
-                >
-                  Active Adult Communities
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/luxury-homes"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="property-type"
-                  data-topic="luxury-homes"
-                  rel="related"
-                >
-                  Luxury Homes
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/gated-communities"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="property-type"
-                  data-topic="gated-communities"
-                  rel="related"
-                >
-                  Gated Communities
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/golf-course-homes"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="property-type"
-                  data-topic="golf-course-homes"
-                  rel="related"
-                >
-                  Golf Course Homes
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/mountain-view-homes"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="property-type"
-                  data-topic="mountain-view-homes"
-                  rel="related"
-                >
-                  Mountain View Homes
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* 55+ Community Services */}
-          <div>
-            <h3 class="text-xl font-bold mb-4">55+ Community Services</h3>
-            <ul class="space-y-2 text-gray-300">
-              <li>
-                <a
-                  href="/affordable-55-plus-communities-las-vegas"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service"
-                  data-topic="affordable-55-plus"
-                  rel="related"
-                >
-                  Affordable 55+ Communities
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/new-55-plus-communities-las-vegas"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service"
-                  data-topic="new-55-plus"
-                  rel="related"
-                >
-                  New 55+ Communities
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/best-55-plus-communities-las-vegas"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service"
-                  data-topic="best-55-plus"
-                  rel="related"
-                >
-                  Best 55+ Communities
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/luxury-retirement-communities-las-vegas"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service"
-                  data-topic="luxury-retirement"
-                  rel="related"
-                >
-                  Luxury Retirement Communities
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/55-plus-communities-las-vegas-for-sale"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service"
-                  data-topic="55-plus-for-sale"
-                  rel="related"
-                >
-                  55+ Communities for Sale
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/55-and-over-communities-las-vegas-for-rent"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service"
-                  data-topic="55-plus-for-rent"
-                  rel="related"
-                >
-                  55+ Communities for Rent
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/55-plus-communities-las-vegas"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service"
-                  data-topic="55-plus-general"
-                  rel="related"
-                >
-                  55+ Communities Las Vegas
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/55-and-over-communities-summerlin-las-vegas"
-                  class="hover:text-hsb-accent-light"
-                  data-content-type="service"
-                  data-topic="55-plus-summerlin"
-                  rel="related"
-                >
-                  55+ Communities Summerlin
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Resources */}
-          <div>
-            <h3 class="text-xl font-bold mb-4">Resources</h3>
-            <ul class="space-y-2 text-gray-300 mb-6">
-              <li>
-                <a href="/about" class="hover:text-hsb-accent-light">
-                  About
-                </a>
-              </li>
-              <li>
-                <a href="/buy-heritage-at-stonebridge" class="hover:text-hsb-accent-light">
-                  Buy in Heritage at Stonebridge
-                </a>
-              </li>
-              <li>
-                <a href="/sell-heritage-at-stonebridge" class="hover:text-hsb-accent-light">
-                  Sell in Heritage at Stonebridge
-                </a>
-              </li>
-              <li>
-                <a href="/new-listing-heritage-at-stonebridge" class="hover:text-hsb-accent-light">
-                  New Listing
-                </a>
-              </li>
-              <li>
-                <a href="/contact" class="hover:text-hsb-accent-light">
-                  Contact
-                </a>
-              </li>
-              <li>
-                <a href="/blog" class="hover:text-hsb-accent-light">
-                  Real Estate Blog
-                </a>
-              </li>
-              <li>
-                <a href="/market-analysis" class="hover:text-hsb-accent-light">
-                  Market Analysis
-                </a>
-              </li>
-              <li>
-                <a href="/neighborhood-insights" class="hover:text-hsb-accent-light">
-                  Neighborhood Insights
-                </a>
-              </li>
-              <li>
-                <a href="/luxury-living-guide" class="hover:text-hsb-accent-light">
-                  Luxury Living Guide
-                </a>
-              </li>
-              <li>
-                <a href="/community-comparison" class="hover:text-hsb-accent-light">
-                  Community Comparison
-                </a>
-              </li>
-              <li>
-                <a href="/market-reports" class="hover:text-hsb-accent-light">
-                  Las Vegas Market Reports
-                </a>
-              </li>
-              <li>
-                <a href="/community-guides" class="hover:text-hsb-accent-light">
-                  Community Guides
-                </a>
-              </li>
-              <li>
-                <a href="/home-selling-guide" class="hover:text-hsb-accent-light">
-                  Home Selling Guide
-                </a>
-              </li>
-              <li>
-                <a href="/first-time-buyers" class="hover:text-hsb-accent-light">
-                  First Time Buyers
-                </a>
-              </li>
-              <li>
-                <a href="/testimonials" class="hover:text-hsb-accent-light">
-                  Client Testimonials
-                </a>
-              </li>
-            </ul>
-
-            {/* Social Media */}
-            <div class="space-y-2">
-              <h4 class="font-semibold">Follow Dr. Jan Duffy</h4>
-              <div class="flex space-x-4">
-                <a
-                  href="https://www.facebook.com/DrJanDuffyRealEstate"
-                  class="text-gray-300 hover:text-hsb-accent-light"
-                  aria-label="Facebook"
-                >
-                  📘
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/drjanduffy"
-                  class="text-gray-300 hover:text-hsb-accent-light"
-                  aria-label="LinkedIn"
-                >
-                  💼
-                </a>
-                <a
-                  href="https://www.instagram.com/drjanduffylasvegas"
-                  class="text-gray-300 hover:text-hsb-accent-light"
-                  aria-label="Instagram"
-                >
-                  📷
-                </a>
-              </div>
-            </div>
-          </div>
+      <div class="lux-wrap grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <img
+            src={media.agent.src}
+            alt={media.agent.alt}
+            width={72}
+            height={72}
+            class="mb-4 h-16 w-16 rounded-full object-cover"
+          />
+          <p class="font-display text-2xl">{business.name}</p>
+          <p class="mt-3 text-sm text-hsb-sand">
+            {business.addressDisplay}
+            <br />
+            <a href={business.telephoneHref} class="font-semibold text-white">
+              {business.telephoneDisplay}
+            </a>
+            <br />
+            {business.hoursDisplay}
+          </p>
+          <p class="mt-4 flex flex-wrap gap-3 text-sm">
+            <a href={business.mapsUrl} class="underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">
+              Directions
+            </a>
+            <a href={business.reviewsUrl} class="underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">
+              View Google Reviews
+            </a>
+          </p>
         </div>
-
-        {/* Bottom Section */}
-        <div class="border-t border-gray-700 mt-8 pt-8">
-          <div class="flex flex-col md:flex-row justify-between items-center">
-            <div class="text-gray-400 text-sm mb-4 md:mb-0">
-              <p>
-                &copy; 2026 {business.name} · Serving Las Vegas, NV 89138 and Summerlin West
-              </p>
-              <p>
-                {business.broker} since September 2008 · License {business.license}
-              </p>
-            </div>
-            <div class="flex space-x-6 text-sm">
-              <a href="/privacy-policy" class="text-gray-400 hover:text-hsb-accent-light">
-                Privacy Policy
-              </a>
-              <a href="/terms-of-service" class="text-gray-400 hover:text-hsb-accent-light">
-                Terms of Service
-              </a>
-              <a href="/sitemap" class="text-gray-400 hover:text-hsb-accent-light">
-                Sitemap
-              </a>
-            </div>
-          </div>
-
-          {/* SEO Keywords Footer */}
-          <div class="mt-6 text-xs text-gray-500 leading-relaxed">
-            <p>
-              Dr. Jan Duffy is a Las Vegas real estate expert specializing in 55+ communities,
-              active adult living, luxury homes, and gated communities in Summerlin, Red Rock
-              Canyon, Henderson, and Northwest Las Vegas. Serving clients in Del Webb communities,
-              Sun City, Siena, The Ridges, and all premier Nevada retirement communities. 
-              Features AI-powered market analysis, neighborhood insights, luxury living guides, 
-              and community comparisons for enhanced real estate intelligence.
-            </p>
-          </div>
+        <div>
+          <h2 class="font-display text-xl">Heritage at Stonebridge</h2>
+          <ul class="mt-4 space-y-2 text-sm text-hsb-sand">
+            <li><a href="/amenities" class="hover:text-white">Amenities in Summerlin West</a></li>
+            <li><a href="/buy-heritage-at-stonebridge" class="hover:text-white">Buy in Heritage at Stonebridge</a></li>
+            <li><a href="/sell-heritage-at-stonebridge" class="hover:text-white">Sell in Heritage at Stonebridge</a></li>
+            <li><a href="/heritage-at-stonebridge-homes-for-sale" class="hover:text-white">Homes for sale in Heritage</a></li>
+            <li><a href="/new-listing-heritage-at-stonebridge" class="hover:text-white">New listing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="font-display text-xl">Las Vegas 55+ communities</h2>
+          <ul class="mt-4 space-y-2 text-sm text-hsb-sand">
+            <li><a href="/summerlin-homes" class="hover:text-white">Summerlin homes</a></li>
+            <li><a href="/55-plus-communities" class="hover:text-white">55+ communities</a></li>
+            <li><a href="/red-rock-canyon-communities" class="hover:text-white">Red Rock Canyon communities</a></li>
+            <li><a href="/about" class="hover:text-white">About Dr. Jan Duffy</a></li>
+            <li><a href="/contact" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="font-display text-xl">Office map</h2>
+          <iframe
+            title="Map of Heritage Stonebridge at Crossbridge Dr, Las Vegas, NV 89138"
+            src={business.mapsEmbedUrl}
+            class="mt-4 h-40 w-full border-0"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+        </div>
+      </div>
+      <div class="border-t border-white/10">
+        <div class="lux-wrap space-y-3 py-6 text-xs text-hsb-sand">
+          <p>
+            © 2027 {business.name} · {business.broker} · License {business.license}
+          </p>
+          <p>
+            Equal Housing Opportunity. Listing data comes from the MLS through RealScout and can
+            change without notice. Information is deemed reliable but not guaranteed.
+          </p>
+          <p class="flex flex-wrap gap-4">
+            <a href="/privacy-policy" class="hover:text-white">Privacy Policy</a>
+            <a href="/terms-of-service" class="hover:text-white">Terms of Service</a>
+            <a href="/sitemap" class="hover:text-white">Sitemap</a>
+            <a href="/llms.txt" class="hover:text-white">llms.txt</a>
+          </p>
         </div>
       </div>
     </footer>

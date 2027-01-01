@@ -3,30 +3,6 @@
   "buildCommand": "pnpm run build",
   "outputDirectory": "dist/client",
   "installCommand": "pnpm install --frozen-lockfile",
-  "redirects": [
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.heritageatstonebridgehomes.com"
-        }
-      ],
-      "destination": "https://heritagestonebridge.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "heritageatstonebridgehomes.com"
-        }
-      ],
-      "destination": "https://heritagestonebridge.com/:path*",
-      "permanent": true
-    }
-  ],
   "rewrites": [
     {
       "source": "/(.*)",
@@ -56,6 +32,10 @@
         {
           "key": "Strict-Transport-Security",
           "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://em.realscout.com https://www.realscout.com https://widgetbe.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https://em.realscout.com https://www.realscout.com https://widgetbe.com https://www.google-analytics.com; frame-src 'self' https://www.google.com https://maps.google.com https://www.realscout.com https://em.realscout.com; media-src 'self' https:;"
         }
       ]
     },

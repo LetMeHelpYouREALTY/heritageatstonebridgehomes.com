@@ -13,7 +13,7 @@ export const onGet: RequestHandler = async (requestEvent) => {
         
     <!-- Homepage -->
     <url>
-        <loc>https://heritagestonebridge.com/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
@@ -21,56 +21,63 @@ export const onGet: RequestHandler = async (requestEvent) => {
     
     <!-- Core Pages -->
     <url>
-        <loc>https://heritagestonebridge.com/real-estate/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/real-estate/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/about/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/about/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/contact/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/contact/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    
+
     <url>
-        <loc>https://heritagestonebridge.com/55-plus-communities/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/amenities</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/homes-for-sale-stonebridge-summerlin/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/55-plus-communities/</loc>
+        <lastmod>${currentDate}</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <url>
+        <loc>https://www.heritageatstonebridgehomes.com/homes-for-sale-stonebridge-summerlin/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://www.heritagestonebridge.com/buy-heritage-at-stonebridge</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/buy-heritage-at-stonebridge</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://www.heritagestonebridge.com/sell-heritage-at-stonebridge</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/sell-heritage-at-stonebridge</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://www.heritagestonebridge.com/new-listing-heritage-at-stonebridge</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/new-listing-heritage-at-stonebridge</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
@@ -78,42 +85,42 @@ export const onGet: RequestHandler = async (requestEvent) => {
     
     <!-- Service Area Pages -->
     <url>
-        <loc>https://heritagestonebridge.com/las-vegas-real-estate/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/las-vegas-real-estate/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/summerlin-homes/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/summerlin-homes/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/red-rock-canyon-communities/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/red-rock-canyon-communities/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/henderson-real-estate/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/henderson-real-estate/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/northwest-las-vegas/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/northwest-las-vegas/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/boulder-city-homes/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/boulder-city-homes/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
@@ -121,42 +128,42 @@ export const onGet: RequestHandler = async (requestEvent) => {
     
     <!-- Property Type Pages -->
     <url>
-        <loc>https://heritagestonebridge.com/55-plus-communities-red-rock-canyon/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/55-plus-communities-red-rock-canyon/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/active-adult-communities/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/active-adult-communities/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/luxury-homes/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/luxury-homes/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/gated-communities/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/gated-communities/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/golf-course-homes/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/golf-course-homes/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/mountain-view-homes/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/mountain-view-homes/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
@@ -164,56 +171,56 @@ export const onGet: RequestHandler = async (requestEvent) => {
     
     <!-- 55+ Community Service Pages -->
     <url>
-        <loc>https://heritagestonebridge.com/affordable-55-plus-communities-las-vegas/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/affordable-55-plus-communities-las-vegas/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/new-55-plus-communities-las-vegas/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/new-55-plus-communities-las-vegas/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/best-55-plus-communities-las-vegas/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/best-55-plus-communities-las-vegas/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/luxury-retirement-communities-las-vegas/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/luxury-retirement-communities-las-vegas/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/55-plus-communities-las-vegas-for-sale/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/55-plus-communities-las-vegas-for-sale/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/55-and-over-communities-las-vegas-for-rent/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/55-and-over-communities-las-vegas-for-rent/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/55-plus-communities-las-vegas/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/55-plus-communities-las-vegas/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/55-and-over-communities-summerlin-las-vegas/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/55-and-over-communities-summerlin-las-vegas/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -221,49 +228,49 @@ export const onGet: RequestHandler = async (requestEvent) => {
     
     <!-- Strategic Competitor-Targeting Pages -->
     <url>
-        <loc>https://heritagestonebridge.com/heritage-at-stonebridge-homes-for-sale/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/heritage-at-stonebridge-homes-for-sale/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/summerlin-55-plus-communities/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/summerlin-55-plus-communities/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/henderson-active-adult-communities/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/henderson-active-adult-communities/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/sun-city-del-webb-real-estate/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/sun-city-del-webb-real-estate/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/55-plus-condos-las-vegas/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/55-plus-condos-las-vegas/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/active-adult-lifestyle-communities/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/active-adult-lifestyle-communities/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/retirement-communities-las-vegas/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/retirement-communities-las-vegas/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -271,35 +278,35 @@ export const onGet: RequestHandler = async (requestEvent) => {
     
     <!-- AI-Powered Content Pages -->
     <url>
-        <loc>https://heritagestonebridge.com/blog/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/blog/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/market-analysis/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/market-analysis/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/neighborhood-insights/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/neighborhood-insights/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/luxury-living-guide/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/luxury-living-guide/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/community-comparison/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/community-comparison/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
@@ -307,35 +314,35 @@ export const onGet: RequestHandler = async (requestEvent) => {
     
     <!-- Resource Pages -->
     <url>
-        <loc>https://heritagestonebridge.com/market-reports/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/market-reports/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/community-guides/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/community-guides/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/home-selling-guide/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/home-selling-guide/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/first-time-buyers/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/first-time-buyers/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/testimonials/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/testimonials/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
@@ -343,21 +350,21 @@ export const onGet: RequestHandler = async (requestEvent) => {
     
     <!-- Legal Pages -->
     <url>
-        <loc>https://heritagestonebridge.com/privacy-policy/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/privacy-policy/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/terms-of-service/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/terms-of-service/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
     
     <url>
-        <loc>https://heritagestonebridge.com/sitemap/</loc>
+        <loc>https://www.heritageatstonebridgehomes.com/sitemap/</loc>
         <lastmod>${currentDate}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.4</priority>

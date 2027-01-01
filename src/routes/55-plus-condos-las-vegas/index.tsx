@@ -16,7 +16,7 @@ export const head: DocumentHead = {
     },
     {
       name: "canonical",
-      content: "https://heritagestonebridge.com/55-plus-condos-las-vegas",
+      content: "https://www.heritageatstonebridgehomes.com/55-plus-condos-las-vegas",
     },
     {
       name: "content-type",
@@ -44,7 +44,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/55-plus-condos-las-vegas",
+      content: "https://www.heritageatstonebridgehomes.com/55-plus-condos-las-vegas",
     },
     {
       name: "twitter:card",
@@ -71,7 +71,7 @@ export default component$(() => {
       serviceSchema.textContent = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Service",
-        "@id": "https://heritagestonebridge.com/55-plus-condos-las-vegas#service",
+        "@id": "https://www.heritageatstonebridgehomes.com/55-plus-condos-las-vegas#service",
         "name": "55+ Condos Las Vegas",
         "description": "Expert real estate services specializing in 55+ condos in Las Vegas, providing comprehensive guidance for maintenance-free living with resort amenities and prime locations.",
         "provider": {
@@ -137,19 +137,19 @@ export default component$(() => {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://heritagestonebridge.com"
+            "item": "https://www.heritageatstonebridgehomes.com"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "55+ Communities",
-            "item": "https://heritagestonebridge.com/55-plus-communities"
+            "item": "https://www.heritageatstonebridgehomes.com/55-plus-communities"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "55+ Condos",
-            "item": "https://heritagestonebridge.com/55-plus-condos-las-vegas"
+            "item": "https://www.heritageatstonebridgehomes.com/55-plus-condos-las-vegas"
           }
         ]
       });

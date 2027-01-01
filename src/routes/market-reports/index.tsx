@@ -28,7 +28,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/market-reports",
+      content: "https://www.heritageatstonebridgehomes.com/market-reports",
     },
     {
       name: "twitter:card",
@@ -206,7 +206,7 @@ Format as JSON with sections: market_overview, price_trends, inventory_data, mar
           "@type": "WebPage",
           "name": "Las Vegas Market Reports | Real Estate Market Analysis",
           "description": "Access comprehensive Las Vegas real estate market reports with current trends and pricing data.",
-          "url": "https://heritagestonebridge.com/market-reports",
+          "url": "https://www.heritageatstonebridgehomes.com/market-reports",
           "mainEntity": {
             "@type": "RealEstateAgent",
             "name": "Dr. Jan Duffy",
