@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/luxury-homes", label: "Luxury homes" },
-  { href: "/55-plus-communities-las-vegas-for-sale", label: "55+ homes for sale" },
-  { href: "/contact", label: "Contact" },
+  { href: "/luxury-homes/", label: "Luxury homes" },
+  { href: "/55-plus-communities-las-vegas-for-sale/", label: "55+ homes for sale" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "55+ Condos in Las Vegas | Heritage at Stonebridge Homes",
-          url: `${SITE_ORIGIN}/55-plus-condos-las-vegas`,
+          url: `${SITE_ORIGIN}/55-plus-condos-las-vegas/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "55+ condos and single-story homes in Las Vegas. Heritage at Stonebridge lists single-story Lennar homes. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-condos-las-vegas` },
+    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-condos-las-vegas/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "55+ Condos in Las Vegas | Heritage at Stonebridge Homes" },
     { name: "twitter:description", content: "55+ condos and single-story homes in Las Vegas. Heritage at Stonebridge lists single-story Lennar homes. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-condos-las-vegas` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-condos-las-vegas/` }],
 };

@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/luxury-homes", label: "Luxury homes" },
-  { href: "/55-plus-communities-las-vegas-for-sale", label: "55+ homes for sale" },
-  { href: "/contact", label: "Contact" },
+  { href: "/luxury-homes/", label: "Luxury homes" },
+  { href: "/55-plus-communities-las-vegas-for-sale/", label: "55+ homes for sale" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "55+ Homes in Las Vegas by Budget | Heritage at Stonebridge",
-          url: `${SITE_ORIGIN}/affordable-55-plus-communities-las-vegas`,
+          url: `${SITE_ORIGIN}/affordable-55-plus-communities-las-vegas/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Compare 55+ homes in Las Vegas by current MLS price, HOA dues, and floor plan. Call (702) 789-6561. No invented starting prices." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/affordable-55-plus-communities-las-vegas` },
+    { property: "og:url", content: `${SITE_ORIGIN}/affordable-55-plus-communities-las-vegas/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "55+ Homes in Las Vegas by Budget | Heritage at Stonebridge" },
     { name: "twitter:description", content: "Compare 55+ homes in Las Vegas by current MLS price, HOA dues, and floor plan. Call (702) 789-6561. No invented starting prices." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/affordable-55-plus-communities-las-vegas` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/affordable-55-plus-communities-las-vegas/` }],
 };

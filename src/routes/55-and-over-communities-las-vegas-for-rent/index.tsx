@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/55-plus-communities-las-vegas-for-sale", label: "55+ homes for sale" },
-  { href: "/contact", label: "Contact" },
-  { href: "/homes-for-sale-stonebridge-summerlin", label: "Homes for sale" },
+  { href: "/55-plus-communities-las-vegas-for-sale/", label: "55+ homes for sale" },
+  { href: "/contact/", label: "Contact" },
+  { href: "/homes-for-sale-stonebridge-summerlin/", label: "Homes for sale" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "55+ Rentals in Las Vegas | Heritage at Stonebridge",
-          url: `${SITE_ORIGIN}/55-and-over-communities-las-vegas-for-rent`,
+          url: `${SITE_ORIGIN}/55-and-over-communities-las-vegas-for-rent/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Ask about 55+ rentals in Las Vegas and rental rules at Heritage at Stonebridge. Call (702) 789-6561. No invented rents." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/55-and-over-communities-las-vegas-for-rent` },
+    { property: "og:url", content: `${SITE_ORIGIN}/55-and-over-communities-las-vegas-for-rent/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "55+ Rentals in Las Vegas | Heritage at Stonebridge" },
     { name: "twitter:description", content: "Ask about 55+ rentals in Las Vegas and rental rules at Heritage at Stonebridge. Call (702) 789-6561. No invented rents." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-and-over-communities-las-vegas-for-rent` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-and-over-communities-las-vegas-for-rent/` }],
 };

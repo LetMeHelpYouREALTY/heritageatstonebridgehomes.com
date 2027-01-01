@@ -1,11 +1,13 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
 import { AmenityGrid } from "~/components/community/AmenityGrid";
+import { BreadcrumbNav } from "~/components/community/BreadcrumbNav";
 import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { HeritageListings } from "~/components/real-estate/HeritageListings";
 import { business } from "~/config/business";
-import { community, faqJsonLd } from "~/config/community";
+import { breadcrumbJsonLd, community, faqJsonLd } from "~/config/community";
+import { CONTENT_LASTMOD, SITE_ORIGIN, pageUrl } from "~/config/schema";
 
 const faqs = [
   {
@@ -24,11 +26,26 @@ const faqs = [
 ] as const;
 
 const faqScript = faqJsonLd(faqs);
+const crumbScript = breadcrumbJsonLd([
+  { name: "Heritage at Stonebridge homes", item: `${SITE_ORIGIN}/` },
+  { name: "New listing in Heritage at Stonebridge", item: pageUrl("/new-listing-heritage-at-stonebridge") },
+]);
+const pageScript = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "New Listing in Heritage at Stonebridge | Dr. Jan Duffy",
+  url: pageUrl("/new-listing-heritage-at-stonebridge"),
+  dateModified: CONTENT_LASTMOD,
+  about: { "@id": `${SITE_ORIGIN}/#community` },
+});
 
 export default component$(() => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={faqScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={crumbScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={pageScript} />
+      <BreadcrumbNav current="New listing in Heritage at Stonebridge" />
       <CampaignHero
         eyebrow="New listing · Heritage at Stonebridge"
         title="A Heritage at Stonebridge home with Dr. Jan Duffy"
@@ -103,11 +120,11 @@ export default component$(() => {
             ))}
           </div>
           <p class="mt-8">
-            <a class="font-semibold text-hsb-primary underline" href="/buy-heritage-at-stonebridge">
+            <a class="font-semibold text-hsb-primary underline" href="/buy-heritage-at-stonebridge/">
               Buyer guide
             </a>
             <span class="mx-2 text-hsb-muted">·</span>
-            <a class="font-semibold text-hsb-primary underline" href="/sell-heritage-at-stonebridge">
+            <a class="font-semibold text-hsb-primary underline" href="/sell-heritage-at-stonebridge/">
               Seller guide
             </a>
           </p>
@@ -138,13 +155,13 @@ export const head: DocumentHead = {
     { property: "og:type", content: "website" },
     {
       property: "og:url",
-      content: "https://www.heritageatstonebridgehomes.com/new-listing-heritage-at-stonebridge",
+      content: "https://www.heritageatstonebridgehomes.com/new-listing-heritage-at-stonebridge/",
     },
   ],
   links: [
     {
       rel: "canonical",
-      href: "https://www.heritageatstonebridgehomes.com/new-listing-heritage-at-stonebridge",
+      href: "https://www.heritageatstonebridgehomes.com/new-listing-heritage-at-stonebridge/",
     },
   ],
 };

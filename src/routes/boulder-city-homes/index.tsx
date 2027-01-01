@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/las-vegas-real-estate", label: "Las Vegas real estate" },
-  { href: "/henderson-real-estate", label: "Henderson real estate" },
-  { href: "/contact", label: "Contact" },
+  { href: "/las-vegas-real-estate/", label: "Las Vegas real estate" },
+  { href: "/henderson-real-estate/", label: "Henderson real estate" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Boulder City Homes | Dr. Jan Duffy",
-          url: `${SITE_ORIGIN}/boulder-city-homes`,
+          url: `${SITE_ORIGIN}/boulder-city-homes/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Boulder City homes help from Dr. Jan Duffy. Office in Las Vegas 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/boulder-city-homes` },
+    { property: "og:url", content: `${SITE_ORIGIN}/boulder-city-homes/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Boulder City Homes | Dr. Jan Duffy" },
     { name: "twitter:description", content: "Boulder City homes help from Dr. Jan Duffy. Office in Las Vegas 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/boulder-city-homes` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/boulder-city-homes/` }],
 };

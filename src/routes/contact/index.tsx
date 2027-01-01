@@ -1,11 +1,12 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { BreadcrumbNav } from "~/components/community/BreadcrumbNav";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { SitePhoto } from "~/components/media/SitePhoto";
 import { business } from "~/config/business";
-import { faqJsonLd } from "~/config/community";
+import { breadcrumbJsonLd, faqJsonLd } from "~/config/community";
 import { media } from "~/config/media";
-import { SITE_ORIGIN } from "~/config/schema";
+import { CONTENT_LASTMOD, SITE_ORIGIN, pageUrl } from "~/config/schema";
 
 const faqs = [
   {
@@ -23,6 +24,18 @@ const faqs = [
 ] as const;
 
 const faqScript = faqJsonLd(faqs);
+const crumbScript = breadcrumbJsonLd([
+  { name: "Heritage at Stonebridge homes", item: `${SITE_ORIGIN}/` },
+  { name: "Contact Dr. Jan Duffy", item: pageUrl("/contact") },
+]);
+const pageScript = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  name: "Contact Dr. Jan Duffy | Heritage at Stonebridge Realtor",
+  url: pageUrl("/contact"),
+  dateModified: CONTENT_LASTMOD,
+  about: { "@id": `${SITE_ORIGIN}/#localbusiness` },
+});
 
 export const head: DocumentHead = {
   title: "Contact Dr. Jan Duffy | Heritage at Stonebridge Realtor",
@@ -32,17 +45,20 @@ export const head: DocumentHead = {
       content: `Contact ${business.name} at ${business.addressDisplay}. Call ${business.telephoneDisplay}. ${business.hoursDisplay}.`,
     },
     { property: "og:title", content: "Contact Dr. Jan Duffy | Heritage at Stonebridge Realtor" },
-    { property: "og:url", content: `${SITE_ORIGIN}/contact` },
+    { property: "og:url", content: `${SITE_ORIGIN}/contact/` },
     { property: "og:image", content: `${SITE_ORIGIN}${media.og.src}` },
     { name: "robots", content: "index, follow" },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/contact` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/contact/` }],
 };
 
 export default component$(() => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={faqScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={crumbScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={pageScript} />
+      <BreadcrumbNav current="Contact Dr. Jan Duffy" />
       <section class="relative min-h-[48vh] overflow-hidden bg-hsb-dark text-white">
         <SitePhoto
           src={media.gate.src}

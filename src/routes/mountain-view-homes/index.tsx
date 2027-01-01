@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/red-rock-canyon-communities", label: "Red Rock Canyon communities" },
-  { href: "/amenities", label: "Amenities" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buy in Heritage" },
+  { href: "/red-rock-canyon-communities/", label: "Red Rock Canyon communities" },
+  { href: "/amenities/", label: "Amenities" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buy in Heritage" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Mountain View Homes at Heritage at Stonebridge | Red Rock",
-          url: `${SITE_ORIGIN}/mountain-view-homes`,
+          url: `${SITE_ORIGIN}/mountain-view-homes/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Heritage at Stonebridge sits in Summerlin West 89138 with Red Rock Canyon as the mountain backdrop. Call (702) 789-6561 to tour." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/mountain-view-homes` },
+    { property: "og:url", content: `${SITE_ORIGIN}/mountain-view-homes/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Mountain View Homes at Heritage at Stonebridge | Red Rock" },
     { name: "twitter:description", content: "Heritage at Stonebridge sits in Summerlin West 89138 with Red Rock Canyon as the mountain backdrop. Call (702) 789-6561 to tour." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/mountain-view-homes` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/mountain-view-homes/` }],
 };

@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/new-listing-heritage-at-stonebridge", label: "New listing" },
-  { href: "/luxury-homes", label: "Luxury homes" },
-  { href: "/contact", label: "Contact" },
+  { href: "/new-listing-heritage-at-stonebridge/", label: "New listing" },
+  { href: "/luxury-homes/", label: "Luxury homes" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "New 55+ Communities in Las Vegas | Heritage at Stonebridge",
-          url: `${SITE_ORIGIN}/new-55-plus-communities-las-vegas`,
+          url: `${SITE_ORIGIN}/new-55-plus-communities-las-vegas/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "New and resale 55+ homes in Las Vegas, including Heritage at Stonebridge. Call (702) 789-6561 for current inventory." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/new-55-plus-communities-las-vegas` },
+    { property: "og:url", content: `${SITE_ORIGIN}/new-55-plus-communities-las-vegas/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "New 55+ Communities in Las Vegas | Heritage at Stonebridge" },
     { name: "twitter:description", content: "New and resale 55+ homes in Las Vegas, including Heritage at Stonebridge. Call (702) 789-6561 for current inventory." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/new-55-plus-communities-las-vegas` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/new-55-plus-communities-las-vegas/` }],
 };

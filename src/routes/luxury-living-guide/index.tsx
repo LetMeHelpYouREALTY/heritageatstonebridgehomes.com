@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/amenities", label: "Clubhouse amenities" },
-  { href: "/about", label: "About Dr. Jan Duffy" },
-  { href: "/contact", label: "Contact" },
+  { href: "/amenities/", label: "Clubhouse amenities" },
+  { href: "/about/", label: "About Dr. Jan Duffy" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Heritage at Stonebridge Living Guide | Summerlin West 55+",
-          url: `${SITE_ORIGIN}/luxury-living-guide`,
+          url: `${SITE_ORIGIN}/luxury-living-guide/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "How daily life works inside Heritage at Stonebridge: staffed gate, clubhouse, pools, fitness, pickleball, and bocce. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/luxury-living-guide` },
+    { property: "og:url", content: `${SITE_ORIGIN}/luxury-living-guide/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Heritage at Stonebridge Living Guide | Summerlin West 55+" },
     { name: "twitter:description", content: "How daily life works inside Heritage at Stonebridge: staffed gate, clubhouse, pools, fitness, pickleball, and bocce. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/luxury-living-guide` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/luxury-living-guide/` }],
 };

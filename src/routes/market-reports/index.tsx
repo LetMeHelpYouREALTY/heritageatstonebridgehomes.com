@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/market-analysis", label: "Market analysis" },
-  { href: "/heritage-at-stonebridge-homes-for-sale", label: "Homes for sale" },
-  { href: "/sell-heritage-at-stonebridge", label: "Sell in Heritage" },
+  { href: "/market-analysis/", label: "Market analysis" },
+  { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Homes for sale" },
+  { href: "/sell-heritage-at-stonebridge/", label: "Sell in Heritage" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Heritage at Stonebridge Market Report | Call for MLS Numbers",
-          url: `${SITE_ORIGIN}/market-reports`,
+          url: `${SITE_ORIGIN}/market-reports/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Heritage at Stonebridge market numbers change with the MLS. Call (702) 789-6561 for current list prices, sold prices, and days on market." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/market-reports` },
+    { property: "og:url", content: `${SITE_ORIGIN}/market-reports/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Heritage at Stonebridge Market Report | Call for MLS Numbers" },
     { name: "twitter:description", content: "Heritage at Stonebridge market numbers change with the MLS. Call (702) 789-6561 for current list prices, sold prices, and days on market." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/market-reports` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/market-reports/` }],
 };

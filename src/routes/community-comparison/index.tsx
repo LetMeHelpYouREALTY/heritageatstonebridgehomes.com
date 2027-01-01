@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/summerlin-55-plus-communities", label: "Summerlin 55+ communities" },
-  { href: "/sun-city-del-webb-real-estate", label: "Sun City and Del Webb" },
-  { href: "/amenities", label: "Heritage amenities" },
+  { href: "/summerlin-55-plus-communities/", label: "Summerlin 55+ communities" },
+  { href: "/sun-city-del-webb-real-estate/", label: "Sun City and Del Webb" },
+  { href: "/amenities/", label: "Heritage amenities" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Compare Heritage at Stonebridge | Summerlin 55+ Communities",
-          url: `${SITE_ORIGIN}/community-comparison`,
+          url: `${SITE_ORIGIN}/community-comparison/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Compare Heritage at Stonebridge with other Summerlin 55+ communities using HOA documents and current MLS listings. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/community-comparison` },
+    { property: "og:url", content: `${SITE_ORIGIN}/community-comparison/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Compare Heritage at Stonebridge | Summerlin 55+ Communities" },
     { name: "twitter:description", content: "Compare Heritage at Stonebridge with other Summerlin 55+ communities using HOA documents and current MLS listings. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/community-comparison` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/community-comparison/` }],
 };

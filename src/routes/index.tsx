@@ -7,12 +7,11 @@ import { RealScoutHeroWidget } from "~/components/real-estate/RealScoutHeroWidge
 import { business } from "~/config/business";
 import {
   DEFAULT_OG_IMAGE,
-  breadcrumbJsonLd,
   community,
   faqJsonLd,
 } from "~/config/community";
 import { gallery, media } from "~/config/media";
-import { SITE_ORIGIN } from "~/config/schema";
+import { CONTENT_LASTMOD, SITE_ORIGIN } from "~/config/schema";
 
 const homeFaqs = [
   {
@@ -36,13 +35,21 @@ const homeFaqs = [
 ] as const;
 
 const homeFaqScript = faqJsonLd(homeFaqs);
-const homeBreadcrumbScript = breadcrumbJsonLd([{ name: "Home", item: `${SITE_ORIGIN}/` }]);
+const homePageScript = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "Heritage at Stonebridge Realtor | 55+ Summerlin West Homes",
+  url: `${SITE_ORIGIN}/`,
+  dateModified: CONTENT_LASTMOD,
+  isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+  about: { "@id": `${SITE_ORIGIN}/#community` },
+});
 
 export default component$(() => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={homeFaqScript} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={homeBreadcrumbScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={homePageScript} />
 
       <section class="relative min-h-[78vh] overflow-hidden bg-hsb-dark text-white">
         <SitePhoto
@@ -70,10 +77,10 @@ export default component$(() => {
             <a href={business.telephoneHref} class="lux-btn">
               Call {business.telephoneDisplay}
             </a>
-            <a href="/buy-heritage-at-stonebridge" class="lux-btn-ghost">
+            <a href="/buy-heritage-at-stonebridge/" class="lux-btn-ghost">
               Buy in Heritage
             </a>
-            <a href="/sell-heritage-at-stonebridge" class="lux-btn-ghost">
+            <a href="/sell-heritage-at-stonebridge/" class="lux-btn-ghost">
               Sell in Heritage
             </a>
           </div>
@@ -111,7 +118,7 @@ export default component$(() => {
             <AmenityGrid />
           </div>
           <p class="mt-8">
-            <a href="/amenities" class="font-semibold text-hsb-primary underline-offset-4 hover:underline">
+            <a href="/amenities/" class="font-semibold text-hsb-primary underline-offset-4 hover:underline">
               See Heritage at Stonebridge amenities
             </a>
           </p>
@@ -158,7 +165,7 @@ export default component$(() => {
               <a href={business.telephoneHref} class="lux-btn">
                 Call {business.telephoneDisplay}
               </a>
-              <a href="/about" class="lux-btn-outline">
+              <a href="/about/" class="lux-btn-outline">
                 About Dr. Jan Duffy
               </a>
             </div>

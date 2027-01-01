@@ -24,7 +24,7 @@ export const onGet: RequestHandler = async (requestEvent) => {
   const urls = images
     .map(
       (image) => `  <url>
-    <loc>${SITE}${image.page === "/" ? "/" : image.page}</loc>
+    <loc>${SITE}${image.page === "/" ? "/" : image.page.endsWith("/") ? image.page : `${image.page}/`}</loc>
     <lastmod>${lastmod}</lastmod>
     <image:image>
       <image:loc>${SITE}/images/${image.file}</image:loc>

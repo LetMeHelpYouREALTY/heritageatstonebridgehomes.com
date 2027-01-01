@@ -13,7 +13,7 @@ export const head: DocumentHead = {
     },
     { name: "robots", content: "index, follow" },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/terms-of-service` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/terms-of-service/` }],
 };
 
 export default component$(() => {

@@ -1,9 +1,12 @@
 import { component$ } from "@builder.io/qwik";
+import { useLocation } from "@builder.io/qwik-city";
+import { BreadcrumbNav } from "~/components/community/BreadcrumbNav";
 import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { RealScoutHeroWidget } from "~/components/real-estate/RealScoutHeroWidget";
 import { business } from "~/config/business";
-import { REALSCOUT_AGENT_ID, faqJsonLd } from "~/config/community";
+import { REALSCOUT_AGENT_ID, breadcrumbJsonLd, faqJsonLd } from "~/config/community";
+import { pageUrl, SITE_ORIGIN } from "~/config/schema";
 
 export type GuideFaq = {
   question: string;
@@ -32,14 +35,21 @@ type InnerGuidePageProps = {
 
 export const InnerGuidePage = component$<InnerGuidePageProps>(
   ({ eyebrow, title, lede, faqs, sections, links = [], showListings = true }) => {
+    const loc = useLocation();
     const faqScript = faqJsonLd(faqs);
+    const crumbScript = breadcrumbJsonLd([
+      { name: "Heritage at Stonebridge homes", item: `${SITE_ORIGIN}/` },
+      { name: title, item: pageUrl(loc.url.pathname) },
+    ]);
 
     return (
       <>
         <script type="application/ld+json" dangerouslySetInnerHTML={faqScript} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={crumbScript} />
+        <BreadcrumbNav current={title} />
         <CampaignHero eyebrow={eyebrow} title={title} lede={lede}>
           <a href={business.telephoneHref}>Call {business.telephoneDisplay}</a>
-          <a href="/contact">Contact the office</a>
+          <a href="/contact/">Contact the office</a>
         </CampaignHero>
 
         <section class="bg-white py-16">

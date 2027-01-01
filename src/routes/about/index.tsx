@@ -1,11 +1,12 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { BreadcrumbNav } from "~/components/community/BreadcrumbNav";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { SitePhoto } from "~/components/media/SitePhoto";
 import { business } from "~/config/business";
-import { DEFAULT_OG_IMAGE, faqJsonLd } from "~/config/community";
+import { DEFAULT_OG_IMAGE, breadcrumbJsonLd, faqJsonLd } from "~/config/community";
 import { media } from "~/config/media";
-import { SITE_ORIGIN } from "~/config/schema";
+import { CONTENT_LASTMOD, SITE_ORIGIN, pageUrl } from "~/config/schema";
 
 const faqs = [
   {
@@ -23,6 +24,18 @@ const faqs = [
 ] as const;
 
 const faqScript = faqJsonLd(faqs);
+const crumbScript = breadcrumbJsonLd([
+  { name: "Heritage at Stonebridge homes", item: `${SITE_ORIGIN}/` },
+  { name: "About Dr. Jan Duffy", item: pageUrl("/about") },
+]);
+const pageScript = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  name: "About Dr. Jan Duffy | Heritage at Stonebridge Realtor",
+  url: pageUrl("/about"),
+  dateModified: CONTENT_LASTMOD,
+  mainEntity: { "@id": `${SITE_ORIGIN}/#person` },
+});
 
 export const head: DocumentHead = {
   title: "About Dr. Jan Duffy | Heritage at Stonebridge Realtor",
@@ -37,18 +50,21 @@ export const head: DocumentHead = {
       content: `Dr. Jan Duffy, REALTOR®, license ${business.license}. Call ${business.telephoneDisplay}.`,
     },
     { property: "og:type", content: "profile" },
-    { property: "og:url", content: `${SITE_ORIGIN}/about` },
+    { property: "og:url", content: `${SITE_ORIGIN}/about/` },
     { property: "og:image", content: `${SITE_ORIGIN}${media.agent.fallback}` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "robots", content: "index, follow" },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/about` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/about/` }],
 };
 
 export default component$(() => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={faqScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={crumbScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={pageScript} />
+      <BreadcrumbNav current="About Dr. Jan Duffy" />
       <section class="relative min-h-[52vh] overflow-hidden bg-hsb-dark text-white">
         <SitePhoto
           src={media.clubhouseLounge.src}

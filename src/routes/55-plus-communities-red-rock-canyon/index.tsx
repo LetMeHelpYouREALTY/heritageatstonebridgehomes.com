@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/mountain-view-homes", label: "Mountain view homes" },
-  { href: "/red-rock-canyon-communities", label: "Red Rock Canyon communities" },
-  { href: "/contact", label: "Contact" },
+  { href: "/mountain-view-homes/", label: "Mountain view homes" },
+  { href: "/red-rock-canyon-communities/", label: "Red Rock Canyon communities" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "55+ Homes near Red Rock Canyon | Heritage at Stonebridge",
-          url: `${SITE_ORIGIN}/55-plus-communities-red-rock-canyon`,
+          url: `${SITE_ORIGIN}/55-plus-communities-red-rock-canyon/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Heritage at Stonebridge sits in Summerlin West near Red Rock Canyon. 421 single-story 55+ homes. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-communities-red-rock-canyon` },
+    { property: "og:url", content: `${SITE_ORIGIN}/55-plus-communities-red-rock-canyon/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "55+ Homes near Red Rock Canyon | Heritage at Stonebridge" },
     { name: "twitter:description", content: "Heritage at Stonebridge sits in Summerlin West near Red Rock Canyon. 421 single-story 55+ homes. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-communities-red-rock-canyon` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/55-plus-communities-red-rock-canyon/` }],
 };

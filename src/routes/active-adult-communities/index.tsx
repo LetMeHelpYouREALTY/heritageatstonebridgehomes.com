@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/55-plus-communities", label: "55+ communities" },
-  { href: "/summerlin-55-plus-communities", label: "Summerlin 55+ communities" },
-  { href: "/amenities", label: "Amenities" },
+  { href: "/55-plus-communities/", label: "55+ communities" },
+  { href: "/summerlin-55-plus-communities/", label: "Summerlin 55+ communities" },
+  { href: "/amenities/", label: "Amenities" },
 ] as const;
 
 export default component$(() => {
@@ -55,7 +55,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Active Adult Communities | Heritage at Stonebridge 55+",
-          url: `${SITE_ORIGIN}/active-adult-communities`,
+          url: `${SITE_ORIGIN}/active-adult-communities/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -76,10 +76,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Heritage at Stonebridge is a guard-gated 55+ Lennar community in Summerlin West. Compare amenities and HOA rules with Dr. Jan Duffy. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/active-adult-communities` },
+    { property: "og:url", content: `${SITE_ORIGIN}/active-adult-communities/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Active Adult Communities | Heritage at Stonebridge 55+" },
     { name: "twitter:description", content: "Heritage at Stonebridge is a guard-gated 55+ Lennar community in Summerlin West. Compare amenities and HOA rules with Dr. Jan Duffy. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/active-adult-communities` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/active-adult-communities/` }],
 };

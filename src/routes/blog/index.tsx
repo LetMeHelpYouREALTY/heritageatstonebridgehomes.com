@@ -41,12 +41,12 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/amenities", label: "Heritage at Stonebridge amenities" },
-  { href: "/buy-heritage-at-stonebridge", label: "Buy in Heritage at Stonebridge" },
-  { href: "/sell-heritage-at-stonebridge", label: "Sell in Heritage at Stonebridge" },
-  { href: "/market-reports", label: "Heritage at Stonebridge market report" },
-  { href: "/first-time-buyers", label: "Buying guide for Heritage at Stonebridge" },
-  { href: "/neighborhood-insights", label: "Heritage at Stonebridge neighborhood facts" },
+  { href: "/amenities/", label: "Heritage at Stonebridge amenities" },
+  { href: "/buy-heritage-at-stonebridge/", label: "Buy in Heritage at Stonebridge" },
+  { href: "/sell-heritage-at-stonebridge/", label: "Sell in Heritage at Stonebridge" },
+  { href: "/market-reports/", label: "Heritage at Stonebridge market report" },
+  { href: "/first-time-buyers/", label: "Buying guide for Heritage at Stonebridge" },
+  { href: "/neighborhood-insights/", label: "Heritage at Stonebridge neighborhood facts" },
 ] as const;
 
 export default component$(() => {
@@ -66,7 +66,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "Blog",
           name: "Heritage at Stonebridge guides",
-          url: `${SITE_ORIGIN}/blog`,
+          url: `${SITE_ORIGIN}/blog/`,
           dateModified: CONTENT_LASTMOD,
           publisher: { "@id": `${SITE_ORIGIN}/#localbusiness` },
         })}
@@ -91,8 +91,8 @@ export const head: DocumentHead = {
     },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/blog` },
+    { property: "og:url", content: `${SITE_ORIGIN}/blog/` },
     { name: "twitter:card", content: "summary_large_image" },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/blog` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/blog/` }],
 };

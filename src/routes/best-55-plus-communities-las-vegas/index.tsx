@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/55-plus-communities-las-vegas", label: "55+ guide" },
-  { href: "/community-comparison", label: "Heritage comparison" },
-  { href: "/contact", label: "Contact" },
+  { href: "/55-plus-communities-las-vegas/", label: "55+ guide" },
+  { href: "/community-comparison/", label: "Heritage comparison" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Compare 55+ Communities in Las Vegas | Heritage",
-          url: `${SITE_ORIGIN}/best-55-plus-communities-las-vegas`,
+          url: `${SITE_ORIGIN}/best-55-plus-communities-las-vegas/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Compare 55+ communities in Las Vegas with sourced facts. Heritage at Stonebridge, Summerlin West 89138. Call (702) 789-6561." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/best-55-plus-communities-las-vegas` },
+    { property: "og:url", content: `${SITE_ORIGIN}/best-55-plus-communities-las-vegas/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Compare 55+ Communities in Las Vegas | Heritage" },
     { name: "twitter:description", content: "Compare 55+ communities in Las Vegas with sourced facts. Heritage at Stonebridge, Summerlin West 89138. Call (702) 789-6561." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/best-55-plus-communities-las-vegas` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/best-55-plus-communities-las-vegas/` }],
 };

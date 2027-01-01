@@ -31,9 +31,9 @@ const sections = [
 ] as const;
 
 const links = [
-  { href: "/55-plus-communities", label: "55+ communities" },
-  { href: "/amenities", label: "Amenities" },
-  { href: "/contact", label: "Contact" },
+  { href: "/55-plus-communities/", label: "55+ communities" },
+  { href: "/amenities/", label: "Amenities" },
+  { href: "/contact/", label: "Contact" },
 ] as const;
 
 export default component$(() => {
@@ -54,7 +54,7 @@ export default component$(() => {
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: "Retirement Communities in Las Vegas | Heritage 55+",
-          url: `${SITE_ORIGIN}/retirement-communities-las-vegas`,
+          url: `${SITE_ORIGIN}/retirement-communities-las-vegas/`,
           dateModified: CONTENT_LASTMOD,
           isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         })}
@@ -75,10 +75,10 @@ export const head: DocumentHead = {
     { property: "og:description", content: "Retirement and 55+ communities in Las Vegas, including Heritage at Stonebridge. Call (702) 789-6561 for current listings and HOA rules." },
     { property: "og:image", content: DEFAULT_OG_IMAGE },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: `${SITE_ORIGIN}/retirement-communities-las-vegas` },
+    { property: "og:url", content: `${SITE_ORIGIN}/retirement-communities-las-vegas/` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: "Retirement Communities in Las Vegas | Heritage 55+" },
     { name: "twitter:description", content: "Retirement and 55+ communities in Las Vegas, including Heritage at Stonebridge. Call (702) 789-6561 for current listings and HOA rules." },
   ],
-  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/retirement-communities-las-vegas` }],
+  links: [{ rel: "canonical", href: `${SITE_ORIGIN}/retirement-communities-las-vegas/` }],
 };

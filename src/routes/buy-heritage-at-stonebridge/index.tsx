@@ -1,12 +1,14 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
 import { AmenityGrid } from "~/components/community/AmenityGrid";
+import { BreadcrumbNav } from "~/components/community/BreadcrumbNav";
 import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { HeritageListings } from "~/components/real-estate/HeritageListings";
 import { RealScoutSimpleSearch } from "~/components/real-estate/RealScoutSimpleSearch";
 import { business } from "~/config/business";
-import { COMMUNITY_SOURCE, COMMUNITY_VERIFIED, REALSCOUT_AGENT_ID, community, faqJsonLd } from "~/config/community";
+import { COMMUNITY_SOURCE, COMMUNITY_VERIFIED, REALSCOUT_AGENT_ID, breadcrumbJsonLd, community, faqJsonLd } from "~/config/community";
+import { CONTENT_LASTMOD, SITE_ORIGIN, pageUrl } from "~/config/schema";
 
 const faqs = [
   {
@@ -30,11 +32,26 @@ const faqs = [
 ] as const;
 
 const faqScript = faqJsonLd(faqs);
+const crumbScript = breadcrumbJsonLd([
+  { name: "Heritage at Stonebridge homes", item: `${SITE_ORIGIN}/` },
+  { name: "Buy a home in Heritage at Stonebridge", item: pageUrl("/buy-heritage-at-stonebridge") },
+]);
+const pageScript = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "Buy a Home in Heritage at Stonebridge | Dr. Jan Duffy",
+  url: pageUrl("/buy-heritage-at-stonebridge"),
+  dateModified: CONTENT_LASTMOD,
+  about: { "@id": `${SITE_ORIGIN}/#community` },
+});
 
 export default component$(() => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={faqScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={crumbScript} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={pageScript} />
+      <BreadcrumbNav current="Buy a home in Heritage at Stonebridge" />
       <CampaignHero
         eyebrow="Buyer guide · Summerlin West 89138"
         title="Buy a home in Heritage at Stonebridge"
@@ -92,7 +109,11 @@ export default component$(() => {
 
       <section class="bg-white py-16">
         <div class="mx-auto max-w-5xl px-4">
-          <h2 class="font-display text-3xl text-hsb-dark">How a purchase works with me</h2>
+          <h2 class="font-display text-3xl text-hsb-dark">How a Heritage at Stonebridge purchase works</h2>
+          <p class="mt-3 max-w-3xl text-hsb-text">
+            I search the live MLS, book the staffed-gate tour, read the HOA documents in Connect, and
+            price the offer from sold homes inside this community. Call {business.telephoneDisplay}.
+          </p>
           <ol class="mt-8 space-y-4 text-hsb-text">
             <li>1. Search the live MLS, then tell me which floor plan you want to walk.</li>
             <li>2. I book the tour and register visitors at the staffed gate.</li>
@@ -150,13 +171,13 @@ export const head: DocumentHead = {
     { property: "og:type", content: "website" },
     {
       property: "og:url",
-      content: "https://www.heritageatstonebridgehomes.com/buy-heritage-at-stonebridge",
+      content: "https://www.heritageatstonebridgehomes.com/buy-heritage-at-stonebridge/",
     },
   ],
   links: [
     {
       rel: "canonical",
-      href: "https://www.heritageatstonebridgehomes.com/buy-heritage-at-stonebridge",
+      href: "https://www.heritageatstonebridgehomes.com/buy-heritage-at-stonebridge/",
     },
   ],
 };
